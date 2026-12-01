@@ -513,3 +513,24 @@ pathID/名字检索**零引用**（不存在外部关联的特效资产），2 �
    **直接重跑 `dump_all2.py` 会把 so_dump 覆盖成更小的数据集**（本轮实测后已 `git checkout` 回滚，未留痕）。
    下次要重导数据，先重建资产缓存并逐文件 `git diff` 核对；`decode.py` 已修，重导会得到与本次一致的值。
 5. 定期（每次补丁后）跑 `python patch_regression.py --live --docs` 即可；把 `--falsify` 当自证，别让白名单替代证据。
+
+## 第七轮（2026-12-01）：1.0.5 补丁回归（静态全绿，实机待提权）
+
+> 本轮是本机首次在「dump.cs 未入库、git 无旧构建」的仓库状态下跑回归，工具链为此加了两条本地回退。
+
+| 步骤 | 结论 |
+|---|---|
+| ① 指纹 | 补丁确认：`GameAssembly.dll` `de0896d9…` → **`a70ffe4a…`**；metadata `6637c2fc…` → `f43b8e96…`（version 仍 39）；buildid 26606215 → **27046220** |
+| ② schema | `Windows81/Il2CppDumper v20260329T093452Z` 重导；dump.cs 91,899 → **91,933** 方法；本机需 .NET 9（用户级 `~/.dotnet9`，不动系统） |
+| ③ so_dump | 重建 `assets_cache.json` 后重导：ItemData 391 → **406**、AbilityData 134 → **140**、StatusEffectData 113 → **125**、EquipmentEffects 153 → **157**、SlaveData 68 → **69**、MapData 79 → **81**；本地化四表重导 |
+| ④ 地址 | `rva_audit --check --falsify` 退出码 0（176 条：57 仍有效 / 16 注释名过期 / 13 历史对照 / 37 弃用 / 52 非地址，**0 失效**）；写回源码 56 处重锚地址 + 常量簇 8 项 |
+| ⑤ 文档侧 | `--docs --check --falsify` 0 红（852 条）；§14/§15 落成历史区块，新增 §16 当期表 |
+| ⑥ 别名 | `build_aliases --write` 刷新 44 条后 `--check` 0 问题（类改 `ko→km`/`kr→kp`/`kc→ka`） |
+| ⑦ 自检 | 内核 26/26；GUI **87/87**（修了两处把 pathID 写死的天赋自检，改为按名字反查） |
+| ⑧ 指纹门禁反向验证 | 把 `game_assembly_sha256` 末位改错 → `memdump` 报「版本指纹不符」；改回恢复 |
+| ⑨ 实机 | **未完成**：游戏以管理员运行，`OpenProcess` err=5。需以管理员身份跑 `memdump` / `mem_probe` |
+
+新增工具能力（都为本轮实际阻塞点）：
+- `rva_audit.py --base-dump/--base-script`、`build_aliases.py --base-dump`、`patch_regression.py --base-dump`
+  —— 旧构建 dump 不在 git 时，可直接用本地副本做判定链（否则只能按当期表判，等于放弃重算）。
+- `GameData.pathid_by_name(table)` —— pathID 每版重排，测试与「按名字定位」的场景不再写死数字。
