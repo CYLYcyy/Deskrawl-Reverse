@@ -434,6 +434,19 @@ class GameData:
         """StatusEffectData pathID → _name（`SpecificStatus(5)` 用状态名匹配目标状态）。"""
         return self._pathid_index('StatusEffectData.json')
 
+    def pathid_by_name(self, fname: str) -> Dict[str, int]:
+        """_name → pathID 的反查（同名取首个）。补丁后 pathID 全量重排，测试与"按名字定位"
+        的场景必须走名字，不能写死数字。"""
+        key = f'__rev_{fname}'
+        if key not in self._pidx:
+            rev: Dict[str, int] = {}
+            for r in self._load(fname):
+                nm, pid = r.get('_name'), r.get('_pathid')
+                if nm and pid is not None:
+                    rev.setdefault(nm, int(pid))
+            self._pidx[key] = rev
+        return self._pidx[key]
+
     def item_effect_modifiers(self, item_name: str) -> List[Modifier]:
         """装备的传奇特效词条（**仅** StatModifier / AllStats 类可解析，触发/状态类返回空）。
 
