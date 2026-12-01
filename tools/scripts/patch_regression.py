@@ -70,6 +70,9 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description='补丁回归：指纹 → 体检 → 别名 → 自检（→ 实机）')
     ap.add_argument('--live', action='store_true', help='追加实机验证（memdump，需游戏运行中）')
     ap.add_argument('--docs', action='store_true', help='体检额外扫描 docs/**/*.md')
+    ap.add_argument('--base-dump', default=None,
+                    help='旧构建 dump.cs 的本地路径（dump.cs 未入库时体检必须给它，否则只能按当期表判）')
+    ap.add_argument('--base-script', default=None, help='旧构建 script.json 的本地路径')
     ap.add_argument('--report', default=REPORT)
     args = ap.parse_args(argv)
 
@@ -89,6 +92,10 @@ def main(argv=None):
 
     # ② RVA 体检（代码侧必跑；文档侧可选）
     audit = [sys.executable, 'rva_audit.py', '--check', '--falsify']
+    if args.base_dump:
+        audit += ['--base-dump', args.base_dump]
+    if args.base_script:
+        audit += ['--base-script', args.base_script]
     if args.docs:
         audit += ['--docs', '--report', os.path.join(REPO, 'docs', 'reports', 'RVA体检报告-文档.md')]
     steps.append(run('② RVA 体检（--check --falsify）', audit))

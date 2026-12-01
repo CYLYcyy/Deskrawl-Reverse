@@ -88,7 +88,9 @@ def _collect(node, chk):
         for k, v in node.items():
             if keep and k not in keep:
                 continue
-            if isinstance(v, str) and v.startswith('0x') and len(v) <= 6:
+            # 显式 keep 的键按原样收（getter 一类的 RVA 是 6 位十六进制，字符串长度会到 9）；
+            # 未指定 keep 时仍只收短偏移，避免把长度接近 VA 的字面量误当实例偏移。
+            if isinstance(v, str) and v.startswith('0x') and (keep or len(v) <= 6):
                 out.append((k, v))
     return out
 
@@ -231,7 +233,7 @@ def render(payload, findings, cfg, args, bad, labels, red_set):
       + (' --check --falsify' if args.check and args.falsify else
          ' --check' if args.check else ' --falsify' if args.falsify else '') + '`')
     A(f'- 当期 GameAssembly.dll SHA-256：`{sha}`')
-    A(f'- 旧构建 dump.cs 来源：`git show {args.base_ref}:data/schema/dump.cs`')
+    A(f"- 旧构建 dump.cs 来源：`{payload.get('old_dump_source') or f'git show {args.base_ref}:data/schema/dump.cs'}`")
     A(f"- 扫描：{payload['summary']['files']} 个文件 / {payload['summary']['total']} 条地址字面量")
     A('')
     A('## 0. 结论摘要')

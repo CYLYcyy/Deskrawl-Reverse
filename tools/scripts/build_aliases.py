@@ -143,13 +143,17 @@ def main(argv=None):
     p.add_argument('--write', action='store_true', help='按当期 dump.cs 刷新 current 并压入 history')
     p.add_argument('--no-history-check', action='store_true', help='跳过 history 对旧构建的校验')
     p.add_argument('--base-ref', default=None, help='旧构建 ref（默认取别名表 build.base_ref）')
+    p.add_argument('--base-dump', default=None,
+                   help='旧构建 dump.cs 的本地路径（dump.cs 未入库时用它替代 --base-ref）')
     args = p.parse_args(argv)
 
     cfg = json.load(open(ALIASES, encoding='utf-8'))
     new_idx = dump_index.DumpIndex.load(paths.DUMP_CS)
     ref = args.base_ref or cfg['build'].get('base_ref')
     old_idx = None
-    if ref and not args.no_history_check:
+    if args.base_dump:
+        old_idx = dump_index.DumpIndex.load(args.base_dump)
+    elif ref and not args.no_history_check:
         try:
             old_idx = dump_index.DumpIndex.load_from_git(ref)
         except Exception as e:  # git 不可用时降级为「只校验当期」

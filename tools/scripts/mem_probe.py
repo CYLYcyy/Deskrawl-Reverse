@@ -11,11 +11,11 @@
 
 定位链（全部来自 data/schema/dump.cs，当前构建）：
   1) 锚点方法 RVA（反汇编前 192B 扫 rip 相对加载 -> 元数据用法槽）：
-       2026-10-16 补丁 1.0.3 后按「类+签名+Slot」在新 dump 重算（旧名→新名见 docs/08 §14）：
-       SaveSystem.ehq(SaveContainer)       RVA 0x84BD50   （旧 egi 0x7BA6A0）
-       SaveSystem.ehn(string)              RVA 0x84B8D0   （旧 egf 0x7BA220）
-       SaveSystem.ehl(CharacterMode)       RVA 0x84B4B0   （旧 egd 0x7B9E00）
-       SaveSystem.eih()                    RVA 0x84D680   （旧 egz 0x7BBFD0）
+       2026-12-01 补丁 1.0.5 后按「类+签名+Slot」在新 dump 重算（旧名→新名见 docs/08 §16）：
+       SaveSystem.etm(SaveContainer)       RVA 0x851A70   （旧 1.0.4 为 ehq 0x84BD50）
+       SaveSystem.etj(string)              RVA 0x8515F0   （旧 1.0.4 为 ehn 0x84B8D0）
+       SaveSystem.eth(CharacterMode)       RVA 0x8511D0   （旧 1.0.4 为 ehl 0x84B4B0）
+       SaveSystem.eud()                    RVA 0x8533A0   （旧 1.0.4 为 eih 0x84D680）
   2) 槽值 = Il2CppClass*(SaveSystem)，以类名 "SaveSystem" 自校验（name @ +0x10）
   3) static_fields：Il2CppClass 内偏移候选扫描，用「实例对象 klass 指针回指」自校验；
      nfi 位于 static_fields+0x0（dump.cs L390396 <nfi>k__BackingField // 0x0）

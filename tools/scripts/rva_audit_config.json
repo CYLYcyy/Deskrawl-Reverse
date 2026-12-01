@@ -40,6 +40,14 @@
       {
         "file": "docs/04-伤害计算与属性关联.md",
         "reason": "补丁前反汇编证据的存档：§6.2 顶部已声明地址失效并指向 §12.3/aliases.json；正文里的旧地址是推导链本身，就地改写会毁掉证据"
+      },
+      {
+        "file": "docs/plan/传奇特效清点清单.md",
+        "reason": "清点清单类计划档：地址是 1.0.3/1.0.4 当时的现状描述，结论已迁入 effects.py 与 docs/08；就地改写会毁掉当时的判定依据"
+      },
+      {
+        "file": "docs/plan/文档置信度待核清单.md",
+        "reason": "待核清单：逐条登记的是「当时」的置信度与地址，属于过程证词"
       }
     ],
     "marker_begin": "rva-audit:historical",
@@ -209,6 +217,29 @@
       "file": "tools/deskrawl_gui/core/memory_reader.py",
       "token": "0x1000",
       "reason": "PROCESS_QUERY_LIMITED_INFORMATION 权限常量（OpenProcess 的 dwDesiredAccess 参数），是访问掩码不是地址"
+    },
+    {
+      "file": "docs/08-常量设计要点与待办.md",
+      "tokens": [
+        "0x42BA00",
+        "0x42BE00",
+        "0x2AFC200",
+        "0x182F2A000",
+        "0x2F28000",
+        "0xB1AA00",
+        "0x183A45000",
+        "0x3A42A00",
+        "0x28D600",
+        "0x373A80C",
+        "0x373A870",
+        "0x373A8C8",
+        "0x373A8D0",
+        "0x373A8D8",
+        "0x373A908",
+        "0x373A9D0",
+        "0x373A9E8"
+      ],
+      "reason": "§16.1/§16.2 表里的**文件偏移与节大小**（非 VA）：0x42BA00/0x42BE00/0x2AFC200/0x2F28000/0xB1AA00/0x3A42A00/0x28D600 是 PE 节 raw/rawsize，0x373A*** 是常量簇的文件偏移；0x182F2A000/0x183A45000 是节表 VA 列（节起点，不是方法起始）"
     }
   ],
   "data_refs": [
@@ -333,7 +364,7 @@
     }
   ],
   "doc_sections": {
-    "$comment": "docs/08 §14.1 节表，逐行与 PE 头实测比对（VA/文件偏移/原始大小）。",
+    "$comment": "docs/08 §16.1 节表（1.0.5），逐行与 PE 头实测比对（VA/文件偏移/原始大小）。",
     "doc": "docs/08-常量设计要点与待办.md",
     "rows": [
       {
@@ -346,73 +377,73 @@
         "name": "il2cpp",
         "va": "0x18042d000",
         "raw": "0x42be00",
-        "rawsize": "0x2af5e00"
+        "rawsize": "0x2afc200"
       },
       {
         "name": ".rdata",
-        "va": "0x182f23000",
-        "raw": "0x2f21c00",
-        "rawsize": "0xb19c00"
+        "va": "0x182f2a000",
+        "raw": "0x2f28000",
+        "rawsize": "0xb1aa00"
       },
       {
         "name": ".data",
-        "va": "0x183a3d000",
-        "raw": "0x3a3b800",
-        "rawsize": "0x28d200"
+        "va": "0x183a45000",
+        "raw": "0x3a42a00",
+        "rawsize": "0x28d600"
       }
     ]
   },
   "doc_constants": {
-    "$comment": "1.0.4 常量簇由 0x183681*** 移至 0x183735***（.data）：f32 区 0x183735000-0x183735220、f64 区 0x183735260-0x1837353d8；值按精确字节搜索+读回验证定位。",
+    "$comment": "1.0.5 常量簇由 0x183735*** 移至 0x18373C8**（仍 .rdata）：f32 仅 1.1；f64 0.3/0.8/0.85/0.9 紧邻、1.3、50/100 在后；值按精确字节搜索 + Rip 引用数复核定位。",
     "doc": "docs/08-常量设计要点与待办.md",
     "rows": [
       {
         "name": "命中浮动上界",
         "value": 1.1,
-        "va_old": "0x18364F914",
-        "va_new": "0x1837351fc"
+        "va_old": "0x1837351fc",
+        "va_new": "0x18373C80C"
       },
       {
         "name": "受伤阈值",
         "value": 0.3,
-        "va_old": "0x18364F728",
-        "va_new": "0x183735260"
+        "va_old": "0x183735260",
+        "va_new": "0x18373C870"
       },
       {
         "name": "健康阈值",
         "value": 0.8,
-        "va_old": "0x18364F83C",
-        "va_new": "0x1837352b8"
+        "va_old": "0x1837352b8",
+        "va_new": "0x18373C8C8"
       },
       {
         "name": "属性数值封顶",
         "value": 0.85,
-        "va_old": "0x18364F860",
-        "va_new": "0x1837352c0"
+        "va_old": "0x1837352c0",
+        "va_new": "0x18373C8D0"
       },
       {
         "name": "命中浮动下界",
         "value": 0.9,
-        "va_old": "0x18364F87C",
-        "va_new": "0x1837352c8"
+        "va_old": "0x1837352c8",
+        "va_new": "0x18373C8D8"
       },
       {
         "name": "易伤乘区",
         "value": 1.3,
-        "va_old": "0x18364F938",
-        "va_new": "0x1837352f8"
+        "va_old": "0x1837352f8",
+        "va_new": "0x18373C908"
       },
       {
         "name": "护甲分母",
         "value": 50.0,
-        "va_old": "0x18364FAD0",
-        "va_new": "0x1837353c0"
+        "va_old": "0x1837353c0",
+        "va_new": "0x18373C9D0"
       },
       {
         "name": "主属性分母",
         "value": 100.0,
-        "va_old": "0x18364FAE8",
-        "va_new": "0x1837353d8"
+        "va_old": "0x1837353d8",
+        "va_new": "0x18373C9E8"
       }
     ]
   },
@@ -597,44 +628,62 @@
       {
         "path": "generated_item_klass",
         "mode": "klass"
+      },
+      {
+        "path": "rune_manager",
+        "klass": "RuneManager",
+        "mode": "rva",
+        "keep": [
+          "getter_rva"
+        ]
+      },
+      {
+        "path": "generated_items.scan_rvas",
+        "klass": "gw",
+        "mode": "rva"
+      },
+      {
+        "path": "paragon.anchor_rvas",
+        "klass": "ij",
+        "mode": "rva"
       }
     ]
   },
   "doc_fingerprints": {
     "$comment": "文档里写的构建 SHA 必须与磁盘上的游戏文件一致（双向：文档要记录它、它要等于实测值）。为什么需要：§12.5 的 CodeRegistration / MetadataRegistration 这类导出指针当期无锚点可查，唯一能锚的就是「这份文档描述的就是这份构建」——补丁后这里先红，避免那些指针静默过期。",
     "doc": "docs/08-常量设计要点与待办.md",
-    "game_assembly_sha256": "de0896d9f6a20ed7b4137198fef86ba6a029ce001e01617c9aae78c1682d4113"
+    "game_assembly_sha256": "a70ffe4a9888a720df9f9ff3f0d3efefaf07a734a5600b2c561686253ffa926f"
   },
   "falsify": {
     "$comment": "证伪用例：故意把已知有效地址改错一位/改成越界值，体检必须报「已失效」。任何一条没被拦下即视为自检失效（退出码非 0）。",
     "cases": [
       {
-        "token": "0x180567341",
+        "token": "0x18056BFD1",
         "expect": "stale",
-        "why": "Character.CalcDamage 当期 0x1805670C0 末位+1，必须判失效"
+        "why": "Player.CalcDamage 当期 0x18056BFD0 末位+1，必须判失效"
       },
       {
-        "token": "0x1805670C1",
+        "token": "0x1804B81C1",
         "expect": "stale",
-        "why": "Player.CalcDamage 当期 0x1805670C0 末位+1"
+        "why": "StatCap.GetCap 当期 0x1804B81C0 末位+1，必须判失效"
       },
       {
-        "token": "0x84BD51",
+        "token": "0x851A71",
         "expect": "stale",
-        "why": "SaveSystem.SerializeContainer 当期 0x84BD50 末位+1（RVA）"
+        "why": "SaveSystem.SerializeContainer 当期 0x851A70 末位+1（RVA）"
       },
       {
-        "token": "0x1837352C1",
+        "token": "0x18373C8D1",
         "expect": "stale",
-        "why": "常量 0.85 新址 0x1837352C0 末位+1（数据地址）"
+        "why": "常量 0.85 新址 0x18373C8D0 末位+1（数据地址）"
       },
       {
         "token": "0x183A62171",
         "expect": "stale",
-        "why": "当期元数据槽末位+1：当期表查不到，必须落回人工确认"
+        "why": "越界/非条目地址必须落回人工确认（不允许判绿）"
       },
       {
-        "token": "0x1805670C0",
+        "token": "0x18056BFD0",
         "expect": "valid",
         "why": "真值对照：当期 Player.CalcDamage 必须判有效"
       }

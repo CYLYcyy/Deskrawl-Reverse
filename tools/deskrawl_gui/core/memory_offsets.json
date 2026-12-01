@@ -5,9 +5,9 @@
   "fingerprints": {
     "$comment": "P2 版本指纹（2026-11-12 补丁 1.0.4 后实测）。导入前校验：任一不符即拒绝导入并提示重新导出 schema/so_dump。游戏目录可用环境变量 DESKRAWL_GAME 覆盖。",
     "game_dir": "C:\\Program Files\\Steam\\steamapps\\common\\Deskrawl",
-    "game_assembly_sha256": "de0896d9f6a20ed7b4137198fef86ba6a029ce001e01617c9aae78c1682d4113",
-    "global_metadata_sha256": "6637c2fcf57dc7d8b8d98ebb733b2b7f5054e355772fd82f1060c68e16f4ae45",
-    "so_dump_itemdata_entries": 391
+    "game_assembly_sha256": "a70ffe4a9888a720df9f9ff3f0d3efefaf07a734a5600b2c561686253ffa926f",
+    "global_metadata_sha256": "f43b8e96f886920926079e571c44859ea3376d426910db3042f09c71225b9428",
+    "so_dump_itemdata_entries": 406
   },
   "il2cpp": {
     "static_fields": "0xB8",
@@ -25,32 +25,32 @@
   },
   "singleton_getters": {
     "GameManager": {
-      "rva": "0x805880",
+      "rva": "0x80ed80",
       "klass": "GameManager",
-      "method": "dsl()"
+      "method": "dsr()"
     },
     "Inventory": {
-      "rva": "0x548050",
+      "rva": "0x54c5d0",
       "klass": "Inventory",
-      "method": "ftk()"
+      "method": "ftu()"
     },
     "Storage": {
-      "rva": "0x57ac80",
+      "rva": "0x57fbc0",
       "klass": "Storage",
-      "method": "gjf()"
+      "method": "gjt()"
     },
     "EquipmentManager": {
-      "rva": "0x7fd160",
+      "rva": "0x806660",
       "klass": "EquipmentManager",
-      "method": "dli()"
+      "method": "dlo()"
     }
   },
   "save_system": {
     "anchor_rvas": [
-      "0x84BD50",
-      "0x84B8D0",
-      "0x84B4B0",
-      "0x84D680"
+      "0x851a70",
+      "0x8515f0",
+      "0x8511d0",
+      "0x8533a0"
     ],
     "klass": "SaveSystem",
     "field_slot_index": "0x24",
@@ -65,13 +65,13 @@
   },
   "generated_items": {
     "scan_rvas": [
-      "0x81DE50",
-      "0x81DC80",
-      "0x81DBD0"
+      "0x827420",
+      "0x827250",
+      "0x8271A0"
     ],
     "klass": "gw",
     "items": "0x0",
-    "$comment": "1.0.4 静态注册类为 gw（dump.cs TypeDefIndex 6100），静态字段 okr: Dictionary<string, GeneratedItemData>@static_fields+0x0；扫描方法 dyh@0x81DE50 / dye@0x81DC80 / dyd@0x81DBD0。旧 1.0.3 gm.drc/dqz/dqy@0x795720/0x7955A0/0x7954F0 已失效。"
+    "$comment": "1.0.5 静态注册类仍为 gw（TypeDefIndex 6100），静态字段 olr: Dictionary<string, GeneratedItemData>@static_fields+0x0；扫描方法 dyn@0x827420 / dyk@0x827250 / dyj@0x8271A0。旧 1.0.4 dyh@0x81DE50 / dye@0x81DC80 / dyd@0x81DBD0 已失效。"
   },
   "game_manager": {
     "combat_controller": "0x48",
@@ -250,11 +250,11 @@
     "ptr": "0x18"
   },
   "paragon": {
-    "$comment": "巅峰点数分配：1.0.4 静态管理器为 dump.cs ij（TypeDefIndex 6162），static_fields +0x40 = Dictionary<StatType,int> osp；锚点 ekr(StatType)@0x4ED180 / ekq()@0x4ECF40 / eko()@0x4ECE20。旧 1.0.3 hk 类锚点 0x7B4610/0x7B5E50 已失效。条目 stride 0x10：hashCode@0/next@4/key@8/value@C，数据区 @+0x20。定位走锚点方法用法槽 + 容器形状/值域双校验。",
+    "$comment": "巅峰点数分配：1.0.5 静态管理器仍为 dump.cs ij（TypeDefIndex 6162），static_fields +0x40 = Dictionary<StatType,int> otr（原 osp）；锚点 ekz(StatType)@0x4F1FB0 / eky()@0x4F1D70 / ekw()@0x4F1C50（类内 26 个方法整体平移，按「同签名组 + 组内序位」对齐）。旧 1.0.4 ekr@0x4ED180 / ekq@0x4ECF40 / eko@0x4ECE20 已失效。条目 stride 0x10：hashCode@0/next@4/key@8/value@C，数据区 @+0x20。定位走锚点方法用法槽 + 容器形状/值域双校验。",
     "anchor_rvas": [
-      "0x4ED180",
-      "0x4ECF40",
-      "0x4ECE20"
+      "0x4F1FB0",
+      "0x4F1D70",
+      "0x4F1C50"
     ],
     "static_dict": "0x40",
     "entries": "0x18",
@@ -265,8 +265,8 @@
     "value": "0xC"
   },
   "rune_manager": {
-    "$comment": "符文槽（RuneManager，类名未混淆；单例 getter ebx@0x7B97E0，2026-10-16 1.0.3 重算，旧 eap@0x7ACB30）：runes = RuneData[]（6 槽，元素为 ItemData 子类，名称走 SaveSystem 名称倒排 name_map）；uids = string[]（6 槽实例 UID，经 uid2gid → rune_level@0x28 取符文等级）。符文同时提供属性（RuneData.Attributes）与「技能等级+N」（AbilityLevels）——旋风斩 10+8=18 级的唯一来源。",
-    "getter_rva": "0x4F2190",
+    "$comment": "符文槽（RuneManager，类名未混淆；单例 getter emw@0x4F6FB0，2026-12-01 1.0.5 重算，旧 1.0.4 emo@0x4F2190）：runes = RuneData[]（6 槽，元素为 ItemData 子类，名称走 SaveSystem 名称倒排 name_map）；uids = string[]（6 槽实例 UID，经 uid2gid → rune_level@0x28 取符文等级）。字段偏移 0x30/0x38/0x40 在 1.0.5 未变。",
+    "getter_rva": "0x4F6FB0",
     "klass": "RuneManager",
     "runes": "0x30",
     "uids": "0x38",

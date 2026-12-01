@@ -1,10 +1,10 @@
 {
   "$comment": "语义别名表：文档与脚本引用左边的语义名（稳定），右边是每版都会重新生成的混淆名与地址。维护方式：build_aliases.py --check 按「类 + 归一化签名 + Slot」比对当期 dump.cs；--write 在补丁后刷新 current 并把上一版压入 history。条目只增不减。",
   "build": {
-    "game_assembly_sha256": "de0896d9f6a20ed7b4137198fef86ba6a029ce001e01617c9aae78c1682d4113",
-    "global_metadata_sha256": "6637c2fcf57dc7d8b8d98ebb733b2b7f5054e355772fd82f1060c68e16f4ae45",
-    "dumped_at": "2026-11-25",
-    "base_ref_note": "1.0.4：补丁前 dump.cs 未纳入 git（被 .gitignore 排除），无旧构建可回验 history；history 校验按设计跳过（非放行，仅校验当期）"
+    "game_assembly_sha256": "a70ffe4a9888a720df9f9ff3f0d3efefaf07a734a5600b2c561686253ffa926f",
+    "global_metadata_sha256": "f43b8e96f886920926079e571c44859ea3376d426910db3042f09c71225b9428",
+    "dumped_at": "2026-12-01",
+    "base_ref_note": "1.0.5：补丁前 dump.cs 仍未纳入 git（.gitignore 排除），history 回验按设计跳过（非放行，只校验当期）；旧构建对照用 rva_audit --base-dump 传入本地副本"
   },
   "aliases": {
     "GameConfig.UpgradeRecipe": {
@@ -14,11 +14,17 @@
       "锚定依据": "全 dump 唯一「(ItemRarity)→RecipeData」签名；类形状自证（GameConfig 其余 ccx/ccy/ccz 同为「枚举→配置」形状）",
       "current": {
         "klass": "GameConfig",
-        "name": "cig",
-        "rva": "0x7941e0",
-        "va": "0x1807941e0"
+        "name": "cih",
+        "rva": "0x79cc60",
+        "va": "0x18079cc60"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "GameConfig",
+          "name": "cig",
+          "rva": "0x7941e0"
+        },
         {
           "build": "de0896d9…",
           "klass": "GameConfig",
@@ -46,12 +52,18 @@
       "signature": "public static int <m>() { }",
       "锚定依据": "语义锚定：UpgradePanelUI.gcv 里与 GeneratedItemData.UpgradeLevel(0x20) 比较、驱动 MaxLevelSection 的那个 static int()；其类（强化服务，当期名 ip）兼有 (ItemData,string)→List<CraftingIngredient> 方法",
       "current": {
-        "klass": "kc",
-        "name": "fgj",
-        "rva": "0x518cf0",
-        "va": "0x180518cf0"
+        "klass": "ka",
+        "name": "fgp",
+        "rva": "0x51c560",
+        "va": "0x18051c560"
       },
       "history": [
+        {
+          "build": "a70ffe4a…",
+          "klass": "ka",
+          "name": "fgj",
+          "rva": "0x518cf0"
+        },
         {
           "build": "f8221364…",
           "klass": "ip",
@@ -73,12 +85,18 @@
       "signature": "public static List<CraftingIngredient> <m>(ItemData a, string b) { }",
       "锚定依据": "全 dump 唯一「(ItemData,string)→List<CraftingIngredient>」签名；类形状自证（同类还有 epq/eps/epw 三个 (ItemData,string)→bool）",
       "current": {
-        "klass": "kc",
-        "name": "fgl",
-        "rva": "0x518ff0",
-        "va": "0x180518ff0"
+        "klass": "ka",
+        "name": "fgr",
+        "rva": "0x51c860",
+        "va": "0x18051c860"
       },
       "history": [
+        {
+          "build": "a70ffe4a…",
+          "klass": "ka",
+          "name": "fgl",
+          "rva": "0x518ff0"
+        },
         {
           "build": "f8221364…",
           "klass": "ip",
@@ -102,11 +120,17 @@
       "锚定依据": "同类同签名 + Slot",
       "current": {
         "klass": "Character",
-        "name": "boq",
-        "rva": "0x6960a0",
-        "va": "0x1806960a0"
+        "name": "bov",
+        "rva": "0x696e00",
+        "va": "0x180696e00"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "Character",
+          "name": "boq",
+          "rva": "0x6960a0"
+        },
         {
           "build": "de0896d9…",
           "klass": "Character",
@@ -140,11 +164,17 @@
       "锚定依据": "同类同签名 + Slot",
       "current": {
         "klass": "Player",
-        "name": "boq",
-        "rva": "0x5670c0",
-        "va": "0x1805670c0"
+        "name": "bov",
+        "rva": "0x56bfd0",
+        "va": "0x18056bfd0"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "Player",
+          "name": "boq",
+          "rva": "0x5670c0"
+        },
         {
           "build": "de0896d9…",
           "klass": "Player",
@@ -178,11 +208,17 @@
       "锚定依据": "同类同签名 + Slot",
       "current": {
         "klass": "Character",
-        "name": "bpp",
-        "rva": "0x697240",
-        "va": "0x180697240"
+        "name": "bpu",
+        "rva": "0x697fa0",
+        "va": "0x180697fa0"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "Character",
+          "name": "bpp",
+          "rva": "0x697240"
+        },
         {
           "build": "de0896d9…",
           "klass": "Character",
@@ -216,11 +252,17 @@
       "锚定依据": "同类同签名 + Slot（Character 的 Slot 16；补丁前文档未记录该槽位，属 2026-10-12 新增结论）",
       "current": {
         "klass": "Character",
-        "name": "bpt",
-        "rva": "0x6978b0",
-        "va": "0x1806978b0"
+        "name": "bpy",
+        "rva": "0x698610",
+        "va": "0x180698610"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "Character",
+          "name": "bpt",
+          "rva": "0x6978b0"
+        },
         {
           "build": "de0896d9…",
           "klass": "Character",
@@ -250,11 +292,17 @@
       "锚定依据": "类内同签名唯一（DamageOverTimeBehavior 其余方法参数各异）",
       "current": {
         "klass": "DamageOverTimeBehavior",
-        "name": "bbu",
-        "rva": "0x4bb890",
-        "va": "0x1804bb890"
+        "name": "bbv",
+        "rva": "0x4bbff0",
+        "va": "0x1804bbff0"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "DamageOverTimeBehavior",
+          "name": "bbu",
+          "rva": "0x4bb890"
+        },
         {
           "build": "de0896d9…",
           "klass": "DamageOverTimeBehavior",
@@ -284,11 +332,17 @@
       "锚定依据": "同类同签名 + Slot",
       "current": {
         "klass": "Character",
-        "name": "bpq",
-        "rva": "0x697320",
-        "va": "0x180697320"
+        "name": "bpv",
+        "rva": "0x698080",
+        "va": "0x180698080"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "Character",
+          "name": "bpq",
+          "rva": "0x697320"
+        },
         {
           "build": "de0896d9…",
           "klass": "Character",
@@ -322,11 +376,17 @@
       "锚定依据": "同类同签名 + Slot",
       "current": {
         "klass": "Character",
-        "name": "bpv",
-        "rva": "0x697a00",
-        "va": "0x180697a00"
+        "name": "bqa",
+        "rva": "0x698760",
+        "va": "0x180698760"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "Character",
+          "name": "bpv",
+          "rva": "0x697a00"
+        },
         {
           "build": "de0896d9…",
           "klass": "Character",
@@ -360,11 +420,17 @@
       "锚定依据": "同类同签名 + Slot",
       "current": {
         "klass": "Character",
-        "name": "bpz",
-        "rva": "0x698180",
-        "va": "0x180698180"
+        "name": "bqe",
+        "rva": "0x698ee0",
+        "va": "0x180698ee0"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "Character",
+          "name": "bpz",
+          "rva": "0x698180"
+        },
         {
           "build": "de0896d9…",
           "klass": "Character",
@@ -398,11 +464,17 @@
       "锚定依据": "同类同签名 + Slot",
       "current": {
         "klass": "Character",
-        "name": "bpy",
-        "rva": "0x698100",
-        "va": "0x180698100"
+        "name": "bqd",
+        "rva": "0x698e60",
+        "va": "0x180698e60"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "Character",
+          "name": "bpy",
+          "rva": "0x698100"
+        },
         {
           "build": "de0896d9…",
           "klass": "Character",
@@ -436,11 +508,17 @@
       "锚定依据": "同类同签名 + Slot",
       "current": {
         "klass": "Character",
-        "name": "bpn",
-        "rva": "0x4bf850",
-        "va": "0x1804bf850"
+        "name": "bps",
+        "rva": "0x4c0030",
+        "va": "0x1804c0030"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "Character",
+          "name": "bpn",
+          "rva": "0x4bf850"
+        },
         {
           "build": "de0896d9…",
           "klass": "Character",
@@ -474,11 +552,17 @@
       "锚定依据": "同类同签名 + Slot",
       "current": {
         "klass": "Character",
-        "name": "bod",
-        "rva": "0x695cc0",
-        "va": "0x180695cc0"
+        "name": "boi",
+        "rva": "0x696a20",
+        "va": "0x180696a20"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "Character",
+          "name": "bod",
+          "rva": "0x695cc0"
+        },
         {
           "build": "de0896d9…",
           "klass": "Character",
@@ -512,11 +596,17 @@
       "锚定依据": "同类同签名 + Slot",
       "current": {
         "klass": "Player",
-        "name": "bod",
-        "rva": "0x550390",
-        "va": "0x180550390"
+        "name": "boi",
+        "rva": "0x554910",
+        "va": "0x180554910"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "Player",
+          "name": "bod",
+          "rva": "0x550390"
+        },
         {
           "build": "de0896d9…",
           "klass": "Player",
@@ -550,11 +640,17 @@
       "锚定依据": "同类同签名 + Slot",
       "current": {
         "klass": "Player",
-        "name": "boc",
-        "rva": "0x54f950",
-        "va": "0x18054f950"
+        "name": "boh",
+        "rva": "0x553ed0",
+        "va": "0x180553ed0"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "Player",
+          "name": "boc",
+          "rva": "0x54f950"
+        },
         {
           "build": "de0896d9…",
           "klass": "Player",
@@ -588,11 +684,17 @@
       "锚定依据": "全 dump 唯一「(StatType, List<ValueTuple<StatType,StatType,double,StatusEffectData>>)→double」签名；Player.PanelStat 内两处调用（+0x328/+0x370）",
       "current": {
         "klass": "Player",
-        "name": "fvx",
-        "rva": "0x5520f0",
-        "va": "0x1805520f0"
+        "name": "fwh",
+        "rva": "0x556670",
+        "va": "0x180556670"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "Player",
+          "name": "fvx",
+          "rva": "0x5520f0"
+        },
         {
           "build": "de0896d9…",
           "klass": "Player",
@@ -608,11 +710,17 @@
       "锚定依据": "同类同签名 + Slot",
       "current": {
         "klass": "Player",
-        "name": "fux",
-        "rva": "0x54b9b0",
-        "va": "0x18054b9b0"
+        "name": "fvh",
+        "rva": "0x54ff30",
+        "va": "0x18054ff30"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "Player",
+          "name": "fux",
+          "rva": "0x54b9b0"
+        },
         {
           "build": "de0896d9…",
           "klass": "Player",
@@ -646,12 +754,18 @@
       "锚定依据": "当期 fvj@0x550610 反汇编实证：访问 Player +0x3A8/+0x3B0（= nuf/nug 两张条件属性表，见 memory_offsets.json；旧 +0x358/+0x360 属 1.0.3）",
       "current": {
         "klass": "Player",
-        "name": "fvj",
-        "rva": "0x550610",
-        "va": "0x180550610",
+        "name": "fvt",
+        "rva": "0x554b90",
+        "va": "0x180554b90",
         "ordinal": 0
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "Player",
+          "name": "fvj",
+          "rva": "0x550610"
+        },
         {
           "build": "de0896d9…",
           "klass": "Player",
@@ -687,11 +801,17 @@
       "锚定依据": "同类同签名 + Slot",
       "current": {
         "klass": "Player",
-        "name": "gby",
-        "rva": "0x561b30",
-        "va": "0x180561b30"
+        "name": "gci",
+        "rva": "0x566030",
+        "va": "0x180566030"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "Player",
+          "name": "gby",
+          "rva": "0x561b30"
+        },
         {
           "build": "de0896d9…",
           "klass": "Player",
@@ -725,11 +845,17 @@
       "锚定依据": "同类同签名 + Slot",
       "current": {
         "klass": "StatusEffectController",
-        "name": "bky",
-        "rva": "0x4e8000",
-        "va": "0x1804e8000"
+        "name": "blc",
+        "rva": "0x4e89d0",
+        "va": "0x1804e89d0"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "StatusEffectController",
+          "name": "bky",
+          "rva": "0x4e8000"
+        },
         {
           "build": "de0896d9…",
           "klass": "StatusEffectController",
@@ -762,11 +888,17 @@
       "锚定依据": "同类同签名 + Slot",
       "current": {
         "klass": "bj",
-        "name": "bae",
-        "rva": "0x4b7c20",
-        "va": "0x1804b7c20"
+        "name": "baf",
+        "rva": "0x4b8290",
+        "va": "0x1804b8290"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "bj",
+          "name": "bae",
+          "rva": "0x4b7c20"
+        },
         {
           "build": "de0896d9…",
           "klass": "bh",
@@ -799,11 +931,17 @@
       "锚定依据": "全 dump 唯一「(StatType)→double」签名（同类 Clamp 为 (StatType,double)→double，另 ww/wz/xa 三元组形状自证）",
       "current": {
         "klass": "bj",
-        "name": "bac",
-        "rva": "0x4b7b50",
-        "va": "0x1804b7b50"
+        "name": "bad",
+        "rva": "0x4b81c0",
+        "va": "0x1804b81c0"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "bj",
+          "name": "bac",
+          "rva": "0x4b7b50"
+        },
         {
           "build": "de0896d9…",
           "klass": "bh",
@@ -828,10 +966,16 @@
       "current": {
         "klass": "ItemizationConfig",
         "name": "cctor",
-        "rva": "0x79aff0",
-        "va": "0x18079aff0"
+        "rva": "0x7a3c70",
+        "va": "0x1807a3c70"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "ItemizationConfig",
+          "name": "cctor",
+          "rva": "0x79aff0"
+        },
         {
           "build": "de0896d9…",
           "klass": "ItemizationConfig",
@@ -865,11 +1009,17 @@
       "锚定依据": "同类同签名 + Slot",
       "current": {
         "klass": "ObscuredInt",
-        "name": "liw",
+        "name": "ljx",
         "rva": "0x4608e0",
         "va": "0x1804608e0"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "ObscuredInt",
+          "name": "liw",
+          "rva": "0x4608e0"
+        },
         {
           "build": "de0896d9…",
           "klass": "ObscuredInt",
@@ -903,11 +1053,17 @@
       "锚定依据": "同类同签名 + Slot",
       "current": {
         "klass": "ObscuredFloat",
-        "name": "lgx",
+        "name": "lhy",
         "rva": "0x45f850",
         "va": "0x18045f850"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "ObscuredFloat",
+          "name": "lgx",
+          "rva": "0x45f850"
+        },
         {
           "build": "de0896d9…",
           "klass": "ObscuredFloat",
@@ -941,11 +1097,17 @@
       "锚定依据": "同类同签名 + Slot",
       "current": {
         "klass": "ObscuredDouble",
-        "name": "lfw",
+        "name": "lgx",
         "rva": "0x45ec30",
         "va": "0x18045ec30"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "ObscuredDouble",
+          "name": "lfw",
+          "rva": "0x45ec30"
+        },
         {
           "build": "de0896d9…",
           "klass": "ObscuredDouble",
@@ -979,12 +1141,18 @@
       "锚定依据": "指令级反汇编：0x180451340 = `sub rcx,rdx; xor rcx,rdx; mov rax,rcx; ret`（解密 (hidden−key)^key），而 0x180451330 = `xor rcx,rdx; lea rax,[rdx+rcx]`（加密 key+(value^key)）——成对函数，解密在 0x451340；另与「同签名组序位 + 类整体位移 −0x1000 + 同址条目序」三重一致。REA 看不到函数体（dump 登记为共享泛型条目），故证据取自 capstone 逐字节反汇编",
       "current": {
         "klass": "ObscuredLong",
-        "name": "ljh",
+        "name": "lki",
         "rva": "0x45d400",
         "va": "0x18045d400",
         "ordinal": 1
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "ObscuredLong",
+          "name": "ljh",
+          "rva": "0x45d400"
+        },
         {
           "build": "de0896d9…",
           "klass": "ObscuredLong",
@@ -1020,11 +1188,17 @@
       "锚定依据": "同类同签名 + Slot",
       "current": {
         "klass": "SaveSystem",
-        "name": "eti",
-        "rva": "0x84bd50",
-        "va": "0x18084bd50"
+        "name": "etm",
+        "rva": "0x851a70",
+        "va": "0x180851a70"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "SaveSystem",
+          "name": "eti",
+          "rva": "0x84bd50"
+        },
         {
           "build": "de0896d9…",
           "klass": "SaveSystem",
@@ -1058,11 +1232,17 @@
       "锚定依据": "同类同签名 + Slot",
       "current": {
         "klass": "SaveSystem",
-        "name": "evu",
-        "rva": "0x8618d0",
-        "va": "0x1808618d0"
+        "name": "evx",
+        "rva": "0x866850",
+        "va": "0x180866850"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "SaveSystem",
+          "name": "evu",
+          "rva": "0x8618d0"
+        },
         {
           "build": "de0896d9…",
           "klass": "SaveSystem",
@@ -1096,11 +1276,17 @@
       "锚定依据": "同类同签名 + Slot",
       "current": {
         "klass": "SaveSystem",
-        "name": "etf",
-        "rva": "0x84b8d0",
-        "va": "0x18084b8d0"
+        "name": "etj",
+        "rva": "0x8515f0",
+        "va": "0x1808515f0"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "SaveSystem",
+          "name": "etf",
+          "rva": "0x84b8d0"
+        },
         {
           "build": "de0896d9…",
           "klass": "SaveSystem",
@@ -1134,11 +1320,17 @@
       "锚定依据": "同类同签名 + Slot",
       "current": {
         "klass": "SaveSystem",
-        "name": "etd",
-        "rva": "0x84b4b0",
-        "va": "0x18084b4b0"
+        "name": "eth",
+        "rva": "0x8511d0",
+        "va": "0x1808511d0"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "SaveSystem",
+          "name": "etd",
+          "rva": "0x84b4b0"
+        },
         {
           "build": "de0896d9…",
           "klass": "SaveSystem",
@@ -1172,11 +1364,17 @@
       "锚定依据": "同类同签名 + Slot",
       "current": {
         "klass": "SaveSystem",
-        "name": "etz",
-        "rva": "0x84d680",
-        "va": "0x18084d680"
+        "name": "eud",
+        "rva": "0x8533a0",
+        "va": "0x1808533a0"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "SaveSystem",
+          "name": "etz",
+          "rva": "0x84d680"
+        },
         {
           "build": "de0896d9…",
           "klass": "SaveSystem",
@@ -1208,12 +1406,18 @@
       "signature": "public static Task<bool> <m>(string a, string b) { }",
       "锚定依据": "iw 同名类形状自证不足（签名交集 0/5），判为撞名；类形状匹配（iw → je）",
       "current": {
-        "klass": "kr",
-        "name": "fmn",
-        "rva": "0x52e8d0",
-        "va": "0x18052e8d0"
+        "klass": "kp",
+        "name": "fmt",
+        "rva": "0x532170",
+        "va": "0x180532170"
       },
       "history": [
+        {
+          "build": "a70ffe4a…",
+          "klass": "kp",
+          "name": "fmn",
+          "rva": "0x52e8d0"
+        },
         {
           "build": "de0896d9…",
           "klass": "jg",
@@ -1245,12 +1449,18 @@
       "signature": "private static byte[] <m>(string a) { }",
       "锚定依据": "类形状匹配（it → jb）",
       "current": {
-        "klass": "ko",
-        "name": "fmc",
-        "rva": "0x52cf70",
-        "va": "0x18052cf70"
+        "klass": "km",
+        "name": "fmi",
+        "rva": "0x530810",
+        "va": "0x180530810"
       },
       "history": [
+        {
+          "build": "a70ffe4a…",
+          "klass": "km",
+          "name": "fmc",
+          "rva": "0x52cf70"
+        },
         {
           "build": "de0896d9…",
           "klass": "jd",
@@ -1282,13 +1492,19 @@
       "signature": "private static byte[] <m>() { }",
       "锚定依据": "REA 反编译 FUN_1807f6450 证实形状：`return Sha256(cached-string)`（与 MacKey 同构，仅缓存串字段不同，差 8 字节）；两者的内部分配由同签名组序位 + 类整体位移两规则一致给出",
       "current": {
-        "klass": "ko",
-        "name": "fmd",
-        "rva": "0x52d170",
-        "va": "0x18052d170",
+        "klass": "km",
+        "name": "fmj",
+        "rva": "0x530a10",
+        "va": "0x180530a10",
         "ordinal": 0
       },
       "history": [
+        {
+          "build": "a70ffe4a…",
+          "klass": "km",
+          "name": "fmd",
+          "rva": "0x52d170"
+        },
         {
           "build": "de0896d9…",
           "klass": "jd",
@@ -1322,13 +1538,19 @@
       "signature": "private static byte[] <m>() { }",
       "锚定依据": "REA 反编译 FUN_1807f64b0 证实形状：`return Sha256(cached-string)`（与 FileKey 同构，仅缓存串字段不同，差 8 字节）；两者的内部分配由同签名组序位 + 类整体位移两规则一致给出",
       "current": {
-        "klass": "ko",
-        "name": "fme",
-        "rva": "0x52d1d0",
-        "va": "0x18052d1d0",
+        "klass": "km",
+        "name": "fmk",
+        "rva": "0x530a70",
+        "va": "0x180530a70",
         "ordinal": 1
       },
       "history": [
+        {
+          "build": "a70ffe4a…",
+          "klass": "km",
+          "name": "fme",
+          "rva": "0x52d1d0"
+        },
         {
           "build": "de0896d9…",
           "klass": "jd",
@@ -1362,12 +1584,18 @@
       "signature": "public static byte[] <m>(string a) { }",
       "锚定依据": "类形状匹配（it → jb）",
       "current": {
-        "klass": "ko",
-        "name": "fmh",
-        "rva": "0x52d360",
-        "va": "0x18052d360"
+        "klass": "km",
+        "name": "fmn",
+        "rva": "0x530c00",
+        "va": "0x180530c00"
       },
       "history": [
+        {
+          "build": "a70ffe4a…",
+          "klass": "km",
+          "name": "fmh",
+          "rva": "0x52d360"
+        },
         {
           "build": "de0896d9…",
           "klass": "jd",
@@ -1399,12 +1627,18 @@
       "signature": "public static bool <m>(byte[] a, out string b, out bool c) { }",
       "锚定依据": "类形状匹配（it → jb）",
       "current": {
-        "klass": "ko",
-        "name": "fmi",
-        "rva": "0x52de00",
-        "va": "0x18052de00"
+        "klass": "km",
+        "name": "fmo",
+        "rva": "0x5316a0",
+        "va": "0x1805316a0"
       },
       "history": [
+        {
+          "build": "a70ffe4a…",
+          "klass": "km",
+          "name": "fmi",
+          "rva": "0x52de00"
+        },
         {
           "build": "de0896d9…",
           "klass": "jd",
@@ -1436,12 +1670,18 @@
       "signature": "public static bool <m>(byte[] a) { }",
       "锚定依据": "类形状匹配（it → jb）",
       "current": {
-        "klass": "ko",
-        "name": "fmf",
-        "rva": "0x52d230",
-        "va": "0x18052d230"
+        "klass": "km",
+        "name": "fml",
+        "rva": "0x530ad0",
+        "va": "0x180530ad0"
       },
       "history": [
+        {
+          "build": "a70ffe4a…",
+          "klass": "km",
+          "name": "fmf",
+          "rva": "0x52d230"
+        },
         {
           "build": "de0896d9…",
           "klass": "jd",
@@ -1473,12 +1713,18 @@
       "signature": "private static bool <m>(byte[] a, byte[] b) { }",
       "锚定依据": "类形状匹配（it → jb）",
       "current": {
-        "klass": "ko",
-        "name": "fmg",
-        "rva": "0x52d2f0",
-        "va": "0x18052d2f0"
+        "klass": "km",
+        "name": "fmm",
+        "rva": "0x530b90",
+        "va": "0x180530b90"
       },
       "history": [
+        {
+          "build": "a70ffe4a…",
+          "klass": "km",
+          "name": "fmg",
+          "rva": "0x52d2f0"
+        },
         {
           "build": "de0896d9…",
           "klass": "jd",
@@ -1510,12 +1756,18 @@
       "signature": "private static void .<m>() { }",
       "锚定依据": "类形状匹配（it → jb → jd；1.0.3 里 `jb` 是撞名类，真身 `jd`）",
       "current": {
-        "klass": "ko",
+        "klass": "km",
         "name": "cctor",
-        "rva": "0x52e730",
-        "va": "0x18052e730"
+        "rva": "0x531fd0",
+        "va": "0x180531fd0"
       },
       "history": [
+        {
+          "build": "a70ffe4a…",
+          "klass": "km",
+          "name": "cctor",
+          "rva": "0x52e730"
+        },
         {
           "build": "de0896d9…",
           "klass": "jd",
@@ -1549,10 +1801,16 @@
       "current": {
         "klass": "gu",
         "name": "cctor",
-        "rva": "0x81ca50",
-        "va": "0x18081ca50"
+        "rva": "0x825f10",
+        "va": "0x180825f10"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "gu",
+          "name": "cctor",
+          "rva": "0x81ca50"
+        },
         {
           "build": "de0896d9…",
           "klass": "gk",
@@ -1585,11 +1843,17 @@
       "锚定依据": "跨类唯一同签名候选",
       "current": {
         "klass": "gv",
-        "name": "dxv",
-        "rva": "0x81d660",
-        "va": "0x18081d660"
+        "name": "dyb",
+        "rva": "0x826c20",
+        "va": "0x180826c20"
       },
       "history": [
+        {
+          "build": "de0896d9…",
+          "klass": "gv",
+          "name": "dxv",
+          "rva": "0x81d660"
+        },
         {
           "build": "de0896d9…",
           "klass": "gl",

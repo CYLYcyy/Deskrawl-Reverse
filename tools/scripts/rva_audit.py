@@ -569,6 +569,10 @@ def build_arg_parser():
     p.add_argument('--docs', action='store_true',
                    help='同时扫描 docs/**/*.md（产出文档重锚定工单，默认不扫）')
     p.add_argument('--base-ref', default=OLD_DUMP_REF, help='旧构建 dump.cs 所在的 git ref')
+    p.add_argument('--base-dump', default=None,
+                   help='旧构建 dump.cs 的本地路径（dump.cs 未入库时的唯一可行来源；优先于 --base-ref）')
+    p.add_argument('--base-script', default=None,
+                   help='旧构建 script.json 的本地路径（与 --base-dump 配套；缺省仍走 git）')
     p.add_argument('--report', default=REPORT, help='Markdown 报告输出路径')
     p.add_argument('--json', dest='json_out', default=JSON_OUT, help='机器可读输出路径')
     p.add_argument('--no-write', action='store_true', help='只打印摘要，不落盘（调试用）')
@@ -581,19 +585,27 @@ def main(argv=None):
     hits = scan_hits(cfg, with_docs=args.docs)
     img = pe_file.load()
     new_idx = dump_index.DumpIndex.load(paths.DUMP_CS)
-    # 旧构建 dump 可能根本没进 git（本项目 dump.cs 被 .gitignore 排除），
-    # 此时不能崩在加载上：降级为空索引，让 method_audit 只按当期方法表判定。
-    try:
-        old_idx = dump_index.DumpIndex.load_from_git(args.base_ref)
-    except (FileNotFoundError, OSError) as e:
-        print(f'! 旧构建 dump 不可用（{e}），仅按当期 dump 判定')
-        old_idx = dump_index.DumpIndex([], [], f'{args.base_ref}:<不可用>')
+    # 旧构建 dump 可能根本没进 git（本项目 dump.cs 被 .gitignore 排除，`git show` 必然失败）。
+    # 此时优先用 --base-dump 的本地副本；两者都没有才降级为空索引（只按当期方法表判定）。
+    base_src = f'git show {args.base_ref}:data/schema/dump.cs'
+    if args.base_dump:
+        old_idx = dump_index.DumpIndex.load(args.base_dump)
+        base_src = f'本地文件 {args.base_dump}'
+    else:
+        try:
+            old_idx = dump_index.DumpIndex.load_from_git(args.base_ref)
+        except (FileNotFoundError, OSError) as e:
+            print(f'! 旧构建 dump 不可用（{e}），仅按当期 dump 判定')
+            old_idx = dump_index.DumpIndex([], [], f'{args.base_ref}:<不可用>')
     # script.json 只按需要的地址/字面量过滤加载：文件 95 MB，全量建表毫无必要。
     # 键一律用 RVA——dumper 导出的 Address 列就是槽的 RVA；两张表都按它过滤，⑥⑦ 才谈得上。
     want_rvas = {h.value - img.image_base if h.value >= img.image_base else h.value
                  for h in hits}
-    old_scripts = script_index.ScriptIndex.load_from_git(
-        args.base_ref, want_addrs=want_rvas)
+    if args.base_script:
+        old_scripts = script_index.ScriptIndex.load(args.base_script, want_addrs=want_rvas)
+    else:
+        old_scripts = script_index.ScriptIndex.load_from_git(
+            args.base_ref, want_addrs=want_rvas)
     want_values = {v for k, v in old_scripts.by_addr.values() if k == 'string'}
     want_values |= {v for k, v in old_scripts.by_addr.values() if k == 'metadata'}
     new_scripts = script_index.ScriptIndex.load(
@@ -629,7 +641,9 @@ def main(argv=None):
 
     payload = {'build': {'game_assembly_sha256': dict(
         (f['key'], f['actual']) for f in fps if f['key'] == 'game_assembly_sha256')},
-        'old_dump_ref': args.base_ref, 'summary': summary,
+        # 用本地副本时 base_ref 不成立（本仓 dump.cs 未入库），如实记空串，别让下游以为 git 里有旧构建
+        'old_dump_ref': '' if args.base_dump else args.base_ref,
+        'old_dump_source': base_src, 'summary': summary,
         'findings': [f.to_dict() for f in findings],
         'doc_sections': doc_secs, 'doc_constants': doc_consts,
         'deprecations': deps, 'offsets': offsets, 'fingerprints': fps,
