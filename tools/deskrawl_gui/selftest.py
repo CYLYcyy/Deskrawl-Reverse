@@ -14,6 +14,8 @@ import os
 import re
 import sys
 
+from . import selftest_tmp
+
 # demo 场景锚点（2026-10-07 实测，随内核一起冻结）
 ANCHORS = {'current_dps': 197.9, 'candidate_dps': 226.3, 'delta_pct': 14.32}
 TOL_PCT = 0.5
@@ -146,12 +148,10 @@ def _session_state_smoke_checks() -> bool:
     全程在临时目录上进行（monkeypatch STATE_PATH），不触碰真实 data/session_state.json；
     冒烟的主窗口走默认 persist_state=False（不读写用户状态），这里显式开启生产路径。
     """
-    import tempfile
-
     from .app import MainWindow
     from .core import session_state
 
-    tmp = os.path.join(tempfile.mkdtemp(prefix='deskrawl_state_'), 'state.json')
+    tmp = os.path.join(selftest_tmp.tmpdir('state_'), 'state.json')
     old_path = session_state.STATE_PATH
     session_state.STATE_PATH = tmp
     try:
@@ -637,11 +637,10 @@ def _rank_checks(rep: Report):
 def _build_roundtrip(rep: Report):
     """T5：构建存/取 JSON 往返一致（含派生属性表逐项一致）。
 
-    落盘用系统临时目录：data/ 是本任务边界上的只读区，自检不应把仓库工作区写脏
-    （断言与检查名不变，仅换落盘位置）。
+    落盘走 `selftest_tmp`（系统临时目录 + 退出清理）：data/ 是只读区，
+    自检不得把仓库工作区写脏（断言与检查名不变，仅换落盘位置与生命周期）。
     """
     import os
-    import tempfile
 
     from deskrawl_calc import GameData, StatType
 
@@ -658,7 +657,7 @@ def _build_roundtrip(rep: Report):
     d0 = source.to_dict()
     dropped_empty = '9' not in d0['slot_current'] and '3' in d0['slot_candidate']
 
-    path = os.path.join(tempfile.gettempdir(), 'deskrawl_selftest_roundtrip.json')
+    path = selftest_tmp.path('roundtrip.json')
     save_build(source, path)
     restored = load_build(path)
 
@@ -710,11 +709,9 @@ def _error_map_check(rep: Report):
 
 def _session_state_checks(rep: Report):
     """T8：会话状态落盘服务层（往返一致 + 损坏/版本不符回落），临时目录，不碰真实状态。"""
-    import tempfile
-
     from .core import session_state
 
-    tmp = os.path.join(tempfile.mkdtemp(prefix='deskrawl_state_'), 'state.json')
+    tmp = os.path.join(selftest_tmp.tmpdir('state_'), 'state.json')
     payload = {'version': session_state.STATE_VERSION,
                'window': {'geometry': 'QUJD', 'page': 2},
                'profile': {'name': '往返', 'level': 70}}

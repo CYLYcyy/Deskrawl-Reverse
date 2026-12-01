@@ -7,8 +7,9 @@
 import json
 import os
 import sys
-import tempfile
 import threading
+
+from . import selftest_tmp
 
 
 def _empty_candidate_checks(rep):
@@ -98,7 +99,7 @@ def _build_library_checks(rep):
     from .core.profile import CharacterProfile, save_build
 
     gd = GameData()
-    tmp = tempfile.mkdtemp(prefix='deskrawl_builds_')
+    tmp = selftest_tmp.tmpdir('builds_')
     a = CharacterProfile.demo()
     a.name, a.note = '构建甲', '单手剑试验'
     save_build(a, os.path.join(tmp, 'a.json'))
@@ -194,7 +195,7 @@ def _export_checks(rep):
               and tsv.splitlines()[1] == '物理伤害\t12.5'
               and '\t制表符' not in tsv and '换行' in tsv)
 
-    tmp_dir = tempfile.mkdtemp(prefix='deskrawl_export_')
+    tmp_dir = selftest_tmp.tmpdir('export_')
     path = os.path.join(tmp_dir, 'out.csv')
     n = export.write_csv(path, headers, rows)
     with open(path, 'rb') as f:
@@ -218,7 +219,7 @@ def _fingerprint_cache_checks(rep):
     """
     from .core import memory_snapshot as ms
 
-    tmp = tempfile.mkdtemp(prefix='deskrawl_fp_')
+    tmp = selftest_tmp.tmpdir('fp_')
     blob = os.path.join(tmp, 'blob.bin')
     with open(blob, 'wb') as f:
         f.write(b'x' * (64 * 1024))
@@ -341,7 +342,7 @@ def _logging_checks(rep):
     """异常落盘（E1）：excepthook 写入文件，且自检路径不触发 GUI 提示、不留全局 hook。"""
     from .core import logging_setup
 
-    tmp = os.path.join(tempfile.mkdtemp(prefix='deskrawl_log_'), 'app-test.log')
+    tmp = os.path.join(selftest_tmp.tmpdir('log_'), 'app-test.log')
     old_ex, old_th = sys.excepthook, threading.excepthook
     path = body = ''
     installed = False

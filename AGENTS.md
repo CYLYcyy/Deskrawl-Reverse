@@ -264,6 +264,16 @@ python patch_regression.py --live      # 指纹 → 体检 → 别名 → 自检
 
 selftest 里构造任何 QWidget 前必须先建 QApplication；piped 输出要加 `-u` 才能定位真实崩溃点。
 
+### selftest 的临时落盘（`selftest_tmp`）
+
+自检会写会话状态/构建库/导出 CSV/指纹缓存/异常日志，统一走 `deskrawl_gui/selftest_tmp.py`：
+根目录挑第一个**真能写进去**的候选（`DESKRAWL_SELFTEST_TMP` → TEMP/TMP/TMPDIR →
+`%LOCALAPPDATA%\Temp` → `~/.cache` → 仓库内 `.scratch/selftest-tmp`），`atexit` 整树删除。
+**不要再用裸 `tempfile.mkdtemp`**：系统临时目录不可写时它会静默回落到 `os.getcwd()`
+（= `tools/`），目录直接落进仓库，`git add tools/` 就会把它们带进提交（实测发生过）。
+排查落盘内容时设 `DESKRAWL_SELFTEST_KEEP=1` 保留目录；受限环境里删除可能被拦，
+清理失败只留垃圾、不改退出码。
+
 ### `.data` 元数据槽按旧表判迁移误报
 
 只有当期 `script.json` 能证明槽还在原位；两版 RVA 空间高度重叠，按旧表判必然误报。`script.json` 的 `Address` 列是 RVA，过滤必须按 RVA 而非 VA（曾因此两表全空、规则静默失效）。
