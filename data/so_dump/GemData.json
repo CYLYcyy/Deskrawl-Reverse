@@ -1,11 +1,11 @@
 [
  {
   "_name": "GemAmethyst1",
-  "_pathid": 64333,
+  "_pathid": 65797,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5393
+   "pathID": 5450
   },
   "Type": 6,
   "Rarity": 0,
@@ -78,11 +78,11 @@
  },
  {
   "_name": "GemAmethyst2",
-  "_pathid": 64334,
+  "_pathid": 65798,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5967
+   "pathID": 6028
   },
   "Type": 6,
   "Rarity": 0,
@@ -155,11 +155,11 @@
  },
  {
   "_name": "GemAmethyst3",
-  "_pathid": 64335,
+  "_pathid": 65799,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5554
+   "pathID": 5611
   },
   "Type": 6,
   "Rarity": 0,
@@ -232,11 +232,11 @@
  },
  {
   "_name": "GemAmethyst4",
-  "_pathid": 64336,
+  "_pathid": 65800,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5730
+   "pathID": 5789
   },
   "Type": 6,
   "Rarity": 0,
@@ -309,11 +309,11 @@
  },
  {
   "_name": "GemAmethyst5",
-  "_pathid": 64337,
+  "_pathid": 65801,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5683
+   "pathID": 5742
   },
   "Type": 6,
   "Rarity": 0,
@@ -386,11 +386,11 @@
  },
  {
   "_name": "GemAmethyst6",
-  "_pathid": 64338,
+  "_pathid": 65802,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6033
+   "pathID": 6095
   },
   "Type": 6,
   "Rarity": 0,
@@ -463,11 +463,11 @@
  },
  {
   "_name": "GemAmethyst7",
-  "_pathid": 64339,
+  "_pathid": 65803,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5606
+   "pathID": 5665
   },
   "Type": 6,
   "Rarity": 0,
@@ -540,11 +540,11 @@
  },
  {
   "_name": "GemDiamond1",
-  "_pathid": 64340,
+  "_pathid": 65804,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5722
+   "pathID": 5781
   },
   "Type": 6,
   "Rarity": 0,
@@ -617,11 +617,11 @@
  },
  {
   "_name": "GemDiamond2",
-  "_pathid": 64341,
+  "_pathid": 65805,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5748
+   "pathID": 5807
   },
   "Type": 6,
   "Rarity": 0,
@@ -694,11 +694,11 @@
  },
  {
   "_name": "GemDiamond3",
-  "_pathid": 64342,
+  "_pathid": 65806,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5766
+   "pathID": 5826
   },
   "Type": 6,
   "Rarity": 0,
@@ -771,11 +771,11 @@
  },
  {
   "_name": "GemDiamond4",
-  "_pathid": 64343,
+  "_pathid": 65807,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5429
+   "pathID": 5486
   },
   "Type": 6,
   "Rarity": 0,
@@ -848,11 +848,11 @@
  },
  {
   "_name": "GemDiamond5",
-  "_pathid": 64344,
+  "_pathid": 65808,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6023
+   "pathID": 6085
   },
   "Type": 6,
   "Rarity": 0,
@@ -925,11 +925,11 @@
  },
  {
   "_name": "GemDiamond6",
-  "_pathid": 64345,
+  "_pathid": 65809,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5651
+   "pathID": 5710
   },
   "Type": 6,
   "Rarity": 0,
@@ -1002,11 +1002,11 @@
  },
  {
   "_name": "GemDiamond7",
-  "_pathid": 64346,
+  "_pathid": 65810,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5441
+   "pathID": 5498
   },
   "Type": 6,
   "Rarity": 0,
@@ -1079,11 +1079,11 @@
  },
  {
   "_name": "GemEmerald1",
-  "_pathid": 64347,
+  "_pathid": 65811,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5567
+   "pathID": 5625
   },
   "Type": 6,
   "Rarity": 0,
@@ -1156,11 +1156,11 @@
  },
  {
   "_name": "GemEmerald2",
-  "_pathid": 64348,
+  "_pathid": 65812,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5973
+   "pathID": 6034
   },
   "Type": 6,
   "Rarity": 0,
@@ -1233,11 +1233,11 @@
  },
  {
   "_name": "GemEmerald3",
-  "_pathid": 64349,
+  "_pathid": 65813,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6050
+   "pathID": 6113
   },
   "Type": 6,
   "Rarity": 0,
@@ -1310,11 +1310,11 @@
  },
  {
   "_name": "GemEmerald4",
-  "_pathid": 64350,
+  "_pathid": 65814,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5775
+   "pathID": 5835
   },
   "Type": 6,
   "Rarity": 0,
@@ -1387,11 +1387,11 @@
  },
  {
   "_name": "GemEmerald5",
-  "_pathid": 64351,
+  "_pathid": 65815,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6019
+   "pathID": 6081
   },
   "Type": 6,
   "Rarity": 0,
@@ -1464,11 +1464,11 @@
  },
  {
   "_name": "GemEmerald6",
-  "_pathid": 64352,
+  "_pathid": 65816,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5942
+   "pathID": 6003
   },
   "Type": 6,
   "Rarity": 0,
@@ -1541,11 +1541,11 @@
  },
  {
   "_name": "GemEmerald7",
-  "_pathid": 64353,
+  "_pathid": 65817,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5511
+   "pathID": 5568
   },
   "Type": 6,
   "Rarity": 0,
@@ -1618,11 +1618,11 @@
  },
  {
   "_name": "GemRuby1",
-  "_pathid": 64354,
+  "_pathid": 65818,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5499
+   "pathID": 5556
   },
   "Type": 6,
   "Rarity": 0,
@@ -1695,11 +1695,11 @@
  },
  {
   "_name": "GemRuby2",
-  "_pathid": 64355,
+  "_pathid": 65819,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5411
+   "pathID": 5468
   },
   "Type": 6,
   "Rarity": 0,
@@ -1772,11 +1772,11 @@
  },
  {
   "_name": "GemRuby3",
-  "_pathid": 64356,
+  "_pathid": 65820,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5842
+   "pathID": 5902
   },
   "Type": 6,
   "Rarity": 0,
@@ -1849,11 +1849,11 @@
  },
  {
   "_name": "GemRuby4",
-  "_pathid": 64357,
+  "_pathid": 65821,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5423
+   "pathID": 5480
   },
   "Type": 6,
   "Rarity": 0,
@@ -1926,11 +1926,11 @@
  },
  {
   "_name": "GemRuby5",
-  "_pathid": 64358,
+  "_pathid": 65822,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6011
+   "pathID": 6073
   },
   "Type": 6,
   "Rarity": 0,
@@ -2003,11 +2003,11 @@
  },
  {
   "_name": "GemRuby6",
-  "_pathid": 64359,
+  "_pathid": 65823,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5893
+   "pathID": 5954
   },
   "Type": 6,
   "Rarity": 0,
@@ -2080,11 +2080,11 @@
  },
  {
   "_name": "GemRuby7",
-  "_pathid": 64360,
+  "_pathid": 65824,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5968
+   "pathID": 6029
   },
   "Type": 6,
   "Rarity": 0,
@@ -2157,11 +2157,11 @@
  },
  {
   "_name": "GemSapphire1",
-  "_pathid": 64361,
+  "_pathid": 65825,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6133
+   "pathID": 6197
   },
   "Type": 6,
   "Rarity": 0,
@@ -2234,11 +2234,11 @@
  },
  {
   "_name": "GemSapphire2",
-  "_pathid": 64362,
+  "_pathid": 65826,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5628
+   "pathID": 5687
   },
   "Type": 6,
   "Rarity": 0,
@@ -2311,11 +2311,11 @@
  },
  {
   "_name": "GemSapphire3",
-  "_pathid": 64363,
+  "_pathid": 65827,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6087
+   "pathID": 6150
   },
   "Type": 6,
   "Rarity": 0,
@@ -2388,11 +2388,11 @@
  },
  {
   "_name": "GemSapphire4",
-  "_pathid": 64364,
+  "_pathid": 65828,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5879
+   "pathID": 5940
   },
   "Type": 6,
   "Rarity": 0,
@@ -2465,11 +2465,11 @@
  },
  {
   "_name": "GemSapphire5",
-  "_pathid": 64365,
+  "_pathid": 65829,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6140
+   "pathID": 6206
   },
   "Type": 6,
   "Rarity": 0,
@@ -2542,11 +2542,11 @@
  },
  {
   "_name": "GemSapphire6",
-  "_pathid": 64366,
+  "_pathid": 65830,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5443
+   "pathID": 5500
   },
   "Type": 6,
   "Rarity": 0,
@@ -2619,11 +2619,11 @@
  },
  {
   "_name": "GemSapphire7",
-  "_pathid": 64367,
+  "_pathid": 65831,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5727
+   "pathID": 5786
   },
   "Type": 6,
   "Rarity": 0,
@@ -2696,11 +2696,11 @@
  },
  {
   "_name": "GemTopaz1",
-  "_pathid": 64368,
+  "_pathid": 65832,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5508
+   "pathID": 5565
   },
   "Type": 6,
   "Rarity": 0,
@@ -2773,11 +2773,11 @@
  },
  {
   "_name": "GemTopaz2",
-  "_pathid": 64369,
+  "_pathid": 65833,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5475
+   "pathID": 5532
   },
   "Type": 6,
   "Rarity": 0,
@@ -2850,11 +2850,11 @@
  },
  {
   "_name": "GemTopaz3",
-  "_pathid": 64370,
+  "_pathid": 65834,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5895
+   "pathID": 5956
   },
   "Type": 6,
   "Rarity": 0,
@@ -2927,11 +2927,11 @@
  },
  {
   "_name": "GemTopaz4",
-  "_pathid": 64371,
+  "_pathid": 65835,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5665
+   "pathID": 5724
   },
   "Type": 6,
   "Rarity": 0,
@@ -3004,11 +3004,11 @@
  },
  {
   "_name": "GemTopaz5",
-  "_pathid": 64372,
+  "_pathid": 65836,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5615
+   "pathID": 5674
   },
   "Type": 6,
   "Rarity": 0,
@@ -3081,11 +3081,11 @@
  },
  {
   "_name": "GemTopaz6",
-  "_pathid": 64373,
+  "_pathid": 65837,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5570
+   "pathID": 5628
   },
   "Type": 6,
   "Rarity": 0,
@@ -3158,11 +3158,11 @@
  },
  {
   "_name": "GemTopaz7",
-  "_pathid": 64374,
+  "_pathid": 65838,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5880
+   "pathID": 5941
   },
   "Type": 6,
   "Rarity": 0,

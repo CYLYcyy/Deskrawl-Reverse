@@ -1,7 +1,7 @@
 [
  {
   "_name": "",
-  "_pathid": 65336,
+  "_pathid": 66812,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -78,7 +78,7 @@
   "SizeRadius": 0.699999988079071,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -89,18 +89,18 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64147
+    "pathID": 65595
    },
    {
     "fileID": 0,
-    "pathID": 64146
+    "pathID": 65594
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5007
+    "pathID": 5055
    },
    "Volume": 0.699999988079071,
    "Pitch": 2.0
@@ -111,7 +111,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64432
+     "pathID": 65896
     },
     "Chance": 0.0020000000949949026,
     "Difficulties": -1,
@@ -126,7 +126,7 @@
  },
  {
   "_name": "",
-  "_pathid": 65337,
+  "_pathid": 66813,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -203,7 +203,7 @@
   "SizeRadius": 0.699999988079071,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -214,18 +214,18 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64147
+    "pathID": 65595
    },
    {
     "fileID": 0,
-    "pathID": 64145
+    "pathID": 65593
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5007
+    "pathID": 5055
    },
    "Volume": 0.699999988079071,
    "Pitch": 2.0
@@ -236,7 +236,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64432
+     "pathID": 65896
     },
     "Chance": 0.0020000000949949026,
     "Difficulties": -1,
@@ -251,7 +251,7 @@
  },
  {
   "_name": "",
-  "_pathid": 65339,
+  "_pathid": 66815,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -328,7 +328,7 @@
   "SizeRadius": 0.8999999761581421,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -339,14 +339,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4942
+    "pathID": 4988
    },
    "Volume": 0.8999999761581421,
    "Pitch": 1.0
@@ -357,7 +357,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64427
+     "pathID": 65891
     },
     "Chance": 0.0020000000949949026,
     "Difficulties": -1,
@@ -372,7 +372,7 @@
  },
  {
   "_name": "",
-  "_pathid": 65356,
+  "_pathid": 66832,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -449,7 +449,7 @@
   "SizeRadius": 1.0,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -460,14 +460,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4951
+    "pathID": 4997
    },
    "Volume": 0.5,
    "Pitch": 0.800000011920929
@@ -478,7 +478,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64429
+     "pathID": 65893
     },
     "Chance": 0.0024999999441206455,
     "Difficulties": -1,
@@ -493,7 +493,7 @@
  },
  {
   "_name": "",
-  "_pathid": 65367,
+  "_pathid": 66843,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -570,7 +570,7 @@
   "SizeRadius": 1.600000023841858,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -581,18 +581,18 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64142
+    "pathID": 65590
    },
    {
     "fileID": 0,
-    "pathID": 64143
+    "pathID": 65591
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5070
+    "pathID": 5122
    },
    "Volume": 1.0,
    "Pitch": 0.800000011920929
@@ -603,7 +603,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64392
+     "pathID": 65856
     },
     "Chance": 1.0,
     "Difficulties": 1,
@@ -612,7 +612,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64394
+     "pathID": 65858
     },
     "Chance": 1.0,
     "Difficulties": 2,
@@ -621,7 +621,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64393
+     "pathID": 65857
     },
     "Chance": 1.0,
     "Difficulties": 4,
@@ -630,7 +630,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64281
+     "pathID": 65738
     },
     "Chance": 0.05000000074505806,
     "Difficulties": -1,
@@ -639,7 +639,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64430
+     "pathID": 65894
     },
     "Chance": 0.0008999999845400453,
     "Difficulties": -1,
@@ -654,7 +654,7 @@
  },
  {
   "_name": "",
-  "_pathid": 65395,
+  "_pathid": 66872,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -731,7 +731,7 @@
   "SizeRadius": 2.5999999046325684,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -742,11 +742,11 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    },
    {
     "fileID": 0,
-    "pathID": 64139
+    "pathID": 65587
    }
   ],
   "Phases": [
@@ -755,11 +755,11 @@
     "Abilities": [
      {
       "fileID": 0,
-      "pathID": 64149
+      "pathID": 65597
      },
      {
       "fileID": 0,
-      "pathID": 64139
+      "pathID": 65587
      }
     ]
    },
@@ -768,15 +768,15 @@
     "Abilities": [
      {
       "fileID": 0,
-      "pathID": 64149
+      "pathID": 65597
      },
      {
       "fileID": 0,
-      "pathID": 64139
+      "pathID": 65587
      },
      {
       "fileID": 0,
-      "pathID": 64140
+      "pathID": 65588
      }
     ]
    }
@@ -784,7 +784,7 @@
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5178
+    "pathID": 5230
    },
    "Volume": 1.0,
    "Pitch": 0.8999999761581421
@@ -795,7 +795,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64282
+     "pathID": 65739
     },
     "Chance": 0.05000000074505806,
     "Difficulties": -1,
@@ -804,7 +804,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64428
+     "pathID": 65892
     },
     "Chance": 0.0006000000284984708,
     "Difficulties": -1,
@@ -813,7 +813,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64386
+     "pathID": 65850
     },
     "Chance": 0.20000000298023224,
     "Difficulties": -1,
@@ -822,7 +822,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64311
+     "pathID": 65774
     },
     "Chance": 0.004999999888241291,
     "Difficulties": -1,
@@ -831,7 +831,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64263
+     "pathID": 65720
     },
     "Chance": 0.000699999975040555,
     "Difficulties": 4,
@@ -846,7 +846,7 @@
  },
  {
   "_name": "",
-  "_pathid": 65396,
+  "_pathid": 66873,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -923,7 +923,7 @@
   "SizeRadius": 2.5999999046325684,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -934,11 +934,11 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    },
    {
     "fileID": 0,
-    "pathID": 64139
+    "pathID": 65587
    }
   ],
   "Phases": [
@@ -947,11 +947,11 @@
     "Abilities": [
      {
       "fileID": 0,
-      "pathID": 64149
+      "pathID": 65597
      },
      {
       "fileID": 0,
-      "pathID": 64139
+      "pathID": 65587
      }
     ]
    },
@@ -960,15 +960,15 @@
     "Abilities": [
      {
       "fileID": 0,
-      "pathID": 64149
+      "pathID": 65597
      },
      {
       "fileID": 0,
-      "pathID": 64139
+      "pathID": 65587
      },
      {
       "fileID": 0,
-      "pathID": 64141
+      "pathID": 65589
      }
     ]
    }
@@ -976,7 +976,7 @@
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5178
+    "pathID": 5230
    },
    "Volume": 1.0,
    "Pitch": 0.8999999761581421
@@ -987,7 +987,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64282
+     "pathID": 65739
     },
     "Chance": 0.05000000074505806,
     "Difficulties": -1,
@@ -996,7 +996,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64428
+     "pathID": 65892
     },
     "Chance": 0.00039999998989515007,
     "Difficulties": -1,
@@ -1005,7 +1005,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64386
+     "pathID": 65850
     },
     "Chance": 0.20000000298023224,
     "Difficulties": -1,
@@ -1014,7 +1014,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64311
+     "pathID": 65774
     },
     "Chance": 0.004999999888241291,
     "Difficulties": -1,
@@ -1023,7 +1023,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64263
+     "pathID": 65720
     },
     "Chance": 0.000699999975040555,
     "Difficulties": 4,
@@ -1038,7 +1038,7 @@
  },
  {
   "_name": "",
-  "_pathid": 65401,
+  "_pathid": 66878,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -1115,11 +1115,11 @@
   "SizeRadius": 1.600000023841858,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58172
+   "pathID": 59522
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -1129,14 +1129,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5145
+    "pathID": 5197
    },
    "Volume": 1.0,
    "Pitch": 1.0
@@ -1147,7 +1147,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64474
+     "pathID": 65938
     },
     "Chance": 0.0020000000949949026,
     "Difficulties": -1,
@@ -1162,7 +1162,7 @@
  },
  {
   "_name": "",
-  "_pathid": 65413,
+  "_pathid": 66890,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -1239,7 +1239,7 @@
   "SizeRadius": 0.8999999761581421,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -1250,18 +1250,18 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    },
    {
     "fileID": 0,
-    "pathID": 64144
+    "pathID": 65592
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5040
+    "pathID": 5089
    },
    "Volume": 0.699999988079071,
    "Pitch": 0.699999988079071
@@ -1272,7 +1272,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64431
+     "pathID": 65895
     },
     "Chance": 0.0024999999441206455,
     "Difficulties": -1,
@@ -1287,7 +1287,7 @@
  },
  {
   "_name": "",
-  "_pathid": 65875,
+  "_pathid": 67355,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -1364,11 +1364,11 @@
   "SizeRadius": 1.600000023841858,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58184
+   "pathID": 59534
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 7000,
@@ -1378,18 +1378,18 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64179
+    "pathID": 65627
    },
    {
     "fileID": 0,
-    "pathID": 64180
+    "pathID": 65628
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5178
+    "pathID": 5230
    },
    "Volume": 1.0,
    "Pitch": 1.0
@@ -1400,7 +1400,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64392
+     "pathID": 65856
     },
     "Chance": 1.0,
     "Difficulties": 1,
@@ -1409,7 +1409,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64394
+     "pathID": 65858
     },
     "Chance": 1.0,
     "Difficulties": 2,
@@ -1418,7 +1418,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64393
+     "pathID": 65857
     },
     "Chance": 1.0,
     "Difficulties": 4,
@@ -1427,7 +1427,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64281
+     "pathID": 65738
     },
     "Chance": 0.05000000074505806,
     "Difficulties": -1,
@@ -1436,7 +1436,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64471
+     "pathID": 65935
     },
     "Chance": 0.00044999999227002263,
     "Difficulties": -1,
@@ -1451,7 +1451,7 @@
  },
  {
   "_name": "",
-  "_pathid": 65986,
+  "_pathid": 67470,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -1528,11 +1528,11 @@
   "SizeRadius": 0.5,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6174
+   "pathID": 6240
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58158
+   "pathID": 59508
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -1542,14 +1542,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5173
+    "pathID": 5225
    },
    "Volume": 0.800000011920929,
    "Pitch": 0.8999999761581421
@@ -1560,7 +1560,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64443
+     "pathID": 65907
     },
     "Chance": 0.0020000000949949026,
     "Difficulties": -1,
@@ -1575,7 +1575,7 @@
  },
  {
   "_name": "",
-  "_pathid": 65987,
+  "_pathid": 67471,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -1652,11 +1652,11 @@
   "SizeRadius": 0.800000011920929,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6174
+   "pathID": 6240
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58274
+   "pathID": 59627
   },
   "MinEnemySpacing": 0.699999988079071,
   "HighDifficultyHpOverride": 0,
@@ -1666,18 +1666,18 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    },
    {
     "fileID": 0,
-    "pathID": 64153
+    "pathID": 65601
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5145
+    "pathID": 5197
    },
    "Volume": 1.0,
    "Pitch": 0.6000000238418579
@@ -1688,7 +1688,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64421
+     "pathID": 65885
     },
     "Chance": 0.00039999998989515007,
     "Difficulties": -1,
@@ -1697,7 +1697,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64282
+     "pathID": 65739
     },
     "Chance": 0.05000000074505806,
     "Difficulties": -1,
@@ -1706,7 +1706,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64385
+     "pathID": 65849
     },
     "Chance": 0.20000000298023224,
     "Difficulties": -1,
@@ -1715,7 +1715,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64291
+     "pathID": 65751
     },
     "Chance": 0.004999999888241291,
     "Difficulties": -1,
@@ -1724,7 +1724,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64263
+     "pathID": 65720
     },
     "Chance": 0.000699999975040555,
     "Difficulties": 4,
@@ -1739,7 +1739,196 @@
  },
  {
   "_name": "",
-  "_pathid": 65988,
+  "_pathid": 67472,
+  "_file": "sharedassets0.assets",
+  "_level": {
+   "__type__": "ObscuredInt",
+   "hash": 1606771313,
+   "hiddenValue": -1868968683,
+   "cryptoKey": 1212999307,
+   "value": 1,
+   "__tail__": ""
+  },
+  "BaseMaxHealth": {
+   "__type__": "ObscuredLong",
+   "hash": -1012446151,
+   "hiddenValue": 6873449133664135678,
+   "cryptoKey": 3436724566832126327,
+   "value": 150000,
+   "__tail__": ""
+  },
+  "BaseDamage": {
+   "__type__": "ObscuredLong",
+   "hash": -554226003,
+   "hiddenValue": -172392318961677147,
+   "cryptoKey": 9137175877373937240,
+   "value": 21,
+   "__tail__": ""
+  },
+  "BaseMoveSpeed": {
+   "__type__": "ObscuredFloat",
+   "hash": 1797618913,
+   "hiddenValue": 994256195,
+   "cryptoKey": 2066039619,
+   "value": 2.0,
+   "__tail__": "00000000000000000000000000000000"
+  },
+  "BaseCritChance": {
+   "__type__": "ObscuredFloat",
+   "hash": -649440399,
+   "hiddenValue": 1952540431,
+   "cryptoKey": 1249835157,
+   "value": 0.15000000596046448,
+   "__tail__": "00000000000000000000000000000000"
+  },
+  "BaseCritDamage": {
+   "__type__": "ObscuredFloat",
+   "hash": 159847311,
+   "hiddenValue": 1598729131,
+   "cryptoKey": 1617644203,
+   "value": 1.5,
+   "__tail__": "00000000000000000000000000000000"
+  },
+  "BaseAttackSpeed": {
+   "__type__": "ObscuredFloat",
+   "hash": 962409051,
+   "hiddenValue": 1782510058,
+   "cryptoKey": 1440398325,
+   "value": 0.6700000166893005,
+   "__tail__": "00000000000000000000000000000000"
+  },
+  "BaseDodgeChance": {
+   "__type__": "ObscuredFloat",
+   "hash": 723851361,
+   "hiddenValue": 1730014290,
+   "cryptoKey": 1743527250,
+   "value": 0.0,
+   "__tail__": "00000000000000000000000000000000"
+  },
+  "BaseMaxMana": {
+   "__type__": "ObscuredLong",
+   "hash": -637291543,
+   "hiddenValue": 4745882707535023476,
+   "cryptoKey": 2372941353767511788,
+   "value": 100,
+   "__tail__": ""
+  },
+  "SizeRadius": 2.200000047683716,
+  "OnHitVFXPrefab": {
+   "fileID": 0,
+   "pathID": 6240
+  },
+  "Animator": null,
+  "MinEnemySpacing": 0.699999988079071,
+  "HighDifficultyHpOverride": 0,
+  "HighDifficultyDmgOverride": 0,
+  "MythicSize": 3,
+  "StartingStatus": {
+   "fileID": 0,
+   "pathID": 66410
+  },
+  "Abilities": [
+   {
+    "fileID": 0,
+    "pathID": 65597
+   },
+   {
+    "fileID": 0,
+    "pathID": 65633
+   },
+   {
+    "fileID": 0,
+    "pathID": 65635
+   }
+  ],
+  "Phases": [
+   {
+    "MinHpFraction": 0.5,
+    "Abilities": [
+     {
+      "fileID": 0,
+      "pathID": 65597
+     },
+     {
+      "fileID": 0,
+      "pathID": 65633
+     },
+     {
+      "fileID": 0,
+      "pathID": 65635
+     }
+    ]
+   },
+   {
+    "MinHpFraction": 0.0,
+    "Abilities": [
+     {
+      "fileID": 0,
+      "pathID": 65597
+     },
+     {
+      "fileID": 0,
+      "pathID": 65634
+     },
+     {
+      "fileID": 0,
+      "pathID": 65632
+     },
+     {
+      "fileID": 0,
+      "pathID": 65636
+     }
+    ]
+   }
+  ],
+  "AbilitySound": {
+   "Clip": {
+    "fileID": 0,
+    "pathID": 5120
+   },
+   "Volume": 1.0,
+   "Pitch": 0.699999988079071
+  },
+  "AbilitySoundChance": 0.5,
+  "DropsLoot": true,
+  "SpecialDrops": [
+   {
+    "Item": {
+     "fileID": 0,
+     "pathID": 65743
+    },
+    "Chance": 1.0,
+    "Difficulties": -7,
+    "IsBlackMist": false
+   },
+   {
+    "Item": {
+     "fileID": 0,
+     "pathID": 65742
+    },
+    "Chance": 1.0,
+    "Difficulties": -6,
+    "IsBlackMist": false
+   },
+   {
+    "Item": {
+     "fileID": 0,
+     "pathID": 65741
+    },
+    "Chance": 1.0,
+    "Difficulties": -4,
+    "IsBlackMist": false
+   }
+  ],
+  "PlannedXP": 0,
+  "EncounterType": 0,
+  "IsEncounterBoss": false,
+  "Lane": 0,
+  "LaneZPositions": []
+ },
+ {
+  "_name": "",
+  "_pathid": 67473,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -1816,7 +2005,7 @@
   "SizeRadius": 0.699999988079071,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6171
+   "pathID": 6237
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -1827,14 +2016,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4950
+    "pathID": 4996
    },
    "Volume": 0.5,
    "Pitch": 1.0
@@ -1850,7 +2039,7 @@
  },
  {
   "_name": "",
-  "_pathid": 65989,
+  "_pathid": 67474,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -1927,7 +2116,7 @@
   "SizeRadius": 1.5,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -1938,18 +2127,18 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64170
+    "pathID": 65618
    },
    {
     "fileID": 0,
-    "pathID": 64169
+    "pathID": 65617
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5124
+    "pathID": 5176
    },
    "Volume": 0.5,
    "Pitch": 1.0
@@ -1960,7 +2149,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64460
+     "pathID": 65924
     },
     "Chance": 0.0006000000284984708,
     "Difficulties": -1,
@@ -1969,7 +2158,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64395
+     "pathID": 65859
     },
     "Chance": 0.20000000298023224,
     "Difficulties": -1,
@@ -1978,7 +2167,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64312
+     "pathID": 65775
     },
     "Chance": 0.004999999888241291,
     "Difficulties": -1,
@@ -1987,7 +2176,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64282
+     "pathID": 65739
     },
     "Chance": 0.05000000074505806,
     "Difficulties": -1,
@@ -1996,7 +2185,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64263
+     "pathID": 65720
     },
     "Chance": 0.000699999975040555,
     "Difficulties": 4,
@@ -2011,7 +2200,7 @@
  },
  {
   "_name": "",
-  "_pathid": 65990,
+  "_pathid": 67475,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -2088,11 +2277,11 @@
   "SizeRadius": 0.4000000059604645,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58249
+   "pathID": 59602
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -2102,14 +2291,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4948
+    "pathID": 4994
    },
    "Volume": 0.800000011920929,
    "Pitch": 1.0
@@ -2120,7 +2309,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64479
+     "pathID": 65944
     },
     "Chance": 0.0024999999441206455,
     "Difficulties": -1,
@@ -2135,7 +2324,7 @@
  },
  {
   "_name": "",
-  "_pathid": 65991,
+  "_pathid": 67476,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -2212,11 +2401,11 @@
   "SizeRadius": 2.0,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6174
+   "pathID": 6240
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58337
+   "pathID": 59693
   },
   "MinEnemySpacing": 0.699999988079071,
   "HighDifficultyHpOverride": 0,
@@ -2226,11 +2415,11 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64154
+    "pathID": 65602
    },
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
@@ -2245,7 +2434,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64282
+     "pathID": 65739
     },
     "Chance": 1.0,
     "Difficulties": -1,
@@ -2260,7 +2449,7 @@
  },
  {
   "_name": "",
-  "_pathid": 65992,
+  "_pathid": 67477,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -2337,11 +2526,11 @@
   "SizeRadius": 0.6000000238418579,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58273
+   "pathID": 59626
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -2351,14 +2540,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64161
+    "pathID": 65609
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4950
+    "pathID": 4996
    },
    "Volume": 0.5,
    "Pitch": 1.0
@@ -2369,7 +2558,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64448
+     "pathID": 65912
     },
     "Chance": 0.0024999999441206455,
     "Difficulties": -1,
@@ -2384,7 +2573,7 @@
  },
  {
   "_name": "",
-  "_pathid": 65993,
+  "_pathid": 67478,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -2461,7 +2650,7 @@
   "SizeRadius": 0.699999988079071,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6171
+   "pathID": 6237
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -2472,14 +2661,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4950
+    "pathID": 4996
    },
    "Volume": 0.5,
    "Pitch": 1.0
@@ -2490,7 +2679,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64278
+     "pathID": 65735
     },
     "Chance": 1.0,
     "Difficulties": -1,
@@ -2499,7 +2688,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64282
+     "pathID": 65739
     },
     "Chance": 1.0,
     "Difficulties": -1,
@@ -2508,7 +2697,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64282
+     "pathID": 65739
     },
     "Chance": 1.0,
     "Difficulties": -1,
@@ -2517,7 +2706,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64335
+     "pathID": 65799
     },
     "Chance": 0.699999988079071,
     "Difficulties": -1,
@@ -2526,7 +2715,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64342
+     "pathID": 65806
     },
     "Chance": 0.699999988079071,
     "Difficulties": -1,
@@ -2535,7 +2724,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64349
+     "pathID": 65813
     },
     "Chance": 0.699999988079071,
     "Difficulties": -1,
@@ -2544,7 +2733,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64356
+     "pathID": 65820
     },
     "Chance": 0.699999988079071,
     "Difficulties": -1,
@@ -2553,7 +2742,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64363
+     "pathID": 65827
     },
     "Chance": 0.699999988079071,
     "Difficulties": -1,
@@ -2562,7 +2751,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64370
+     "pathID": 65834
     },
     "Chance": 0.699999988079071,
     "Difficulties": -1,
@@ -2577,7 +2766,7 @@
  },
  {
   "_name": "",
-  "_pathid": 65994,
+  "_pathid": 67479,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -2654,7 +2843,7 @@
   "SizeRadius": 2.0,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6171
+   "pathID": 6237
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -2665,14 +2854,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4950
+    "pathID": 4996
    },
    "Volume": 0.5,
    "Pitch": 1.0
@@ -2683,7 +2872,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64279
+     "pathID": 65736
     },
     "Chance": 1.0,
     "Difficulties": -1,
@@ -2692,7 +2881,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64279
+     "pathID": 65736
     },
     "Chance": 1.0,
     "Difficulties": -1,
@@ -2701,7 +2890,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64336
+     "pathID": 65800
     },
     "Chance": 0.699999988079071,
     "Difficulties": -1,
@@ -2710,7 +2899,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64343
+     "pathID": 65807
     },
     "Chance": 0.699999988079071,
     "Difficulties": -1,
@@ -2719,7 +2908,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64350
+     "pathID": 65814
     },
     "Chance": 0.699999988079071,
     "Difficulties": -1,
@@ -2728,7 +2917,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64357
+     "pathID": 65821
     },
     "Chance": 0.699999988079071,
     "Difficulties": -1,
@@ -2737,7 +2926,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64364
+     "pathID": 65828
     },
     "Chance": 0.699999988079071,
     "Difficulties": -1,
@@ -2746,7 +2935,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64371
+     "pathID": 65835
     },
     "Chance": 0.699999988079071,
     "Difficulties": -1,
@@ -2761,7 +2950,7 @@
  },
  {
   "_name": "",
-  "_pathid": 65995,
+  "_pathid": 67480,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -2838,7 +3027,7 @@
   "SizeRadius": 0.699999988079071,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6171
+   "pathID": 6237
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -2849,14 +3038,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4950
+    "pathID": 4996
    },
    "Volume": 0.5,
    "Pitch": 1.0
@@ -2872,7 +3061,7 @@
  },
  {
   "_name": "",
-  "_pathid": 65996,
+  "_pathid": 67481,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -2949,7 +3138,7 @@
   "SizeRadius": 1.2999999523162842,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6174
+   "pathID": 6240
   },
   "Animator": null,
   "MinEnemySpacing": 0.699999988079071,
@@ -2960,18 +3149,18 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    },
    {
     "fileID": 0,
-    "pathID": 64135
+    "pathID": 65583
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5145
+    "pathID": 5197
    },
    "Volume": 1.0,
    "Pitch": 1.0
@@ -2982,7 +3171,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64282
+     "pathID": 65739
     },
     "Chance": 0.05000000074505806,
     "Difficulties": -1,
@@ -2991,7 +3180,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64415
+     "pathID": 65879
     },
     "Chance": 0.0006000000284984708,
     "Difficulties": -1,
@@ -3000,7 +3189,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64384
+     "pathID": 65848
     },
     "Chance": 0.20000000298023224,
     "Difficulties": -1,
@@ -3009,7 +3198,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64297
+     "pathID": 65759
     },
     "Chance": 0.004999999888241291,
     "Difficulties": -1,
@@ -3018,7 +3207,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64263
+     "pathID": 65720
     },
     "Chance": 0.000699999975040555,
     "Difficulties": 4,
@@ -3033,7 +3222,7 @@
  },
  {
   "_name": "",
-  "_pathid": 65997,
+  "_pathid": 67482,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -3110,11 +3299,11 @@
   "SizeRadius": 0.6000000238418579,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58290
+   "pathID": 59644
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -3124,14 +3313,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4998
+    "pathID": 5045
    },
    "Volume": 0.5,
    "Pitch": 1.2000000476837158
@@ -3142,7 +3331,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64433
+     "pathID": 65897
     },
     "Chance": 0.0020000000949949026,
     "Difficulties": -1,
@@ -3157,7 +3346,7 @@
  },
  {
   "_name": "",
-  "_pathid": 65998,
+  "_pathid": 67483,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -3234,7 +3423,7 @@
   "SizeRadius": 0.44999998807907104,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6174
+   "pathID": 6240
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -3245,14 +3434,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64136
+    "pathID": 65584
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4933
+    "pathID": 4979
    },
    "Volume": 0.5,
    "Pitch": 1.2000000476837158
@@ -3263,7 +3452,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64418
+     "pathID": 65882
     },
     "Chance": 0.0020000000949949026,
     "Difficulties": -1,
@@ -3278,7 +3467,7 @@
  },
  {
   "_name": "",
-  "_pathid": 65999,
+  "_pathid": 67484,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -3355,11 +3544,11 @@
   "SizeRadius": 1.399999976158142,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58325
+   "pathID": 59680
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -3369,18 +3558,18 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    },
    {
     "fileID": 0,
-    "pathID": 64160
+    "pathID": 65608
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5078
+    "pathID": 5130
    },
    "Volume": 0.6000000238418579,
    "Pitch": 0.75
@@ -3391,7 +3580,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64392
+     "pathID": 65856
     },
     "Chance": 1.0,
     "Difficulties": 1,
@@ -3400,7 +3589,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64394
+     "pathID": 65858
     },
     "Chance": 1.0,
     "Difficulties": 2,
@@ -3409,7 +3598,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64393
+     "pathID": 65857
     },
     "Chance": 1.0,
     "Difficulties": 4,
@@ -3418,7 +3607,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64281
+     "pathID": 65738
     },
     "Chance": 0.05000000074505806,
     "Difficulties": -1,
@@ -3427,7 +3616,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64456
+     "pathID": 65920
     },
     "Chance": 0.0008999999845400453,
     "Difficulties": -1,
@@ -3442,7 +3631,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66000,
+  "_pathid": 67485,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -3519,7 +3708,7 @@
   "SizeRadius": 0.8999999761581421,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -3530,14 +3719,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64150
+    "pathID": 65598
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4942
+    "pathID": 4988
    },
    "Volume": 0.5,
    "Pitch": 1.0
@@ -3548,7 +3737,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64465
+     "pathID": 65929
     },
     "Chance": 0.0024999999441206455,
     "Difficulties": -1,
@@ -3563,7 +3752,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66001,
+  "_pathid": 67486,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -3640,11 +3829,11 @@
   "SizeRadius": 0.4000000059604645,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58280
+   "pathID": 59633
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -3654,14 +3843,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5166
+    "pathID": 5218
    },
    "Volume": 0.800000011920929,
    "Pitch": 0.8999999761581421
@@ -3672,7 +3861,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64424
+     "pathID": 65888
     },
     "Chance": 0.0024999999441206455,
     "Difficulties": -1,
@@ -3687,7 +3876,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66002,
+  "_pathid": 67487,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -3764,7 +3953,7 @@
   "SizeRadius": 0.699999988079071,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6171
+   "pathID": 6237
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -3775,14 +3964,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4950
+    "pathID": 4996
    },
    "Volume": 0.5,
    "Pitch": 1.0
@@ -3793,7 +3982,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64278
+     "pathID": 65735
     },
     "Chance": 1.0,
     "Difficulties": -1,
@@ -3802,7 +3991,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64278
+     "pathID": 65735
     },
     "Chance": 1.0,
     "Difficulties": -1,
@@ -3811,7 +4000,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64282
+     "pathID": 65739
     },
     "Chance": 1.0,
     "Difficulties": -1,
@@ -3820,7 +4009,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64336
+     "pathID": 65800
     },
     "Chance": 0.699999988079071,
     "Difficulties": -1,
@@ -3829,7 +4018,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64343
+     "pathID": 65807
     },
     "Chance": 0.699999988079071,
     "Difficulties": -1,
@@ -3838,7 +4027,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64350
+     "pathID": 65814
     },
     "Chance": 0.699999988079071,
     "Difficulties": -1,
@@ -3847,7 +4036,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64357
+     "pathID": 65821
     },
     "Chance": 0.699999988079071,
     "Difficulties": -1,
@@ -3856,7 +4045,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64364
+     "pathID": 65828
     },
     "Chance": 0.699999988079071,
     "Difficulties": -1,
@@ -3865,7 +4054,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64371
+     "pathID": 65835
     },
     "Chance": 0.699999988079071,
     "Difficulties": -1,
@@ -3880,7 +4069,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66003,
+  "_pathid": 67488,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -3957,7 +4146,7 @@
   "SizeRadius": 1.0,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -3968,18 +4157,18 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    },
    {
     "fileID": 0,
-    "pathID": 64173
+    "pathID": 65621
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4951
+    "pathID": 4997
    },
    "Volume": 0.5,
    "Pitch": 0.8500000238418579
@@ -3990,7 +4179,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64462
+     "pathID": 65926
     },
     "Chance": 0.0020000000949949026,
     "Difficulties": -1,
@@ -4005,7 +4194,171 @@
  },
  {
   "_name": "",
-  "_pathid": 66004,
+  "_pathid": 67489,
+  "_file": "sharedassets0.assets",
+  "_level": {
+   "__type__": "ObscuredInt",
+   "hash": 1606771313,
+   "hiddenValue": -199003395,
+   "cryptoKey": 2047981950,
+   "value": 1,
+   "__tail__": ""
+  },
+  "BaseMaxHealth": {
+   "__type__": "ObscuredLong",
+   "hash": -635588849,
+   "hiddenValue": -6462720381146576022,
+   "cryptoKey": 5992011846281463565,
+   "value": 50000,
+   "__tail__": ""
+  },
+  "BaseDamage": {
+   "__type__": "ObscuredLong",
+   "hash": -1025380859,
+   "hiddenValue": 4666106670122046271,
+   "cryptoKey": 2333053335061023136,
+   "value": 63,
+   "__tail__": ""
+  },
+  "BaseMoveSpeed": {
+   "__type__": "ObscuredFloat",
+   "hash": 1097321569,
+   "hiddenValue": 190800014,
+   "cryptoKey": 1265406787,
+   "value": 2.200000047683716,
+   "__tail__": "00000000000000000000000000000000"
+  },
+  "BaseCritChance": {
+   "__type__": "ObscuredFloat",
+   "hash": -649440399,
+   "hiddenValue": 1952540431,
+   "cryptoKey": 1249835157,
+   "value": 0.15000000596046448,
+   "__tail__": "00000000000000000000000000000000"
+  },
+  "BaseCritDamage": {
+   "__type__": "ObscuredFloat",
+   "hash": 1797618913,
+   "hiddenValue": 305270004,
+   "cryptoKey": 1376531188,
+   "value": 2.0,
+   "__tail__": "00000000000000000000000000000000"
+  },
+  "BaseAttackSpeed": {
+   "__type__": "ObscuredFloat",
+   "hash": 962409051,
+   "hiddenValue": 1782510058,
+   "cryptoKey": 1440398325,
+   "value": 0.6700000166893005,
+   "__tail__": "00000000000000000000000000000000"
+  },
+  "BaseDodgeChance": {
+   "__type__": "ObscuredFloat",
+   "hash": 723851361,
+   "hiddenValue": 1042354220,
+   "cryptoKey": 1041244460,
+   "value": 0.0,
+   "__tail__": "00000000000000000000000000000000"
+  },
+  "BaseMaxMana": {
+   "__type__": "ObscuredLong",
+   "hash": -637291543,
+   "hiddenValue": 4336572624904834202,
+   "cryptoKey": 2168286312452417087,
+   "value": 100,
+   "__tail__": ""
+  },
+  "SizeRadius": 1.7999999523162842,
+  "OnHitVFXPrefab": {
+   "fileID": 0,
+   "pathID": 6241
+  },
+  "Animator": {
+   "fileID": 0,
+   "pathID": 59599
+  },
+  "MinEnemySpacing": 1.0,
+  "HighDifficultyHpOverride": 0,
+  "HighDifficultyDmgOverride": 0,
+  "MythicSize": 3,
+  "StartingStatus": null,
+  "Abilities": [
+   {
+    "fileID": 0,
+    "pathID": 65610
+   },
+   {
+    "fileID": 0,
+    "pathID": 65597
+   }
+  ],
+  "Phases": [],
+  "AbilitySound": {
+   "Clip": {
+    "fileID": 0,
+    "pathID": 4997
+   },
+   "Volume": 0.5,
+   "Pitch": 1.0
+  },
+  "AbilitySoundChance": 0.6000000238418579,
+  "DropsLoot": true,
+  "SpecialDrops": [
+   {
+    "Item": {
+     "fileID": 0,
+     "pathID": 65901
+    },
+    "Chance": 0.0006000000284984708,
+    "Difficulties": -1,
+    "IsBlackMist": false
+   },
+   {
+    "Item": {
+     "fileID": 0,
+     "pathID": 65733
+    },
+    "Chance": 0.05000000074505806,
+    "Difficulties": -1,
+    "IsBlackMist": false
+   },
+   {
+    "Item": {
+     "fileID": 0,
+     "pathID": 65851
+    },
+    "Chance": 0.20000000298023224,
+    "Difficulties": -1,
+    "IsBlackMist": false
+   },
+   {
+    "Item": {
+     "fileID": 0,
+     "pathID": 65750
+    },
+    "Chance": 0.004999999888241291,
+    "Difficulties": -1,
+    "IsBlackMist": false
+   },
+   {
+    "Item": {
+     "fileID": 0,
+     "pathID": 65720
+    },
+    "Chance": 0.000699999975040555,
+    "Difficulties": 4,
+    "IsBlackMist": false
+   }
+  ],
+  "PlannedXP": 0,
+  "EncounterType": 0,
+  "IsEncounterBoss": false,
+  "Lane": 0,
+  "LaneZPositions": []
+ },
+ {
+  "_name": "",
+  "_pathid": 67490,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -4083,7 +4436,7 @@
   "OnHitVFXPrefab": null,
   "Animator": {
    "fileID": 0,
-   "pathID": 58312
+   "pathID": 59667
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -4093,14 +4446,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64156
+    "pathID": 65604
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5070
+    "pathID": 5122
    },
    "Volume": 0.6000000238418579,
    "Pitch": 1.2000000476837158
@@ -4111,7 +4464,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64458
+     "pathID": 65922
     },
     "Chance": 0.0024999999441206455,
     "Difficulties": -1,
@@ -4126,7 +4479,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66005,
+  "_pathid": 67491,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -4203,7 +4556,7 @@
   "SizeRadius": 0.800000011920929,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6174
+   "pathID": 6240
   },
   "Animator": null,
   "MinEnemySpacing": 0.699999988079071,
@@ -4214,18 +4567,18 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64182
+    "pathID": 65630
    },
    {
     "fileID": 0,
-    "pathID": 64183
+    "pathID": 65631
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5145
+    "pathID": 5197
    },
    "Volume": 1.0,
    "Pitch": 1.0
@@ -4236,7 +4589,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64475
+     "pathID": 65939
     },
     "Chance": 0.0006000000284984708,
     "Difficulties": -1,
@@ -4245,7 +4598,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64276
+     "pathID": 65733
     },
     "Chance": 0.05000000074505806,
     "Difficulties": -1,
@@ -4254,7 +4607,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64401
+     "pathID": 65865
     },
     "Chance": 0.20000000298023224,
     "Difficulties": -1,
@@ -4263,7 +4616,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64292
+     "pathID": 65752
     },
     "Chance": 0.004999999888241291,
     "Difficulties": -1,
@@ -4272,7 +4625,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64263
+     "pathID": 65720
     },
     "Chance": 0.000699999975040555,
     "Difficulties": 4,
@@ -4287,7 +4640,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66006,
+  "_pathid": 67492,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -4364,11 +4717,11 @@
   "SizeRadius": 1.600000023841858,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58199
+   "pathID": 59551
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -4378,14 +4731,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4950
+    "pathID": 4996
    },
    "Volume": 0.5,
    "Pitch": 1.0
@@ -4396,7 +4749,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64449
+     "pathID": 65913
     },
     "Chance": 0.0024999999441206455,
     "Difficulties": -1,
@@ -4411,7 +4764,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66007,
+  "_pathid": 67493,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -4488,7 +4841,7 @@
   "SizeRadius": 0.30000001192092896,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6172
+   "pathID": 6238
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -4499,14 +4852,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5016
+    "pathID": 5065
    },
    "Volume": 0.5,
    "Pitch": 0.699999988079071
@@ -4517,7 +4870,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64416
+     "pathID": 65880
     },
     "Chance": 0.0024999999441206455,
     "Difficulties": -1,
@@ -4532,7 +4885,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66008,
+  "_pathid": 67494,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -4609,11 +4962,11 @@
   "SizeRadius": 1.0,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6174
+   "pathID": 6240
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58288
+   "pathID": 59641
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -4623,14 +4976,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64159
+    "pathID": 65607
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5135
+    "pathID": 5187
    },
    "Volume": 0.5,
    "Pitch": 1.2999999523162842
@@ -4641,7 +4994,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64392
+     "pathID": 65856
     },
     "Chance": 1.0,
     "Difficulties": 1,
@@ -4650,7 +5003,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64394
+     "pathID": 65858
     },
     "Chance": 1.0,
     "Difficulties": 2,
@@ -4659,7 +5012,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64393
+     "pathID": 65857
     },
     "Chance": 1.0,
     "Difficulties": 4,
@@ -4668,7 +5021,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64281
+     "pathID": 65738
     },
     "Chance": 0.05000000074505806,
     "Difficulties": -1,
@@ -4677,7 +5030,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64434
+     "pathID": 65898
     },
     "Chance": 0.0008999999845400453,
     "Difficulties": -1,
@@ -4692,7 +5045,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66009,
+  "_pathid": 67495,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -4769,11 +5122,11 @@
   "SizeRadius": 1.0,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58345
+   "pathID": 59701
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -4783,18 +5136,18 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64167
+    "pathID": 65615
    },
    {
     "fileID": 0,
-    "pathID": 64152
+    "pathID": 65600
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5011
+    "pathID": 5059
    },
    "Volume": 0.5,
    "Pitch": 0.8500000238418579
@@ -4805,7 +5158,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64455
+     "pathID": 65919
     },
     "Chance": 0.0024999999441206455,
     "Difficulties": -1,
@@ -4820,7 +5173,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66010,
+  "_pathid": 67496,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -4897,11 +5250,11 @@
   "SizeRadius": 0.8999999761581421,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6174
+   "pathID": 6240
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58166
+   "pathID": 59516
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -4911,14 +5264,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5085
+    "pathID": 5137
    },
    "Volume": 1.0,
    "Pitch": 1.0
@@ -4929,7 +5282,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64442
+     "pathID": 65906
     },
     "Chance": 0.0006000000284984708,
     "Difficulties": -1,
@@ -4938,7 +5291,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64282
+     "pathID": 65739
     },
     "Chance": 0.05000000074505806,
     "Difficulties": -1,
@@ -4947,7 +5300,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64389
+     "pathID": 65853
     },
     "Chance": 0.20000000298023224,
     "Difficulties": -1,
@@ -4956,7 +5309,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64294
+     "pathID": 65756
     },
     "Chance": 0.004999999888241291,
     "Difficulties": -1,
@@ -4965,7 +5318,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64263
+     "pathID": 65720
     },
     "Chance": 0.000699999975040555,
     "Difficulties": 4,
@@ -4980,7 +5333,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66011,
+  "_pathid": 67497,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -5057,11 +5410,11 @@
   "SizeRadius": 0.4000000059604645,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58168
+   "pathID": 59518
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -5071,14 +5424,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5081
+    "pathID": 5133
    },
    "Volume": 0.5,
    "Pitch": 1.7999999523162842
@@ -5089,7 +5442,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64467
+     "pathID": 65931
     },
     "Chance": 0.0024999999441206455,
     "Difficulties": -1,
@@ -5104,7 +5457,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66012,
+  "_pathid": 67498,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -5181,11 +5534,11 @@
   "SizeRadius": 0.4000000059604645,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58261
+   "pathID": 59614
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -5195,14 +5548,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4953
+    "pathID": 4999
    },
    "Volume": 0.5,
    "Pitch": 1.0
@@ -5213,7 +5566,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64478
+     "pathID": 65943
     },
     "Chance": 0.0020000000949949026,
     "Difficulties": -1,
@@ -5228,7 +5581,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66013,
+  "_pathid": 67499,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -5305,11 +5658,11 @@
   "SizeRadius": 0.699999988079071,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58320
+   "pathID": 59675
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -5319,14 +5672,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4950
+    "pathID": 4996
    },
    "Volume": 0.5,
    "Pitch": 1.0
@@ -5337,7 +5690,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64450
+     "pathID": 65914
     },
     "Chance": 0.0024999999441206455,
     "Difficulties": -1,
@@ -5352,7 +5705,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66014,
+  "_pathid": 67500,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -5429,11 +5782,11 @@
   "SizeRadius": 0.5,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6174
+   "pathID": 6240
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58191
+   "pathID": 59542
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 4000,
@@ -5443,14 +5796,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64148
+    "pathID": 65596
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5073
+    "pathID": 5125
    },
    "Volume": 1.0,
    "Pitch": 1.0
@@ -5461,7 +5814,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64392
+     "pathID": 65856
     },
     "Chance": 1.0,
     "Difficulties": 1,
@@ -5470,7 +5823,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64394
+     "pathID": 65858
     },
     "Chance": 1.0,
     "Difficulties": 2,
@@ -5479,7 +5832,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64393
+     "pathID": 65857
     },
     "Chance": 1.0,
     "Difficulties": 4,
@@ -5488,7 +5841,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64426
+     "pathID": 65890
     },
     "Chance": 0.0008999999845400453,
     "Difficulties": -1,
@@ -5497,7 +5850,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64281
+     "pathID": 65738
     },
     "Chance": 0.05000000074505806,
     "Difficulties": -1,
@@ -5512,7 +5865,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66015,
+  "_pathid": 67501,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -5589,11 +5942,11 @@
   "SizeRadius": 0.30000001192092896,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58269
+   "pathID": 59622
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -5603,14 +5956,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64181
+    "pathID": 65629
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5040
+    "pathID": 5089
    },
    "Volume": 0.5,
    "Pitch": 1.0
@@ -5621,7 +5974,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64438
+     "pathID": 65902
     },
     "Chance": 0.0024999999441206455,
     "Difficulties": -1,
@@ -5636,7 +5989,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66016,
+  "_pathid": 67502,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -5713,7 +6066,7 @@
   "SizeRadius": 0.25,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6173
+   "pathID": 6239
   },
   "Animator": null,
   "MinEnemySpacing": 0.699999988079071,
@@ -5724,14 +6077,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64175
+    "pathID": 65623
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5030
+    "pathID": 5079
    },
    "Volume": 0.6000000238418579,
    "Pitch": 1.399999976158142
@@ -5742,7 +6095,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64392
+     "pathID": 65856
     },
     "Chance": 1.0,
     "Difficulties": 1,
@@ -5751,7 +6104,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64394
+     "pathID": 65858
     },
     "Chance": 1.0,
     "Difficulties": 2,
@@ -5760,7 +6113,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64393
+     "pathID": 65857
     },
     "Chance": 1.0,
     "Difficulties": 4,
@@ -5769,7 +6122,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64281
+     "pathID": 65738
     },
     "Chance": 0.05000000074505806,
     "Difficulties": -1,
@@ -5778,7 +6131,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64440
+     "pathID": 65904
     },
     "Chance": 0.0008999999845400453,
     "Difficulties": -1,
@@ -5793,7 +6146,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66017,
+  "_pathid": 67503,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -5870,7 +6223,7 @@
   "SizeRadius": 0.30000001192092896,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6172
+   "pathID": 6238
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -5881,14 +6234,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5016
+    "pathID": 5065
    },
    "Volume": 0.5,
    "Pitch": 0.699999988079071
@@ -5899,7 +6252,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64416
+     "pathID": 65880
     },
     "Chance": 0.0024999999441206455,
     "Difficulties": -1,
@@ -5914,7 +6267,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66018,
+  "_pathid": 67504,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -5991,7 +6344,7 @@
   "SizeRadius": 1.0,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -6002,14 +6355,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64174
+    "pathID": 65622
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4960
+    "pathID": 5006
    },
    "Volume": 0.5,
    "Pitch": 0.8500000238418579
@@ -6020,7 +6373,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64464
+     "pathID": 65928
     },
     "Chance": 0.0020000000949949026,
     "Difficulties": -1,
@@ -6035,7 +6388,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66019,
+  "_pathid": 67505,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -6112,11 +6465,11 @@
   "SizeRadius": 1.0,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58308
+   "pathID": 59663
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -6126,14 +6479,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4963
+    "pathID": 5009
    },
    "Volume": 0.5,
    "Pitch": 1.149999976158142
@@ -6144,7 +6497,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64457
+     "pathID": 65921
     },
     "Chance": 0.0024999999441206455,
     "Difficulties": -1,
@@ -6159,7 +6512,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66020,
+  "_pathid": 67506,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -6236,11 +6589,11 @@
   "SizeRadius": 1.0,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58245
+   "pathID": 59597
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -6250,14 +6603,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4951
+    "pathID": 4997
    },
    "Volume": 0.5,
    "Pitch": 0.8500000238418579
@@ -6268,7 +6621,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64452
+     "pathID": 65916
     },
     "Chance": 0.0024999999441206455,
     "Difficulties": -1,
@@ -6283,7 +6636,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66021,
+  "_pathid": 67507,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -6361,7 +6714,7 @@
   "OnHitVFXPrefab": null,
   "Animator": {
    "fileID": 0,
-   "pathID": 58313
+   "pathID": 59668
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -6371,14 +6724,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5070
+    "pathID": 5122
    },
    "Volume": 0.6000000238418579,
    "Pitch": 1.2000000476837158
@@ -6389,7 +6742,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64459
+     "pathID": 65923
     },
     "Chance": 0.0024999999441206455,
     "Difficulties": -1,
@@ -6404,7 +6757,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66022,
+  "_pathid": 67508,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -6481,7 +6834,7 @@
   "SizeRadius": 1.2999999523162842,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6174
+   "pathID": 6240
   },
   "Animator": null,
   "MinEnemySpacing": 0.699999988079071,
@@ -6492,18 +6845,18 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    },
    {
     "fileID": 0,
-    "pathID": 64138
+    "pathID": 65586
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5026
+    "pathID": 5075
    },
    "Volume": 1.0,
    "Pitch": 0.8999999761581421
@@ -6514,7 +6867,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64392
+     "pathID": 65856
     },
     "Chance": 1.0,
     "Difficulties": 1,
@@ -6523,7 +6876,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64394
+     "pathID": 65858
     },
     "Chance": 1.0,
     "Difficulties": 2,
@@ -6532,7 +6885,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64393
+     "pathID": 65857
     },
     "Chance": 1.0,
     "Difficulties": 4,
@@ -6541,7 +6894,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64281
+     "pathID": 65738
     },
     "Chance": 0.05000000074505806,
     "Difficulties": -1,
@@ -6550,7 +6903,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64420
+     "pathID": 65884
     },
     "Chance": 0.0008999999845400453,
     "Difficulties": -1,
@@ -6565,7 +6918,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66023,
+  "_pathid": 67509,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -6642,11 +6995,11 @@
   "SizeRadius": 1.0,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58255
+   "pathID": 59608
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 4000,
@@ -6656,11 +7009,11 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    },
    {
     "fileID": 0,
-    "pathID": 64163
+    "pathID": 65611
    }
   ],
   "Phases": [],
@@ -6675,7 +7028,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64445
+     "pathID": 65909
     },
     "Chance": 0.0008999999845400453,
     "Difficulties": -1,
@@ -6684,7 +7037,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64392
+     "pathID": 65856
     },
     "Chance": 1.0,
     "Difficulties": 1,
@@ -6693,7 +7046,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64394
+     "pathID": 65858
     },
     "Chance": 1.0,
     "Difficulties": 2,
@@ -6702,7 +7055,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64393
+     "pathID": 65857
     },
     "Chance": 1.0,
     "Difficulties": 4,
@@ -6711,7 +7064,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64281
+     "pathID": 65738
     },
     "Chance": 0.05000000074505806,
     "Difficulties": -1,
@@ -6726,7 +7079,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66024,
+  "_pathid": 67510,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -6803,11 +7156,11 @@
   "SizeRadius": 2.0,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58167
+   "pathID": 59517
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -6817,18 +7170,18 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    },
    {
     "fileID": 0,
-    "pathID": 64134
+    "pathID": 65582
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4950
+    "pathID": 4996
    },
    "Volume": 0.5,
    "Pitch": 1.0
@@ -6839,7 +7192,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64446
+     "pathID": 65910
     },
     "Chance": 0.0006000000284984708,
     "Difficulties": -1,
@@ -6848,7 +7201,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64282
+     "pathID": 65739
     },
     "Chance": 0.05000000074505806,
     "Difficulties": -1,
@@ -6857,7 +7210,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64390
+     "pathID": 65854
     },
     "Chance": 0.20000000298023224,
     "Difficulties": -1,
@@ -6866,7 +7219,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64310
+     "pathID": 65773
     },
     "Chance": 0.004999999888241291,
     "Difficulties": -1,
@@ -6875,7 +7228,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64263
+     "pathID": 65720
     },
     "Chance": 0.000699999975040555,
     "Difficulties": 4,
@@ -6890,7 +7243,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66025,
+  "_pathid": 67511,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -6967,7 +7320,7 @@
   "SizeRadius": 1.600000023841858,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -6978,22 +7331,22 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64164
+    "pathID": 65612
    },
    {
     "fileID": 0,
-    "pathID": 64166
+    "pathID": 65614
    },
    {
     "fileID": 0,
-    "pathID": 64165
+    "pathID": 65613
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5005
+    "pathID": 5053
    },
    "Volume": 0.800000011920929,
    "Pitch": 0.75
@@ -7004,7 +7357,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64453
+     "pathID": 65917
     },
     "Chance": 0.0006000000284984708,
     "Difficulties": -1,
@@ -7013,7 +7366,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64282
+     "pathID": 65739
     },
     "Chance": 0.05000000074505806,
     "Difficulties": -1,
@@ -7022,7 +7375,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64391
+     "pathID": 65855
     },
     "Chance": 0.20000000298023224,
     "Difficulties": -1,
@@ -7031,7 +7384,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64293
+     "pathID": 65753
     },
     "Chance": 0.004999999888241291,
     "Difficulties": -1,
@@ -7040,7 +7393,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64263
+     "pathID": 65720
     },
     "Chance": 0.000699999975040555,
     "Difficulties": 4,
@@ -7055,7 +7408,131 @@
  },
  {
   "_name": "",
-  "_pathid": 66026,
+  "_pathid": 67512,
+  "_file": "sharedassets0.assets",
+  "_level": {
+   "__type__": "ObscuredInt",
+   "hash": 1606771313,
+   "hiddenValue": -2080170179,
+   "cryptoKey": 1107398558,
+   "value": 1,
+   "__tail__": ""
+  },
+  "BaseMaxHealth": {
+   "__type__": "ObscuredLong",
+   "hash": 665329281,
+   "hiddenValue": -361691439465193346,
+   "cryptoKey": 9042526317122195999,
+   "value": 40000,
+   "__tail__": ""
+  },
+  "BaseDamage": {
+   "__type__": "ObscuredLong",
+   "hash": 974665105,
+   "hiddenValue": 3239473171462794172,
+   "cryptoKey": 1619736585731397059,
+   "value": 58,
+   "__tail__": ""
+  },
+  "BaseMoveSpeed": {
+   "__type__": "ObscuredFloat",
+   "hash": 1797618913,
+   "hiddenValue": 223403964,
+   "cryptoKey": 1306480828,
+   "value": 2.0,
+   "__tail__": "00000000000000000000000000000000"
+  },
+  "BaseCritChance": {
+   "__type__": "ObscuredFloat",
+   "hash": -649440399,
+   "hiddenValue": 3303009,
+   "cryptoKey": 1048554491,
+   "value": 0.15000000596046448,
+   "__tail__": "00000000000000000000000000000000"
+  },
+  "BaseCritDamage": {
+   "__type__": "ObscuredFloat",
+   "hash": 1797618913,
+   "hiddenValue": 1032003307,
+   "cryptoKey": 2099151851,
+   "value": 2.0,
+   "__tail__": "00000000000000000000000000000000"
+  },
+  "BaseAttackSpeed": {
+   "__type__": "ObscuredFloat",
+   "hash": 962409051,
+   "hiddenValue": 1782510058,
+   "cryptoKey": 1440398325,
+   "value": 0.6700000166893005,
+   "__tail__": "00000000000000000000000000000000"
+  },
+  "BaseDodgeChance": {
+   "__type__": "ObscuredFloat",
+   "hash": 723851361,
+   "hiddenValue": 1216092243,
+   "cryptoKey": 1209564243,
+   "value": 0.0,
+   "__tail__": "00000000000000000000000000000000"
+  },
+  "BaseMaxMana": {
+   "__type__": "ObscuredLong",
+   "hash": -637291543,
+   "hiddenValue": 7307960177056632698,
+   "cryptoKey": 3653980088528316399,
+   "value": 100,
+   "__tail__": ""
+  },
+  "SizeRadius": 1.0,
+  "OnHitVFXPrefab": {
+   "fileID": 0,
+   "pathID": 6240
+  },
+  "Animator": {
+   "fileID": 0,
+   "pathID": 59642
+  },
+  "MinEnemySpacing": 1.0,
+  "HighDifficultyHpOverride": 0,
+  "HighDifficultyDmgOverride": 0,
+  "MythicSize": 3,
+  "StartingStatus": null,
+  "Abilities": [
+   {
+    "fileID": 0,
+    "pathID": 65607
+   }
+  ],
+  "Phases": [],
+  "AbilitySound": {
+   "Clip": {
+    "fileID": 0,
+    "pathID": 5187
+   },
+   "Volume": 0.5,
+   "Pitch": 1.2999999523162842
+  },
+  "AbilitySoundChance": 0.5,
+  "DropsLoot": true,
+  "SpecialDrops": [
+   {
+    "Item": {
+     "fileID": 0,
+     "pathID": 65898
+    },
+    "Chance": 0.0008999999845400453,
+    "Difficulties": -1,
+    "IsBlackMist": false
+   }
+  ],
+  "PlannedXP": 0,
+  "EncounterType": 0,
+  "IsEncounterBoss": false,
+  "Lane": 0,
+  "LaneZPositions": []
+ },
+ {
+  "_name": "",
+  "_pathid": 67513,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -7132,7 +7609,7 @@
   "SizeRadius": 0.20000000298023224,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": null,
   "MinEnemySpacing": 0.699999988079071,
@@ -7143,14 +7620,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5030
+    "pathID": 5079
    },
    "Volume": 0.6000000238418579,
    "Pitch": 1.399999976158142
@@ -7161,7 +7638,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64466
+     "pathID": 65930
     },
     "Chance": 0.0024999999441206455,
     "Difficulties": -1,
@@ -7176,7 +7653,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66027,
+  "_pathid": 67514,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -7253,11 +7730,11 @@
   "SizeRadius": 1.7999999523162842,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58247
+   "pathID": 59600
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -7267,18 +7744,18 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64162
+    "pathID": 65610
    },
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4951
+    "pathID": 4997
    },
    "Volume": 0.5,
    "Pitch": 1.0
@@ -7289,7 +7766,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64437
+     "pathID": 65901
     },
     "Chance": 0.0006000000284984708,
     "Difficulties": -1,
@@ -7298,7 +7775,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64282
+     "pathID": 65739
     },
     "Chance": 0.05000000074505806,
     "Difficulties": -1,
@@ -7307,7 +7784,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64387
+     "pathID": 65851
     },
     "Chance": 0.20000000298023224,
     "Difficulties": -1,
@@ -7316,7 +7793,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64290
+     "pathID": 65750
     },
     "Chance": 0.004999999888241291,
     "Difficulties": -1,
@@ -7325,7 +7802,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64263
+     "pathID": 65720
     },
     "Chance": 0.000699999975040555,
     "Difficulties": 4,
@@ -7340,7 +7817,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66028,
+  "_pathid": 67515,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -7417,7 +7894,7 @@
   "SizeRadius": 0.44999998807907104,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6174
+   "pathID": 6240
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -7428,14 +7905,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4933
+    "pathID": 4979
    },
    "Volume": 0.5,
    "Pitch": 1.2000000476837158
@@ -7446,7 +7923,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64417
+     "pathID": 65881
     },
     "Chance": 0.0020000000949949026,
     "Difficulties": -1,
@@ -7461,7 +7938,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66029,
+  "_pathid": 67516,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -7538,7 +8015,7 @@
   "SizeRadius": 0.699999988079071,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6171
+   "pathID": 6237
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -7549,14 +8026,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4950
+    "pathID": 4996
    },
    "Volume": 0.5,
    "Pitch": 1.0
@@ -7567,7 +8044,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64281
+     "pathID": 65738
     },
     "Chance": 1.0,
     "Difficulties": -1,
@@ -7576,7 +8053,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64282
+     "pathID": 65739
     },
     "Chance": 1.0,
     "Difficulties": -1,
@@ -7585,7 +8062,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64282
+     "pathID": 65739
     },
     "Chance": 1.0,
     "Difficulties": -1,
@@ -7594,7 +8071,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64334
+     "pathID": 65798
     },
     "Chance": 0.699999988079071,
     "Difficulties": -1,
@@ -7603,7 +8080,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64341
+     "pathID": 65805
     },
     "Chance": 0.699999988079071,
     "Difficulties": -1,
@@ -7612,7 +8089,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64348
+     "pathID": 65812
     },
     "Chance": 0.699999988079071,
     "Difficulties": -1,
@@ -7621,7 +8098,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64355
+     "pathID": 65819
     },
     "Chance": 0.699999988079071,
     "Difficulties": -1,
@@ -7630,7 +8107,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64362
+     "pathID": 65826
     },
     "Chance": 0.699999988079071,
     "Difficulties": -1,
@@ -7639,7 +8116,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64369
+     "pathID": 65833
     },
     "Chance": 0.699999988079071,
     "Difficulties": -1,
@@ -7654,7 +8131,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66030,
+  "_pathid": 67517,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -7731,7 +8208,7 @@
   "SizeRadius": 0.30000001192092896,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -7742,18 +8219,18 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    },
    {
     "fileID": 0,
-    "pathID": 64137
+    "pathID": 65585
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5015
+    "pathID": 5063
    },
    "Volume": 0.5,
    "Pitch": 0.800000011920929
@@ -7764,7 +8241,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64419
+     "pathID": 65883
     },
     "Chance": 0.0024999999441206455,
     "Difficulties": -1,
@@ -7779,7 +8256,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66031,
+  "_pathid": 67518,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -7856,7 +8333,7 @@
   "SizeRadius": 1.600000023841858,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6174
+   "pathID": 6240
   },
   "Animator": null,
   "MinEnemySpacing": 0.699999988079071,
@@ -7865,12 +8342,12 @@
   "MythicSize": 3,
   "StartingStatus": {
    "fileID": 0,
-   "pathID": 64939
+   "pathID": 66414
   },
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64186
+    "pathID": 65639
    }
   ],
   "Phases": [
@@ -7879,7 +8356,7 @@
     "Abilities": [
      {
       "fileID": 0,
-      "pathID": 64186
+      "pathID": 65639
      }
     ]
    },
@@ -7888,11 +8365,11 @@
     "Abilities": [
      {
       "fileID": 0,
-      "pathID": 64149
+      "pathID": 65597
      },
      {
       "fileID": 0,
-      "pathID": 64184
+      "pathID": 65637
      }
     ]
    },
@@ -7901,11 +8378,11 @@
     "Abilities": [
      {
       "fileID": 0,
-      "pathID": 64149
+      "pathID": 65597
      },
      {
       "fileID": 0,
-      "pathID": 64185
+      "pathID": 65638
      }
     ]
    }
@@ -7913,7 +8390,7 @@
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5054
+    "pathID": 5105
    },
    "Volume": 1.0,
    "Pitch": 0.699999988079071
@@ -7924,7 +8401,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64286
+     "pathID": 65746
     },
     "Chance": 1.0,
     "Difficulties": -7,
@@ -7933,7 +8410,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64285
+     "pathID": 65745
     },
     "Chance": 1.0,
     "Difficulties": -6,
@@ -7942,7 +8419,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64284
+     "pathID": 65744
     },
     "Chance": 1.0,
     "Difficulties": -4,
@@ -7957,7 +8434,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66033,
+  "_pathid": 67520,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -8034,11 +8511,11 @@
   "SizeRadius": 0.30000001192092896,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58301
+   "pathID": 59656
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -8048,14 +8525,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5078
+    "pathID": 5130
    },
    "Volume": 0.699999988079071,
    "Pitch": 1.2000000476837158
@@ -8066,7 +8543,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64441
+     "pathID": 65905
     },
     "Chance": 0.0024999999441206455,
     "Difficulties": -1,
@@ -8081,7 +8558,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66034,
+  "_pathid": 67521,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -8158,11 +8635,11 @@
   "SizeRadius": 0.800000011920929,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6174
+   "pathID": 6240
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58276
+   "pathID": 59629
   },
   "MinEnemySpacing": 0.699999988079071,
   "HighDifficultyHpOverride": 0,
@@ -8172,18 +8649,18 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    },
    {
     "fileID": 0,
-    "pathID": 64152
+    "pathID": 65600
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5145
+    "pathID": 5197
    },
    "Volume": 1.0,
    "Pitch": 0.6000000238418579
@@ -8194,7 +8671,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64421
+     "pathID": 65885
     },
     "Chance": 0.0006000000284984708,
     "Difficulties": -1,
@@ -8203,7 +8680,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64282
+     "pathID": 65739
     },
     "Chance": 0.05000000074505806,
     "Difficulties": -1,
@@ -8212,7 +8689,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64385
+     "pathID": 65849
     },
     "Chance": 0.20000000298023224,
     "Difficulties": -1,
@@ -8221,7 +8698,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64291
+     "pathID": 65751
     },
     "Chance": 0.004999999888241291,
     "Difficulties": -1,
@@ -8230,7 +8707,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64263
+     "pathID": 65720
     },
     "Chance": 0.000699999975040555,
     "Difficulties": 4,
@@ -8245,7 +8722,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66035,
+  "_pathid": 67522,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -8322,7 +8799,7 @@
   "SizeRadius": 0.800000011920929,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6174
+   "pathID": 6240
   },
   "Animator": null,
   "MinEnemySpacing": 0.699999988079071,
@@ -8333,18 +8810,18 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    },
    {
     "fileID": 0,
-    "pathID": 64155
+    "pathID": 65603
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5145
+    "pathID": 5197
    },
    "Volume": 1.0,
    "Pitch": 1.0
@@ -8355,7 +8832,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64475
+     "pathID": 65939
     },
     "Chance": 0.0006000000284984708,
     "Difficulties": -1,
@@ -8364,7 +8841,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64282
+     "pathID": 65739
     },
     "Chance": 0.05000000074505806,
     "Difficulties": -1,
@@ -8373,7 +8850,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64401
+     "pathID": 65865
     },
     "Chance": 0.20000000298023224,
     "Difficulties": -1,
@@ -8382,7 +8859,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64292
+     "pathID": 65752
     },
     "Chance": 0.004999999888241291,
     "Difficulties": -1,
@@ -8391,7 +8868,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64263
+     "pathID": 65720
     },
     "Chance": 0.000699999975040555,
     "Difficulties": 4,
@@ -8406,7 +8883,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66036,
+  "_pathid": 67523,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -8483,11 +8960,11 @@
   "SizeRadius": 0.6000000238418579,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58178
+   "pathID": 59528
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -8497,14 +8974,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5130
+    "pathID": 5182
    },
    "Volume": 0.5,
    "Pitch": 1.0
@@ -8515,7 +8992,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64436
+     "pathID": 65900
     },
     "Chance": 0.0024999999441206455,
     "Difficulties": -1,
@@ -8530,7 +9007,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66037,
+  "_pathid": 67524,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -8607,7 +9084,7 @@
   "SizeRadius": 0.25,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6173
+   "pathID": 6239
   },
   "Animator": null,
   "MinEnemySpacing": 0.699999988079071,
@@ -8618,14 +9095,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64175
+    "pathID": 65623
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5030
+    "pathID": 5079
    },
    "Volume": 0.6000000238418579,
    "Pitch": 1.399999976158142
@@ -8636,7 +9113,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64444
+     "pathID": 65908
     },
     "Chance": 0.0024999999441206455,
     "Difficulties": -1,
@@ -8651,7 +9128,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66038,
+  "_pathid": 67525,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -8728,7 +9205,7 @@
   "SizeRadius": 0.699999988079071,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6171
+   "pathID": 6237
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -8739,14 +9216,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4950
+    "pathID": 4996
    },
    "Volume": 0.5,
    "Pitch": 1.0
@@ -8762,7 +9239,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66039,
+  "_pathid": 67526,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -8839,11 +9316,11 @@
   "SizeRadius": 0.800000011920929,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58188
+   "pathID": 59539
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -8853,14 +9330,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4950
+    "pathID": 4996
    },
    "Volume": 0.5,
    "Pitch": 1.0
@@ -8871,7 +9348,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64447
+     "pathID": 65911
     },
     "Chance": 0.0024999999441206455,
     "Difficulties": -1,
@@ -8886,7 +9363,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66040,
+  "_pathid": 67527,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -8963,7 +9440,7 @@
   "SizeRadius": 1.2000000476837158,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -8974,22 +9451,22 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    },
    {
     "fileID": 0,
-    "pathID": 64172
+    "pathID": 65620
    },
    {
     "fileID": 0,
-    "pathID": 64171
+    "pathID": 65619
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4951
+    "pathID": 4997
    },
    "Volume": 0.5,
    "Pitch": 0.8500000238418579
@@ -9000,7 +9477,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64392
+     "pathID": 65856
     },
     "Chance": 1.0,
     "Difficulties": 1,
@@ -9009,7 +9486,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64394
+     "pathID": 65858
     },
     "Chance": 1.0,
     "Difficulties": 2,
@@ -9018,7 +9495,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64393
+     "pathID": 65857
     },
     "Chance": 1.0,
     "Difficulties": 4,
@@ -9027,7 +9504,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64281
+     "pathID": 65738
     },
     "Chance": 0.05000000074505806,
     "Difficulties": -1,
@@ -9036,7 +9513,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64461
+     "pathID": 65925
     },
     "Chance": 0.0008999999845400453,
     "Difficulties": -1,
@@ -9051,7 +9528,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66041,
+  "_pathid": 67528,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -9128,11 +9605,11 @@
   "SizeRadius": 0.6000000238418579,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58266
+   "pathID": 59619
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -9142,14 +9619,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64157
+    "pathID": 65605
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5047
+    "pathID": 5098
    },
    "Volume": 0.5,
    "Pitch": 2.0
@@ -9160,7 +9637,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64454
+     "pathID": 65918
     },
     "Chance": 0.0020000000949949026,
     "Difficulties": -1,
@@ -9175,7 +9652,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66042,
+  "_pathid": 67529,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -9252,11 +9729,11 @@
   "SizeRadius": 1.0,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58256
+   "pathID": 59609
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -9266,11 +9743,11 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    },
    {
     "fileID": 0,
-    "pathID": 64163
+    "pathID": 65611
    }
   ],
   "Phases": [],
@@ -9285,7 +9762,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64445
+     "pathID": 65909
     },
     "Chance": 0.0008999999845400453,
     "Difficulties": -1,
@@ -9300,7 +9777,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66043,
+  "_pathid": 67530,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -9377,7 +9854,7 @@
   "SizeRadius": 1.0,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -9388,14 +9865,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4951
+    "pathID": 4997
    },
    "Volume": 0.5,
    "Pitch": 0.8500000238418579
@@ -9406,7 +9883,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64463
+     "pathID": 65927
     },
     "Chance": 0.0024999999441206455,
     "Difficulties": -1,
@@ -9421,7 +9898,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66044,
+  "_pathid": 67531,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -9498,11 +9975,11 @@
   "SizeRadius": 0.6000000238418579,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58296
+   "pathID": 59651
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -9512,14 +9989,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5130
+    "pathID": 5182
    },
    "Volume": 0.5,
    "Pitch": 1.0
@@ -9530,7 +10007,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64435
+     "pathID": 65899
     },
     "Chance": 0.0024999999441206455,
     "Difficulties": -1,
@@ -9545,7 +10022,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66045,
+  "_pathid": 67532,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -9622,11 +10099,11 @@
   "SizeRadius": 3.0,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58289
+   "pathID": 59643
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -9636,14 +10113,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64168
+    "pathID": 65616
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5174
+    "pathID": 5226
    },
    "Volume": 0.5,
    "Pitch": 1.0
@@ -9654,7 +10131,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64392
+     "pathID": 65856
     },
     "Chance": 1.0,
     "Difficulties": 1,
@@ -9663,7 +10140,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64394
+     "pathID": 65858
     },
     "Chance": 1.0,
     "Difficulties": 2,
@@ -9672,7 +10149,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64393
+     "pathID": 65857
     },
     "Chance": 1.0,
     "Difficulties": 4,
@@ -9681,7 +10158,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64281
+     "pathID": 65738
     },
     "Chance": 0.05000000074505806,
     "Difficulties": -1,
@@ -9690,7 +10167,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64451
+     "pathID": 65915
     },
     "Chance": 0.0008999999845400453,
     "Difficulties": -1,
@@ -9705,7 +10182,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66272,
+  "_pathid": 67761,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -9782,11 +10259,11 @@
   "SizeRadius": 1.0,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58216
+   "pathID": 59568
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -9796,14 +10273,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5007
+    "pathID": 5055
    },
    "Volume": 1.0,
    "Pitch": 1.0
@@ -9814,7 +10291,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64473
+     "pathID": 65937
     },
     "Chance": 0.0020000000949949026,
     "Difficulties": -1,
@@ -9829,7 +10306,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66467,
+  "_pathid": 67958,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -9906,7 +10383,7 @@
   "SizeRadius": 1.600000023841858,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": null,
   "MinEnemySpacing": 1.0,
@@ -9917,11 +10394,11 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    },
    {
     "fileID": 0,
-    "pathID": 64178
+    "pathID": 65626
    }
   ],
   "Phases": [
@@ -9930,11 +10407,11 @@
     "Abilities": [
      {
       "fileID": 0,
-      "pathID": 64149
+      "pathID": 65597
      },
      {
       "fileID": 0,
-      "pathID": 64178
+      "pathID": 65626
      }
     ]
    },
@@ -9943,11 +10420,11 @@
     "Abilities": [
      {
       "fileID": 0,
-      "pathID": 64149
+      "pathID": 65597
      },
      {
       "fileID": 0,
-      "pathID": 64176
+      "pathID": 65624
      }
     ]
    },
@@ -9956,15 +10433,15 @@
     "Abilities": [
      {
       "fileID": 0,
-      "pathID": 64149
+      "pathID": 65597
      },
      {
       "fileID": 0,
-      "pathID": 64178
+      "pathID": 65626
      },
      {
       "fileID": 0,
-      "pathID": 64177
+      "pathID": 65625
      }
     ]
    }
@@ -9972,7 +10449,7 @@
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5150
+    "pathID": 5202
    },
    "Volume": 1.0,
    "Pitch": 1.0
@@ -9983,7 +10460,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64282
+     "pathID": 65739
     },
     "Chance": 0.05000000074505806,
     "Difficulties": -1,
@@ -9992,7 +10469,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64470
+     "pathID": 65934
     },
     "Chance": 0.0003000000142492354,
     "Difficulties": -1,
@@ -10001,7 +10478,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64400
+     "pathID": 65864
     },
     "Chance": 0.20000000298023224,
     "Difficulties": -1,
@@ -10010,7 +10487,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64288
+     "pathID": 65748
     },
     "Chance": 2.9999999242136255e-05,
     "Difficulties": -1,
@@ -10019,7 +10496,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64295
+     "pathID": 65757
     },
     "Chance": 0.004999999888241291,
     "Difficulties": -1,
@@ -10028,7 +10505,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64263
+     "pathID": 65720
     },
     "Chance": 0.000699999975040555,
     "Difficulties": 4,
@@ -10043,7 +10520,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66834,
+  "_pathid": 68329,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -10120,11 +10597,11 @@
   "SizeRadius": 0.800000011920929,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58187
+   "pathID": 59537
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -10134,14 +10611,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64149
+    "pathID": 65597
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5047
+    "pathID": 5098
    },
    "Volume": 1.0,
    "Pitch": 2.0
@@ -10152,7 +10629,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64472
+     "pathID": 65936
     },
     "Chance": 0.0024999999441206455,
     "Difficulties": -1,
@@ -10167,7 +10644,7 @@
  },
  {
   "_name": "",
-  "_pathid": 66887,
+  "_pathid": 68382,
   "_file": "sharedassets0.assets",
   "_level": {
    "__type__": "ObscuredInt",
@@ -10244,11 +10721,11 @@
   "SizeRadius": 1.0,
   "OnHitVFXPrefab": {
    "fileID": 0,
-   "pathID": 6175
+   "pathID": 6241
   },
   "Animator": {
    "fileID": 0,
-   "pathID": 58149
+   "pathID": 59499
   },
   "MinEnemySpacing": 1.0,
   "HighDifficultyHpOverride": 0,
@@ -10258,14 +10735,14 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64151
+    "pathID": 65599
    }
   ],
   "Phases": [],
   "AbilitySound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5160
+    "pathID": 5212
    },
    "Volume": 1.0,
    "Pitch": 1.0
@@ -10276,7 +10753,7 @@
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64469
+     "pathID": 65933
     },
     "Chance": 0.0020000000949949026,
     "Difficulties": -1,

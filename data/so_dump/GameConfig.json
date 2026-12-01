@@ -1,7 +1,7 @@
 [
  {
   "_name": "BetaGameConfig",
-  "_pathid": 5100,
+  "_pathid": 5166,
   "_file": "resources.assets",
   "DlcSlave": null,
   "DlcBackEquipment": null,
@@ -41,7 +41,7 @@
    },
    {
     "Input": 3,
-    "InputCount": 9,
+    "InputCount": 6,
     "Output": 3,
     "UpgradeChance": 0.0,
     "GoldCost": 500000,
@@ -84,6 +84,17 @@
     "OutputAncientItemLevel": 0
    },
    {
+    "Input": 6,
+    "InputCount": 3,
+    "Output": 6,
+    "UpgradeChance": 0.0,
+    "GoldCost": 1000000,
+    "UpgradeRefund": null,
+    "RefundFromLevel": 11,
+    "MinItemLevel": 0,
+    "OutputAncientItemLevel": 0
+   },
+   {
     "Input": 7,
     "InputCount": 9,
     "Output": 4,
@@ -93,6 +104,28 @@
     "RefundFromLevel": 11,
     "MinItemLevel": 800,
     "OutputAncientItemLevel": 845
+   },
+   {
+    "Input": 5,
+    "InputCount": 1,
+    "Output": 8,
+    "UpgradeChance": 1.0,
+    "GoldCost": 500000,
+    "UpgradeRefund": null,
+    "RefundFromLevel": 11,
+    "MinItemLevel": 0,
+    "OutputAncientItemLevel": 0
+   },
+   {
+    "Input": 3,
+    "InputCount": 1,
+    "Output": 9,
+    "UpgradeChance": 1.0,
+    "GoldCost": 250000,
+    "UpgradeRefund": null,
+    "RefundFromLevel": 11,
+    "MinItemLevel": 0,
+    "OutputAncientItemLevel": 0
    }
   ],
   "IsDemo": true,
@@ -100,15 +133,15 @@
   "GroundLayerMask": 1,
   "PotionUpgradeData": {
    "fileID": 2,
-   "pathID": 64375
+   "pathID": 65839
   },
   "Itemization": {
    "fileID": 2,
-   "pathID": 64262
+   "pathID": 65719
   },
   "Loot": {
    "fileID": 0,
-   "pathID": 5101
+   "pathID": 5167
   },
   "SlaveProgression": null,
   "UpgradeRecipes": [
@@ -116,35 +149,35 @@
     "Rarity": 0,
     "Recipe": {
      "fileID": 2,
-     "pathID": 64767
+     "pathID": 66234
     }
    },
    {
     "Rarity": 1,
     "Recipe": {
      "fileID": 2,
-     "pathID": 64767
+     "pathID": 66234
     }
    },
    {
     "Rarity": 2,
     "Recipe": {
      "fileID": 2,
-     "pathID": 64770
+     "pathID": 66237
     }
    },
    {
     "Rarity": 3,
     "Recipe": {
      "fileID": 2,
-     "pathID": 64769
+     "pathID": 66236
     }
    },
    {
     "Rarity": 4,
     "Recipe": {
      "fileID": 2,
-     "pathID": 64768
+     "pathID": 66235
     }
    }
   ],
@@ -153,81 +186,81 @@
     "Slot": 1,
     "Material": {
      "fileID": 2,
-     "pathID": 64384
+     "pathID": 65848
     }
    },
    {
     "Slot": 2,
     "Material": {
      "fileID": 2,
-     "pathID": 64400
+     "pathID": 65864
     }
    },
    {
     "Slot": 3,
     "Material": {
      "fileID": 2,
-     "pathID": 64386
+     "pathID": 65850
     }
    },
    {
     "Slot": 4,
     "Material": {
      "fileID": 2,
-     "pathID": 64385
+     "pathID": 65849
     }
    },
    {
     "Slot": 5,
     "Material": {
      "fileID": 2,
-     "pathID": 64390
+     "pathID": 65854
     }
    },
    {
     "Slot": 6,
     "Material": {
      "fileID": 2,
-     "pathID": 64387
+     "pathID": 65851
     }
    },
    {
     "Slot": 7,
     "Material": {
      "fileID": 2,
-     "pathID": 64391
+     "pathID": 65855
     }
    },
    {
     "Slot": 8,
     "Material": {
      "fileID": 2,
-     "pathID": 64395
+     "pathID": 65859
     }
    },
    {
     "Slot": 9,
     "Material": {
      "fileID": 2,
-     "pathID": 64389
+     "pathID": 65853
     }
    },
    {
     "Slot": 10,
     "Material": {
      "fileID": 2,
-     "pathID": 64400
+     "pathID": 65864
     }
    }
   ],
   "SpecialUpgradeRecipe": {
    "fileID": 2,
-   "pathID": 64771
+   "pathID": 66238
   },
   "MaxEquipmentUpgradeLevel": 13,
   "SocketMaterial": {
    "fileID": 2,
-   "pathID": 64404
+   "pathID": 65868
   },
   "SocketMaterialAmount": 100,
   "SocketGoldPerItemLevel": 400,
@@ -236,7 +269,7 @@
     "Rarity": 0,
     "Material": {
      "fileID": 2,
-     "pathID": 64402
+     "pathID": 65866
     },
     "BaseAmount": 1,
     "AmountPerItemLevel": 0.019999999552965164,
@@ -246,7 +279,7 @@
     "Rarity": 0,
     "Material": {
      "fileID": 2,
-     "pathID": 64396
+     "pathID": 65860
     },
     "BaseAmount": 1,
     "AmountPerItemLevel": 0.003000000026077032,
@@ -256,7 +289,7 @@
     "Rarity": 1,
     "Material": {
      "fileID": 2,
-     "pathID": 64402
+     "pathID": 65866
     },
     "BaseAmount": 2,
     "AmountPerItemLevel": 0.05000000074505806,
@@ -266,7 +299,7 @@
     "Rarity": 1,
     "Material": {
      "fileID": 2,
-     "pathID": 64396
+     "pathID": 65860
     },
     "BaseAmount": 1,
     "AmountPerItemLevel": 0.004999999888241291,
@@ -276,7 +309,7 @@
     "Rarity": 2,
     "Material": {
      "fileID": 2,
-     "pathID": 64402
+     "pathID": 65866
     },
     "BaseAmount": 1,
     "AmountPerItemLevel": 0.05000000074505806,
@@ -286,7 +319,7 @@
     "Rarity": 2,
     "Material": {
      "fileID": 2,
-     "pathID": 64403
+     "pathID": 65867
     },
     "BaseAmount": 2,
     "AmountPerItemLevel": 0.02500000037252903,
@@ -296,7 +329,7 @@
     "Rarity": 2,
     "Material": {
      "fileID": 2,
-     "pathID": 64396
+     "pathID": 65860
     },
     "BaseAmount": 1,
     "AmountPerItemLevel": 0.00800000037997961,
@@ -306,7 +339,7 @@
     "Rarity": 3,
     "Material": {
      "fileID": 2,
-     "pathID": 64403
+     "pathID": 65867
     },
     "BaseAmount": 10,
     "AmountPerItemLevel": 0.05000000074505806,
@@ -316,7 +349,7 @@
     "Rarity": 3,
     "Material": {
      "fileID": 2,
-     "pathID": 64404
+     "pathID": 65868
     },
     "BaseAmount": 5,
     "AmountPerItemLevel": 0.02500000037252903,
@@ -326,7 +359,7 @@
     "Rarity": 3,
     "Material": {
      "fileID": 2,
-     "pathID": 64396
+     "pathID": 65860
     },
     "BaseAmount": 2,
     "AmountPerItemLevel": 0.019999999552965164,
@@ -336,7 +369,7 @@
     "Rarity": 4,
     "Material": {
      "fileID": 2,
-     "pathID": 64403
+     "pathID": 65867
     },
     "BaseAmount": 25,
     "AmountPerItemLevel": 0.5,
@@ -346,7 +379,7 @@
     "Rarity": 4,
     "Material": {
      "fileID": 2,
-     "pathID": 64404
+     "pathID": 65868
     },
     "BaseAmount": 10,
     "AmountPerItemLevel": 0.15000000596046448,
@@ -356,7 +389,7 @@
     "Rarity": 4,
     "Material": {
      "fileID": 2,
-     "pathID": 64396
+     "pathID": 65860
     },
     "BaseAmount": 4,
     "AmountPerItemLevel": 0.03999999910593033,
@@ -388,7 +421,7 @@
     "AnimationTrigger": "Pickup",
     "GatherSound": {
      "fileID": 2,
-     "pathID": 5144
+     "pathID": 5196
     }
    },
    {
@@ -400,7 +433,7 @@
     "AnimationTrigger": "Mine",
     "GatherSound": {
      "fileID": 2,
-     "pathID": 5068
+     "pathID": 5119
     }
    }
   ],
@@ -410,14 +443,14 @@
   "EliteScaleMultiplier": 1.100000023841858,
   "BossTenacityStatus": {
    "fileID": 2,
-   "pathID": 64858
+   "pathID": 66327
   },
   "DifficultyTiers": [
    {
     "Difficulty": 0,
     "Icon": {
      "fileID": 2,
-     "pathID": 5902
+     "pathID": 5963
     },
     "EnemyHealthMultiplier": 1.0,
     "EnemyDamageMultiplier": 1.0,
@@ -431,7 +464,7 @@
     "Difficulty": 1,
     "Icon": {
      "fileID": 2,
-     "pathID": 5557
+     "pathID": 5614
     },
     "EnemyHealthMultiplier": 2.0,
     "EnemyDamageMultiplier": 1.25,
@@ -628,15 +661,15 @@
  },
  {
   "_name": "GameConfig",
-  "_pathid": 64199,
+  "_pathid": 65656,
   "_file": "sharedassets0.assets",
   "DlcSlave": {
    "fileID": 0,
-   "pathID": 64789
+   "pathID": 66257
   },
   "DlcBackEquipment": {
    "fileID": 0,
-   "pathID": 64289
+   "pathID": 65749
   },
   "CubeRecipes": [
    {
@@ -644,7 +677,7 @@
     "InputCount": 9,
     "Output": 1,
     "UpgradeChance": 1.0,
-    "GoldCost": 100000,
+    "GoldCost": 80000,
     "UpgradeRefund": null,
     "RefundFromLevel": 11,
     "MinItemLevel": 0,
@@ -655,7 +688,7 @@
     "InputCount": 9,
     "Output": 2,
     "UpgradeChance": 0.15000000596046448,
-    "GoldCost": 200000,
+    "GoldCost": 150000,
     "UpgradeRefund": null,
     "RefundFromLevel": 11,
     "MinItemLevel": 0,
@@ -666,7 +699,7 @@
     "InputCount": 9,
     "Output": 3,
     "UpgradeChance": 0.5,
-    "GoldCost": 500000,
+    "GoldCost": 450000,
     "UpgradeRefund": null,
     "RefundFromLevel": 11,
     "MinItemLevel": 0,
@@ -674,7 +707,7 @@
    },
    {
     "Input": 3,
-    "InputCount": 9,
+    "InputCount": 6,
     "Output": 3,
     "UpgradeChance": 0.0,
     "GoldCost": 500000,
@@ -689,7 +722,10 @@
     "Output": 5,
     "UpgradeChance": 0.4000000059604645,
     "GoldCost": 2500000,
-    "UpgradeRefund": null,
+    "UpgradeRefund": {
+     "fileID": 0,
+     "pathID": 65721
+    },
     "RefundFromLevel": 11,
     "MinItemLevel": 0,
     "OutputAncientItemLevel": 0
@@ -700,7 +736,10 @@
     "Output": 4,
     "UpgradeChance": 0.0,
     "GoldCost": 700000,
-    "UpgradeRefund": null,
+    "UpgradeRefund": {
+     "fileID": 0,
+     "pathID": 65721
+    },
     "RefundFromLevel": 11,
     "MinItemLevel": 0,
     "OutputAncientItemLevel": 0
@@ -713,7 +752,21 @@
     "GoldCost": 3500000,
     "UpgradeRefund": {
      "fileID": 0,
-     "pathID": 64264
+     "pathID": 65721
+    },
+    "RefundFromLevel": 11,
+    "MinItemLevel": 0,
+    "OutputAncientItemLevel": 0
+   },
+   {
+    "Input": 6,
+    "InputCount": 3,
+    "Output": 6,
+    "UpgradeChance": 0.0,
+    "GoldCost": 1000000,
+    "UpgradeRefund": {
+     "fileID": 0,
+     "pathID": 65721
     },
     "RefundFromLevel": 11,
     "MinItemLevel": 0,
@@ -729,6 +782,31 @@
     "RefundFromLevel": 11,
     "MinItemLevel": 800,
     "OutputAncientItemLevel": 845
+   },
+   {
+    "Input": 5,
+    "InputCount": 1,
+    "Output": 8,
+    "UpgradeChance": 1.0,
+    "GoldCost": 500000,
+    "UpgradeRefund": {
+     "fileID": 0,
+     "pathID": 65721
+    },
+    "RefundFromLevel": 11,
+    "MinItemLevel": 0,
+    "OutputAncientItemLevel": 0
+   },
+   {
+    "Input": 3,
+    "InputCount": 1,
+    "Output": 9,
+    "UpgradeChance": 1.0,
+    "GoldCost": 250000,
+    "UpgradeRefund": null,
+    "RefundFromLevel": 11,
+    "MinItemLevel": 0,
+    "OutputAncientItemLevel": 0
    }
   ],
   "IsDemo": false,
@@ -736,54 +814,54 @@
   "GroundLayerMask": 1,
   "PotionUpgradeData": {
    "fileID": 0,
-   "pathID": 64375
+   "pathID": 65839
   },
   "Itemization": {
    "fileID": 0,
-   "pathID": 64262
+   "pathID": 65719
   },
   "Loot": {
    "fileID": 0,
-   "pathID": 64608
+   "pathID": 66073
   },
   "SlaveProgression": {
    "fileID": 0,
-   "pathID": 64772
+   "pathID": 66239
   },
   "UpgradeRecipes": [
    {
     "Rarity": 0,
     "Recipe": {
      "fileID": 0,
-     "pathID": 64767
+     "pathID": 66234
     }
    },
    {
     "Rarity": 1,
     "Recipe": {
      "fileID": 0,
-     "pathID": 64767
+     "pathID": 66234
     }
    },
    {
     "Rarity": 2,
     "Recipe": {
      "fileID": 0,
-     "pathID": 64770
+     "pathID": 66237
     }
    },
    {
     "Rarity": 3,
     "Recipe": {
      "fileID": 0,
-     "pathID": 64769
+     "pathID": 66236
     }
    },
    {
     "Rarity": 4,
     "Recipe": {
      "fileID": 0,
-     "pathID": 64768
+     "pathID": 66235
     }
    }
   ],
@@ -792,88 +870,88 @@
     "Slot": 1,
     "Material": {
      "fileID": 0,
-     "pathID": 64384
+     "pathID": 65848
     }
    },
    {
     "Slot": 2,
     "Material": {
      "fileID": 0,
-     "pathID": 64400
+     "pathID": 65864
     }
    },
    {
     "Slot": 3,
     "Material": {
      "fileID": 0,
-     "pathID": 64386
+     "pathID": 65850
     }
    },
    {
     "Slot": 4,
     "Material": {
      "fileID": 0,
-     "pathID": 64385
+     "pathID": 65849
     }
    },
    {
     "Slot": 5,
     "Material": {
      "fileID": 0,
-     "pathID": 64390
+     "pathID": 65854
     }
    },
    {
     "Slot": 6,
     "Material": {
      "fileID": 0,
-     "pathID": 64387
+     "pathID": 65851
     }
    },
    {
     "Slot": 7,
     "Material": {
      "fileID": 0,
-     "pathID": 64391
+     "pathID": 65855
     }
    },
    {
     "Slot": 8,
     "Material": {
      "fileID": 0,
-     "pathID": 64395
+     "pathID": 65859
     }
    },
    {
     "Slot": 9,
     "Material": {
      "fileID": 0,
-     "pathID": 64389
+     "pathID": 65853
     }
    },
    {
     "Slot": 10,
     "Material": {
      "fileID": 0,
-     "pathID": 64400
+     "pathID": 65864
     }
    },
    {
     "Slot": 12,
     "Material": {
      "fileID": 0,
-     "pathID": 64401
+     "pathID": 65865
     }
    }
   ],
   "SpecialUpgradeRecipe": {
    "fileID": 0,
-   "pathID": 64771
+   "pathID": 66238
   },
   "MaxEquipmentUpgradeLevel": 13,
   "SocketMaterial": {
    "fileID": 0,
-   "pathID": 64404
+   "pathID": 65868
   },
   "SocketMaterialAmount": 100,
   "SocketGoldPerItemLevel": 400,
@@ -882,7 +960,7 @@
     "Rarity": 0,
     "Material": {
      "fileID": 0,
-     "pathID": 64402
+     "pathID": 65866
     },
     "BaseAmount": 1,
     "AmountPerItemLevel": 0.019999999552965164,
@@ -892,7 +970,7 @@
     "Rarity": 0,
     "Material": {
      "fileID": 0,
-     "pathID": 64396
+     "pathID": 65860
     },
     "BaseAmount": 1,
     "AmountPerItemLevel": 0.003000000026077032,
@@ -902,7 +980,7 @@
     "Rarity": 1,
     "Material": {
      "fileID": 0,
-     "pathID": 64402
+     "pathID": 65866
     },
     "BaseAmount": 2,
     "AmountPerItemLevel": 0.05000000074505806,
@@ -912,7 +990,7 @@
     "Rarity": 1,
     "Material": {
      "fileID": 0,
-     "pathID": 64396
+     "pathID": 65860
     },
     "BaseAmount": 1,
     "AmountPerItemLevel": 0.004999999888241291,
@@ -922,7 +1000,7 @@
     "Rarity": 2,
     "Material": {
      "fileID": 0,
-     "pathID": 64402
+     "pathID": 65866
     },
     "BaseAmount": 1,
     "AmountPerItemLevel": 0.05000000074505806,
@@ -932,7 +1010,7 @@
     "Rarity": 2,
     "Material": {
      "fileID": 0,
-     "pathID": 64403
+     "pathID": 65867
     },
     "BaseAmount": 2,
     "AmountPerItemLevel": 0.02500000037252903,
@@ -942,7 +1020,7 @@
     "Rarity": 2,
     "Material": {
      "fileID": 0,
-     "pathID": 64396
+     "pathID": 65860
     },
     "BaseAmount": 1,
     "AmountPerItemLevel": 0.00800000037997961,
@@ -952,7 +1030,7 @@
     "Rarity": 3,
     "Material": {
      "fileID": 0,
-     "pathID": 64403
+     "pathID": 65867
     },
     "BaseAmount": 10,
     "AmountPerItemLevel": 0.05000000074505806,
@@ -962,7 +1040,7 @@
     "Rarity": 3,
     "Material": {
      "fileID": 0,
-     "pathID": 64404
+     "pathID": 65868
     },
     "BaseAmount": 5,
     "AmountPerItemLevel": 0.02500000037252903,
@@ -972,7 +1050,7 @@
     "Rarity": 3,
     "Material": {
      "fileID": 0,
-     "pathID": 64396
+     "pathID": 65860
     },
     "BaseAmount": 2,
     "AmountPerItemLevel": 0.019999999552965164,
@@ -982,7 +1060,7 @@
     "Rarity": 4,
     "Material": {
      "fileID": 0,
-     "pathID": 64403
+     "pathID": 65867
     },
     "BaseAmount": 25,
     "AmountPerItemLevel": 0.5,
@@ -992,7 +1070,7 @@
     "Rarity": 4,
     "Material": {
      "fileID": 0,
-     "pathID": 64404
+     "pathID": 65868
     },
     "BaseAmount": 10,
     "AmountPerItemLevel": 0.15000000596046448,
@@ -1002,7 +1080,7 @@
     "Rarity": 4,
     "Material": {
      "fileID": 0,
-     "pathID": 64396
+     "pathID": 65860
     },
     "BaseAmount": 4,
     "AmountPerItemLevel": 0.03999999910593033,
@@ -1034,7 +1112,7 @@
     "AnimationTrigger": "Pickup",
     "GatherSound": {
      "fileID": 0,
-     "pathID": 5144
+     "pathID": 5196
     }
    },
    {
@@ -1046,7 +1124,7 @@
     "AnimationTrigger": "Mine",
     "GatherSound": {
      "fileID": 0,
-     "pathID": 5068
+     "pathID": 5119
     }
    }
   ],
@@ -1056,14 +1134,14 @@
   "EliteScaleMultiplier": 1.100000023841858,
   "BossTenacityStatus": {
    "fileID": 0,
-   "pathID": 64858
+   "pathID": 66327
   },
   "DifficultyTiers": [
    {
     "Difficulty": 0,
     "Icon": {
      "fileID": 0,
-     "pathID": 5902
+     "pathID": 5963
     },
     "EnemyHealthMultiplier": 1.0,
     "EnemyDamageMultiplier": 1.0,
@@ -1077,7 +1155,7 @@
     "Difficulty": 1,
     "Icon": {
      "fileID": 0,
-     "pathID": 5557
+     "pathID": 5614
     },
     "EnemyHealthMultiplier": 3.5,
     "EnemyDamageMultiplier": 1.350000023841858,
@@ -1091,7 +1169,7 @@
     "Difficulty": 2,
     "Icon": {
      "fileID": 0,
-     "pathID": 5756
+     "pathID": 5816
     },
     "EnemyHealthMultiplier": 6.0,
     "EnemyDamageMultiplier": 1.7999999523162842,
@@ -1104,7 +1182,7 @@
   ],
   "WorldFinalBossMap": {
    "fileID": 0,
-   "pathID": 64691
+   "pathID": 66157
   },
   "MinMythicDifficulty": 2,
   "EnemyHealthGrowthPerLevel0To30": 0.11999999731779099,

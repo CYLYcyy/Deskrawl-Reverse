@@ -1,7 +1,7 @@
 [
  {
   "_name": "HunterSetRune1",
-  "_pathid": 5607,
+  "_pathid": 5680,
   "_file": "resources.assets",
   "Bonuses": [
    {
@@ -10,7 +10,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5608
+      "pathID": 5681
      }
     ],
     "AbilityLevels": []
@@ -21,11 +21,11 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5610
+      "pathID": 5683
      },
      {
       "fileID": 0,
-      "pathID": 5609
+      "pathID": 5682
      }
     ],
     "AbilityLevels": []
@@ -36,7 +36,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5611
+      "pathID": 5684
      }
     ],
     "AbilityLevels": []
@@ -45,7 +45,7 @@
  },
  {
   "_name": "HunterSetRune2",
-  "_pathid": 5612,
+  "_pathid": 5685,
   "_file": "resources.assets",
   "Bonuses": [
    {
@@ -73,7 +73,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5613
+      "pathID": 5686
      }
     ],
     "AbilityLevels": []
@@ -84,11 +84,11 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5614
+      "pathID": 5687
      },
      {
       "fileID": 0,
-      "pathID": 5615
+      "pathID": 5688
      }
     ],
     "AbilityLevels": []
@@ -97,7 +97,7 @@
  },
  {
   "_name": "HunterSetRune3",
-  "_pathid": 5616,
+  "_pathid": 5689,
   "_file": "resources.assets",
   "Bonuses": [
    {
@@ -125,11 +125,11 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5617
+      "pathID": 5690
      },
      {
       "fileID": 0,
-      "pathID": 5618
+      "pathID": 5691
      }
     ],
     "AbilityLevels": []
@@ -140,7 +140,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5619
+      "pathID": 5692
      }
     ],
     "AbilityLevels": []
@@ -149,7 +149,7 @@
  },
  {
   "_name": "HunterSetRune4",
-  "_pathid": 5621,
+  "_pathid": 5694,
   "_file": "resources.assets",
   "Bonuses": [
    {
@@ -177,7 +177,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5622
+      "pathID": 5695
      }
     ],
     "AbilityLevels": []
@@ -188,7 +188,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5623
+      "pathID": 5696
      }
     ],
     "AbilityLevels": []
@@ -197,7 +197,7 @@
  },
  {
   "_name": "HunterSetRune5",
-  "_pathid": 5624,
+  "_pathid": 5697,
   "_file": "resources.assets",
   "Bonuses": [
    {
@@ -225,7 +225,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5625
+      "pathID": 5698
      }
     ],
     "AbilityLevels": []
@@ -236,7 +236,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5626
+      "pathID": 5699
      }
     ],
     "AbilityLevels": []
@@ -245,7 +245,7 @@
  },
  {
   "_name": "MonkSetRune1",
-  "_pathid": 5627,
+  "_pathid": 5700,
   "_file": "resources.assets",
   "Bonuses": [
    {
@@ -273,7 +273,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5628
+      "pathID": 5701
      }
     ],
     "AbilityLevels": []
@@ -284,7 +284,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5629
+      "pathID": 5702
      }
     ],
     "AbilityLevels": []
@@ -293,7 +293,7 @@
  },
  {
   "_name": "MonkSetRune2",
-  "_pathid": 5630,
+  "_pathid": 5703,
   "_file": "resources.assets",
   "Bonuses": [
    {
@@ -321,7 +321,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5631
+      "pathID": 5704
      }
     ],
     "AbilityLevels": []
@@ -332,7 +332,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5632
+      "pathID": 5705
      }
     ],
     "AbilityLevels": []
@@ -341,7 +341,7 @@
  },
  {
   "_name": "MonkSetRune3",
-  "_pathid": 5633,
+  "_pathid": 5706,
   "_file": "resources.assets",
   "Bonuses": [
    {
@@ -369,7 +369,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5634
+      "pathID": 5707
      }
     ],
     "AbilityLevels": []
@@ -380,15 +380,15 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5635
+      "pathID": 5708
      },
      {
       "fileID": 0,
-      "pathID": 5636
+      "pathID": 5709
      },
      {
       "fileID": 0,
-      "pathID": 5637
+      "pathID": 5710
      }
     ],
     "AbilityLevels": []
@@ -397,7 +397,7 @@
  },
  {
   "_name": "MonkSetRune4",
-  "_pathid": 5638,
+  "_pathid": 5711,
   "_file": "resources.assets",
   "Bonuses": [
    {
@@ -425,11 +425,11 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5639
+      "pathID": 5712
      },
      {
       "fileID": 0,
-      "pathID": 5640
+      "pathID": 5713
      }
     ],
     "AbilityLevels": []
@@ -440,7 +440,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5641
+      "pathID": 5714
      }
     ],
     "AbilityLevels": []
@@ -449,7 +449,7 @@
  },
  {
   "_name": "MonkSetRune5",
-  "_pathid": 5642,
+  "_pathid": 5715,
   "_file": "resources.assets",
   "Bonuses": [
    {
@@ -477,7 +477,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5643
+      "pathID": 5716
      }
     ],
     "AbilityLevels": []
@@ -488,7 +488,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5644
+      "pathID": 5717
      }
     ],
     "AbilityLevels": []
@@ -497,7 +497,7 @@
  },
  {
   "_name": "SorcererSetRune1",
-  "_pathid": 5645,
+  "_pathid": 5718,
   "_file": "resources.assets",
   "Bonuses": [
    {
@@ -525,7 +525,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5646
+      "pathID": 5719
      }
     ],
     "AbilityLevels": []
@@ -536,7 +536,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5647
+      "pathID": 5720
      }
     ],
     "AbilityLevels": []
@@ -545,7 +545,7 @@
  },
  {
   "_name": "SorcererSetRune2",
-  "_pathid": 5648,
+  "_pathid": 5721,
   "_file": "resources.assets",
   "Bonuses": [
    {
@@ -586,7 +586,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5649
+      "pathID": 5722
      }
     ],
     "AbilityLevels": []
@@ -597,11 +597,11 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5650
+      "pathID": 5723
      },
      {
       "fileID": 0,
-      "pathID": 5651
+      "pathID": 5724
      }
     ],
     "AbilityLevels": []
@@ -610,7 +610,7 @@
  },
  {
   "_name": "SorcererSetRune3",
-  "_pathid": 5652,
+  "_pathid": 5725,
   "_file": "resources.assets",
   "Bonuses": [
    {
@@ -638,7 +638,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5653
+      "pathID": 5726
      }
     ],
     "AbilityLevels": []
@@ -649,7 +649,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5654
+      "pathID": 5727
      }
     ],
     "AbilityLevels": []
@@ -658,7 +658,7 @@
  },
  {
   "_name": "SorcererSetRune4",
-  "_pathid": 5655,
+  "_pathid": 5728,
   "_file": "resources.assets",
   "Bonuses": [
    {
@@ -705,7 +705,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5656
+      "pathID": 5729
      }
     ],
     "AbilityLevels": []
@@ -714,7 +714,7 @@
  },
  {
   "_name": "SorcererSetRune5",
-  "_pathid": 5657,
+  "_pathid": 5730,
   "_file": "resources.assets",
   "Bonuses": [
    {
@@ -742,11 +742,11 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5658
+      "pathID": 5731
      },
      {
       "fileID": 0,
-      "pathID": 5659
+      "pathID": 5732
      }
     ],
     "AbilityLevels": []
@@ -757,7 +757,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5660
+      "pathID": 5733
      }
     ],
     "AbilityLevels": []
@@ -766,7 +766,7 @@
  },
  {
   "_name": "WarriorSetRune1",
-  "_pathid": 5661,
+  "_pathid": 5734,
   "_file": "resources.assets",
   "Bonuses": [
    {
@@ -794,7 +794,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5662
+      "pathID": 5735
      }
     ],
     "AbilityLevels": []
@@ -805,7 +805,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5663
+      "pathID": 5736
      }
     ],
     "AbilityLevels": []
@@ -814,7 +814,7 @@
  },
  {
   "_name": "WarriorSetRune2",
-  "_pathid": 5664,
+  "_pathid": 5737,
   "_file": "resources.assets",
   "Bonuses": [
    {
@@ -842,7 +842,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5665
+      "pathID": 5738
      }
     ],
     "AbilityLevels": []
@@ -853,7 +853,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5666
+      "pathID": 5739
      }
     ],
     "AbilityLevels": []
@@ -862,7 +862,7 @@
  },
  {
   "_name": "WarriorSetRune3",
-  "_pathid": 5667,
+  "_pathid": 5740,
   "_file": "resources.assets",
   "Bonuses": [
    {
@@ -890,7 +890,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5668
+      "pathID": 5741
      }
     ],
     "AbilityLevels": []
@@ -901,11 +901,11 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5669
+      "pathID": 5742
      },
      {
       "fileID": 0,
-      "pathID": 5670
+      "pathID": 5743
      }
     ],
     "AbilityLevels": []
@@ -914,7 +914,7 @@
  },
  {
   "_name": "WarriorSetRune4",
-  "_pathid": 5671,
+  "_pathid": 5744,
   "_file": "resources.assets",
   "Bonuses": [
    {
@@ -942,7 +942,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5672
+      "pathID": 5745
      }
     ],
     "AbilityLevels": []
@@ -953,7 +953,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5673
+      "pathID": 5746
      }
     ],
     "AbilityLevels": []
@@ -962,7 +962,7 @@
  },
  {
   "_name": "WarriorSetRune5",
-  "_pathid": 5674,
+  "_pathid": 5747,
   "_file": "resources.assets",
   "Bonuses": [
    {
@@ -973,10 +973,10 @@
       "Type": 0,
       "Value": {
        "__type__": "ObscuredFloat",
-       "hash": 149504655,
-       "hiddenValue": 1476627700,
+       "hash": 170189967,
+       "hiddenValue": 1476594932,
        "cryptoKey": 1728840692,
-       "value": 1.0,
+       "value": 0.5,
        "__tail__": "00000000000000000000000000000000"
       }
      }
@@ -990,11 +990,11 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5675
+      "pathID": 5748
      },
      {
       "fileID": 0,
-      "pathID": 5676
+      "pathID": 5749
      }
     ],
     "AbilityLevels": []
@@ -1005,7 +1005,7 @@
     "Effects": [
      {
       "fileID": 0,
-      "pathID": 5677
+      "pathID": 5750
      }
     ],
     "AbilityLevels": []

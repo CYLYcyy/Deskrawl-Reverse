@@ -1,13 +1,13 @@
 [
  {
   "_name": "HealingPotionUpgradeData",
-  "_pathid": 64375,
+  "_pathid": 65839,
   "_file": "sharedassets0.assets",
   "Tiers": [
    {
     "Config": {
      "fileID": 0,
-     "pathID": 64376
+     "pathID": 65840
     },
     "RequiredLevel": 1,
     "GoldCost": 0,
@@ -16,7 +16,7 @@
    {
     "Config": {
      "fileID": 0,
-     "pathID": 64377
+     "pathID": 65841
     },
     "RequiredLevel": 5,
     "GoldCost": 100,
@@ -24,14 +24,14 @@
      {
       "Item": {
        "fileID": 0,
-       "pathID": 64405
+       "pathID": 65869
       },
       "Amount": 10
      },
      {
       "Item": {
        "fileID": 0,
-       "pathID": 64406
+       "pathID": 65870
       },
       "Amount": 5
      }
@@ -40,7 +40,7 @@
    {
     "Config": {
      "fileID": 0,
-     "pathID": 64378
+     "pathID": 65842
     },
     "RequiredLevel": 15,
     "GoldCost": 500,
@@ -48,14 +48,14 @@
      {
       "Item": {
        "fileID": 0,
-       "pathID": 64405
+       "pathID": 65869
       },
       "Amount": 20
      },
      {
       "Item": {
        "fileID": 0,
-       "pathID": 64406
+       "pathID": 65870
       },
       "Amount": 10
      }
@@ -64,7 +64,7 @@
    {
     "Config": {
      "fileID": 0,
-     "pathID": 64379
+     "pathID": 65843
     },
     "RequiredLevel": 25,
     "GoldCost": 3000,
@@ -72,14 +72,14 @@
      {
       "Item": {
        "fileID": 0,
-       "pathID": 64406
+       "pathID": 65870
       },
       "Amount": 50
      },
      {
       "Item": {
        "fileID": 0,
-       "pathID": 64407
+       "pathID": 65871
       },
       "Amount": 30
      }
@@ -88,7 +88,7 @@
    {
     "Config": {
      "fileID": 0,
-     "pathID": 64380
+     "pathID": 65844
     },
     "RequiredLevel": 35,
     "GoldCost": 25000,
@@ -96,14 +96,14 @@
      {
       "Item": {
        "fileID": 0,
-       "pathID": 64407
+       "pathID": 65871
       },
       "Amount": 65
      },
      {
       "Item": {
        "fileID": 0,
-       "pathID": 64408
+       "pathID": 65872
       },
       "Amount": 40
      }
@@ -112,7 +112,7 @@
    {
     "Config": {
      "fileID": 0,
-     "pathID": 64381
+     "pathID": 65845
     },
     "RequiredLevel": 45,
     "GoldCost": 80000,
@@ -120,14 +120,14 @@
      {
       "Item": {
        "fileID": 0,
-       "pathID": 64408
+       "pathID": 65872
       },
       "Amount": 40
      },
      {
       "Item": {
        "fileID": 0,
-       "pathID": 64409
+       "pathID": 65873
       },
       "Amount": 30
      }
@@ -136,7 +136,7 @@
    {
     "Config": {
      "fileID": 0,
-     "pathID": 64382
+     "pathID": 65846
     },
     "RequiredLevel": 55,
     "GoldCost": 150000,
@@ -144,14 +144,14 @@
      {
       "Item": {
        "fileID": 0,
-       "pathID": 64410
+       "pathID": 65874
       },
       "Amount": 35
      },
      {
       "Item": {
        "fileID": 0,
-       "pathID": 64412
+       "pathID": 65876
       },
       "Amount": 50
      }
@@ -160,7 +160,7 @@
    {
     "Config": {
      "fileID": 0,
-     "pathID": 64383
+     "pathID": 65847
     },
     "RequiredLevel": 65,
     "GoldCost": 300000,
@@ -168,14 +168,14 @@
      {
       "Item": {
        "fileID": 0,
-       "pathID": 64411
+       "pathID": 65875
       },
       "Amount": 60
      },
      {
       "Item": {
        "fileID": 0,
-       "pathID": 64413
+       "pathID": 65877
       },
       "Amount": 45
      }

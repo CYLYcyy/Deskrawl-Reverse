@@ -1,28 +1,28 @@
 [
  {
   "_name": "BarbarianHero",
-  "_pathid": 64258,
+  "_pathid": 65715,
   "_file": "sharedassets0.assets",
   "HeroName": "Barbarian",
   "Icon": {
    "fileID": 0,
-   "pathID": 5877
+   "pathID": 5938
   },
   "IsLockedInDemo": false,
   "PrimaryStat": 0,
   "Class": 1,
   "StartingWeapon": {
    "fileID": 0,
-   "pathID": 64314
+   "pathID": 65778
   },
   "CharacterPrefab": {
    "fileID": 0,
-   "pathID": 10111
+   "pathID": 10226
   },
   "DeathSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5168
+    "pathID": 5220
    },
    "Volume": 1.0,
    "Pitch": 1.0
@@ -30,81 +30,81 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64243
+    "pathID": 65700
    },
    {
     "fileID": 0,
-    "pathID": 64244
+    "pathID": 65701
    },
    {
     "fileID": 0,
-    "pathID": 64245
+    "pathID": 65702
    },
    {
     "fileID": 0,
-    "pathID": 64246
+    "pathID": 65703
    },
    {
     "fileID": 0,
-    "pathID": 64248
+    "pathID": 65705
    },
    {
     "fileID": 0,
-    "pathID": 64249
+    "pathID": 65706
    },
    {
     "fileID": 0,
-    "pathID": 64250
+    "pathID": 65707
    },
    {
     "fileID": 0,
-    "pathID": 64251
+    "pathID": 65708
    },
    {
     "fileID": 0,
-    "pathID": 64253
+    "pathID": 65710
    },
    {
     "fileID": 0,
-    "pathID": 64252
+    "pathID": 65709
    },
    {
     "fileID": 0,
-    "pathID": 64254
+    "pathID": 65711
    },
    {
     "fileID": 0,
-    "pathID": 64255
+    "pathID": 65712
    },
    {
     "fileID": 0,
-    "pathID": 64256
+    "pathID": 65713
    },
    {
     "fileID": 0,
-    "pathID": 64257
+    "pathID": 65714
    }
   ]
  },
  {
   "_name": "HunterHero",
-  "_pathid": 64259,
+  "_pathid": 65716,
   "_file": "sharedassets0.assets",
   "HeroName": "Hunter",
   "Icon": {
    "fileID": 0,
-   "pathID": 6146
+   "pathID": 6212
   },
   "IsLockedInDemo": true,
   "PrimaryStat": 1,
   "Class": 4,
   "StartingWeapon": {
    "fileID": 0,
-   "pathID": 64315
+   "pathID": 65779
   },
   "CharacterPrefab": {
    "fileID": 0,
-   "pathID": 27609
+   "pathID": 28216
   },
   "DeathSound": {
    "Clip": null,
@@ -114,86 +114,86 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64201
+    "pathID": 65658
    },
    {
     "fileID": 0,
-    "pathID": 64202
+    "pathID": 65659
    },
    {
     "fileID": 0,
-    "pathID": 64203
+    "pathID": 65660
    },
    {
     "fileID": 0,
-    "pathID": 64204
+    "pathID": 65661
    },
    {
     "fileID": 0,
-    "pathID": 64205
+    "pathID": 65662
    },
    {
     "fileID": 0,
-    "pathID": 64206
+    "pathID": 65663
    },
    {
     "fileID": 0,
-    "pathID": 64207
+    "pathID": 65664
    },
    {
     "fileID": 0,
-    "pathID": 64208
+    "pathID": 65665
    },
    {
     "fileID": 0,
-    "pathID": 64209
+    "pathID": 65666
    },
    {
     "fileID": 0,
-    "pathID": 64210
+    "pathID": 65667
    },
    {
     "fileID": 0,
-    "pathID": 64214
+    "pathID": 65671
    },
    {
     "fileID": 0,
-    "pathID": 64212
+    "pathID": 65669
    },
    {
     "fileID": 0,
-    "pathID": 64213
+    "pathID": 65670
    },
    {
     "fileID": 0,
-    "pathID": 64211
+    "pathID": 65668
    }
   ]
  },
  {
   "_name": "MageHero",
-  "_pathid": 64260,
+  "_pathid": 65717,
   "_file": "sharedassets0.assets",
   "HeroName": "Sorcerer",
   "Icon": {
    "fileID": 0,
-   "pathID": 5924
+   "pathID": 5985
   },
   "IsLockedInDemo": false,
   "PrimaryStat": 2,
   "Class": 2,
   "StartingWeapon": {
    "fileID": 0,
-   "pathID": 64316
+   "pathID": 65780
   },
   "CharacterPrefab": {
    "fileID": 0,
-   "pathID": 7701
+   "pathID": 7778
   },
   "DeathSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5025
+    "pathID": 5074
    },
    "Volume": 1.0,
    "Pitch": 1.0
@@ -201,86 +201,86 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64229
+    "pathID": 65686
    },
    {
     "fileID": 0,
-    "pathID": 64230
+    "pathID": 65687
    },
    {
     "fileID": 0,
-    "pathID": 64231
+    "pathID": 65688
    },
    {
     "fileID": 0,
-    "pathID": 64232
+    "pathID": 65689
    },
    {
     "fileID": 0,
-    "pathID": 64239
+    "pathID": 65696
    },
    {
     "fileID": 0,
-    "pathID": 64240
+    "pathID": 65697
    },
    {
     "fileID": 0,
-    "pathID": 64241
+    "pathID": 65698
    },
    {
     "fileID": 0,
-    "pathID": 64242
+    "pathID": 65699
    },
    {
     "fileID": 0,
-    "pathID": 64233
+    "pathID": 65690
    },
    {
     "fileID": 0,
-    "pathID": 64234
+    "pathID": 65691
    },
    {
     "fileID": 0,
-    "pathID": 64235
+    "pathID": 65692
    },
    {
     "fileID": 0,
-    "pathID": 64236
+    "pathID": 65693
    },
    {
     "fileID": 0,
-    "pathID": 64237
+    "pathID": 65694
    },
    {
     "fileID": 0,
-    "pathID": 64238
+    "pathID": 65695
    }
   ]
  },
  {
   "_name": "MonkHero",
-  "_pathid": 64261,
+  "_pathid": 65718,
   "_file": "sharedassets0.assets",
   "HeroName": "Monk",
   "Icon": {
    "fileID": 0,
-   "pathID": 5661
+   "pathID": 5720
   },
   "IsLockedInDemo": false,
   "PrimaryStat": 1,
   "Class": 8,
   "StartingWeapon": {
    "fileID": 0,
-   "pathID": 64317
+   "pathID": 65781
   },
   "CharacterPrefab": {
    "fileID": 0,
-   "pathID": 24473
+   "pathID": 24953
   },
   "DeathSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4959
+    "pathID": 5005
    },
    "Volume": 1.0,
    "Pitch": 1.0
@@ -288,59 +288,59 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64215
+    "pathID": 65672
    },
    {
     "fileID": 0,
-    "pathID": 64216
+    "pathID": 65673
    },
    {
     "fileID": 0,
-    "pathID": 64217
+    "pathID": 65674
    },
    {
     "fileID": 0,
-    "pathID": 64218
+    "pathID": 65675
    },
    {
     "fileID": 0,
-    "pathID": 64219
+    "pathID": 65676
    },
    {
     "fileID": 0,
-    "pathID": 64220
+    "pathID": 65677
    },
    {
     "fileID": 0,
-    "pathID": 64221
+    "pathID": 65678
    },
    {
     "fileID": 0,
-    "pathID": 64222
+    "pathID": 65679
    },
    {
     "fileID": 0,
-    "pathID": 64223
+    "pathID": 65680
    },
    {
     "fileID": 0,
-    "pathID": 64224
+    "pathID": 65681
    },
    {
     "fileID": 0,
-    "pathID": 64225
+    "pathID": 65682
    },
    {
     "fileID": 0,
-    "pathID": 64226
+    "pathID": 65683
    },
    {
     "fileID": 0,
-    "pathID": 64227
+    "pathID": 65684
    },
    {
     "fileID": 0,
-    "pathID": 64228
+    "pathID": 65685
    }
   ]
  }

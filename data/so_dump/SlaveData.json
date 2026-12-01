@@ -1,7 +1,7 @@
 [
  {
   "_name": "Bull",
-  "_pathid": 5754,
+  "_pathid": 5827,
   "_file": "resources.assets",
   "Species": 1,
   "Rarity": 1,
@@ -10,12 +10,12 @@
   "Capacity": 25,
   "Prefab": {
    "fileID": 0,
-   "pathID": 2324
+   "pathID": 2362
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 787
+    "pathID": 802
    },
    "Volume": 0.699999988079071,
    "Pitch": 1.0
@@ -28,7 +28,7 @@
    {
     "Icon": {
      "fileID": 2,
-     "pathID": 5468
+     "pathID": 5525
     },
     "Title": "Fast Travel I",
     "Modifier": {
@@ -66,7 +66,7 @@
  },
  {
   "_name": "ArmoredHorse",
-  "_pathid": 64789,
+  "_pathid": 66257,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 3,
@@ -75,12 +75,12 @@
   "Capacity": 35,
   "Prefab": {
    "fileID": 0,
-   "pathID": 15530
+   "pathID": 15687
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5037
+    "pathID": 5086
    },
    "Volume": 1.0,
    "Pitch": 0.8999999761581421
@@ -93,7 +93,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5468
+     "pathID": 5525
     },
     "Title": "Fast Travel III",
     "Modifier": {
@@ -129,7 +129,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5607
+     "pathID": 5666
     },
     "Title": "Thick Skin I",
     "Modifier": {
@@ -167,7 +167,7 @@
  },
  {
   "_name": "BeachCrabBoss",
-  "_pathid": 64790,
+  "_pathid": 66258,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 3,
@@ -176,12 +176,12 @@
   "Capacity": 32,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21623
+   "pathID": 21888
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5145
+    "pathID": 5197
    },
    "Volume": 1.0,
    "Pitch": 1.0
@@ -194,7 +194,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5744
+     "pathID": 5803
     },
     "Title": "Massive Crab Claws",
     "Modifier": {
@@ -230,7 +230,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5448
+     "pathID": 5505
     },
     "Title": "Thicker Shell",
     "Modifier": {
@@ -266,7 +266,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 6120
+     "pathID": 6184
     },
     "Title": "Heatproof Shell",
     "Modifier": {
@@ -304,7 +304,7 @@
  },
  {
   "_name": "BeachHermitCrab",
-  "_pathid": 64791,
+  "_pathid": 66259,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 1,
@@ -313,12 +313,12 @@
   "Capacity": 20,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21607
+   "pathID": 21871
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5016
+    "pathID": 5065
    },
    "Volume": 0.5,
    "Pitch": 0.699999988079071
@@ -331,7 +331,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5448
+     "pathID": 5505
     },
     "Title": "Thick Shell",
     "Modifier": {
@@ -369,7 +369,7 @@
  },
  {
   "_name": "BeachNaga",
-  "_pathid": 64792,
+  "_pathid": 66260,
   "_file": "sharedassets0.assets",
   "Species": 0,
   "Rarity": 2,
@@ -378,12 +378,12 @@
   "Capacity": 25,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21595
+   "pathID": 21859
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5162
+    "pathID": 5214
    },
    "Volume": 0.800000011920929,
    "Pitch": 1.2000000476837158
@@ -396,7 +396,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5654
+     "pathID": 5713
     },
     "Title": "Mana Regen",
     "Modifier": {
@@ -434,7 +434,7 @@
  },
  {
   "_name": "BeachSerpent",
-  "_pathid": 64793,
+  "_pathid": 66261,
   "_file": "sharedassets0.assets",
   "Species": 3,
   "Rarity": 2,
@@ -443,12 +443,12 @@
   "Capacity": 25,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21655
+   "pathID": 21920
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4933
+    "pathID": 4979
    },
    "Volume": 0.5,
    "Pitch": 1.2000000476837158
@@ -461,7 +461,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5442
+     "pathID": 5499
     },
     "Title": "Frost Tongue",
     "Modifier": {
@@ -499,7 +499,7 @@
  },
  {
   "_name": "BeachSquid",
-  "_pathid": 64794,
+  "_pathid": 66262,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 1,
@@ -508,12 +508,12 @@
   "Capacity": 22,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21674
+   "pathID": 21940
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5015
+    "pathID": 5063
    },
    "Volume": 0.5,
    "Pitch": 0.800000011920929
@@ -526,7 +526,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5465
+     "pathID": 5522
     },
     "Title": "Ink Siphon",
     "Modifier": {
@@ -564,7 +564,7 @@
  },
  {
   "_name": "BeachTurtleBoss",
-  "_pathid": 64795,
+  "_pathid": 66263,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 3,
@@ -573,12 +573,12 @@
   "Capacity": 35,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21627
+   "pathID": 21892
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5145
+    "pathID": 5197
    },
    "Volume": 1.0,
    "Pitch": 1.0
@@ -591,7 +591,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5607
+     "pathID": 5666
     },
     "Title": "Thick Skin III",
     "Modifier": {
@@ -627,7 +627,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5452
+     "pathID": 5509
     },
     "Title": "Turtle Speed",
     "Modifier": {
@@ -664,13 +664,13 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64773
+    "pathID": 66240
    }
   ]
  },
  {
   "_name": "BigTreant",
-  "_pathid": 64796,
+  "_pathid": 66264,
   "_file": "sharedassets0.assets",
   "Species": 0,
   "Rarity": 3,
@@ -679,12 +679,12 @@
   "Capacity": 30,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21647
+   "pathID": 21912
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5145
+    "pathID": 5197
    },
    "Volume": 1.0,
    "Pitch": 0.6000000238418579
@@ -697,7 +697,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5783
+     "pathID": 5843
     },
     "Title": "Health Increase",
     "Modifier": {
@@ -734,13 +734,13 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64775
+    "pathID": 66242
    }
   ]
  },
  {
   "_name": "BlackHorse",
-  "_pathid": 64797,
+  "_pathid": 66265,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 2,
@@ -749,12 +749,12 @@
   "Capacity": 25,
   "Prefab": {
    "fileID": 0,
-   "pathID": 27879
+   "pathID": 28487
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5037
+    "pathID": 5086
    },
    "Volume": 1.0,
    "Pitch": 1.0
@@ -767,7 +767,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5468
+     "pathID": 5525
     },
     "Title": "Fast Travel III",
     "Modifier": {
@@ -805,7 +805,7 @@
  },
  {
   "_name": "BlueMammoth",
-  "_pathid": 64798,
+  "_pathid": 66266,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 3,
@@ -814,12 +814,12 @@
   "Capacity": 35,
   "Prefab": {
    "fileID": 0,
-   "pathID": 27881
+   "pathID": 28489
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5172
+    "pathID": 5224
    },
    "Volume": 0.15000000596046448,
    "Pitch": 1.0
@@ -832,7 +832,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5607
+     "pathID": 5666
     },
     "Title": "Thick Skin III",
     "Modifier": {
@@ -868,7 +868,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5468
+     "pathID": 5525
     },
     "Title": "Fast Travel I",
     "Modifier": {
@@ -906,7 +906,7 @@
  },
  {
   "_name": "Boar",
-  "_pathid": 64799,
+  "_pathid": 66267,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 1,
@@ -915,12 +915,12 @@
   "Capacity": 25,
   "Prefab": {
    "fileID": 0,
-   "pathID": 14730
+   "pathID": 14883
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5166
+    "pathID": 5218
    },
    "Volume": 0.800000011920929,
    "Pitch": 0.8999999761581421
@@ -933,7 +933,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5783
+     "pathID": 5843
     },
     "Title": "Vitality I",
     "Modifier": {
@@ -971,7 +971,7 @@
  },
  {
   "_name": "BrownPony",
-  "_pathid": 64800,
+  "_pathid": 66268,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 1,
@@ -980,12 +980,12 @@
   "Capacity": 22,
   "Prefab": {
    "fileID": 0,
-   "pathID": 27880
+   "pathID": 28488
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5037
+    "pathID": 5086
    },
    "Volume": 0.800000011920929,
    "Pitch": 1.2000000476837158
@@ -998,7 +998,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5468
+     "pathID": 5525
     },
     "Title": "Fast Travel II",
     "Modifier": {
@@ -1036,7 +1036,7 @@
  },
  {
   "_name": "DarkElfMage",
-  "_pathid": 64801,
+  "_pathid": 66269,
   "_file": "sharedassets0.assets",
   "Species": 0,
   "Rarity": 3,
@@ -1045,12 +1045,12 @@
   "Capacity": 25,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21641
+   "pathID": 21906
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5073
+    "pathID": 5125
    },
    "Volume": 1.0,
    "Pitch": 1.0
@@ -1063,7 +1063,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5582
+     "pathID": 5641
     },
     "Title": "Mana Increase",
     "Modifier": {
@@ -1099,7 +1099,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5909
+     "pathID": 5970
     },
     "Title": "Witchfire",
     "Modifier": {
@@ -1135,7 +1135,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5478
+     "pathID": 5535
     },
     "Title": "Arcane Affinity",
     "Modifier": {
@@ -1173,7 +1173,7 @@
  },
  {
   "_name": "DefaultHorse",
-  "_pathid": 64802,
+  "_pathid": 66270,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 0,
@@ -1182,12 +1182,12 @@
   "Capacity": 20,
   "Prefab": {
    "fileID": 0,
-   "pathID": 27883
+   "pathID": 28491
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5037
+    "pathID": 5086
    },
    "Volume": 1.0,
    "Pitch": 1.0
@@ -1200,7 +1200,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5468
+     "pathID": 5525
     },
     "Title": "Fast Travel I",
     "Modifier": {
@@ -1238,7 +1238,7 @@
  },
  {
   "_name": "DefiledKeepAxemaster",
-  "_pathid": 64803,
+  "_pathid": 66271,
   "_file": "sharedassets0.assets",
   "Species": 2,
   "Rarity": 2,
@@ -1247,12 +1247,12 @@
   "Capacity": 27,
   "Prefab": {
    "fileID": 0,
-   "pathID": 6559
+   "pathID": 6628
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5085
+    "pathID": 5137
    },
    "Volume": 0.8999999761581421,
    "Pitch": 0.800000011920929
@@ -1265,7 +1265,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5625
+     "pathID": 5684
     },
     "Title": "Grave Cleaver",
     "Modifier": {
@@ -1303,7 +1303,7 @@
  },
  {
   "_name": "DefiledKeepDragon",
-  "_pathid": 64804,
+  "_pathid": 66272,
   "_file": "sharedassets0.assets",
   "Species": 4,
   "Rarity": 3,
@@ -1312,12 +1312,12 @@
   "Capacity": 34,
   "Prefab": {
    "fileID": 0,
-   "pathID": 7174
+   "pathID": 7249
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5005
+    "pathID": 5053
    },
    "Volume": 1.0,
    "Pitch": 0.8500000238418579
@@ -1330,7 +1330,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5455
+     "pathID": 5512
     },
     "Title": "Everliving Blood",
     "Modifier": {
@@ -1366,7 +1366,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5506
+     "pathID": 5563
     },
     "Title": "Sepulchral Scales",
     "Modifier": {
@@ -1404,7 +1404,7 @@
  },
  {
   "_name": "DefiledKeepOoze",
-  "_pathid": 64805,
+  "_pathid": 66273,
   "_file": "sharedassets0.assets",
   "Species": 5,
   "Rarity": 1,
@@ -1413,12 +1413,12 @@
   "Capacity": 22,
   "Prefab": {
    "fileID": 0,
-   "pathID": 6524
+   "pathID": 6593
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5127
+    "pathID": 5179
    },
    "Volume": 0.6000000238418579,
    "Pitch": 1.0
@@ -1431,7 +1431,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5448
+     "pathID": 5505
     },
     "Title": "Viscous Hide",
     "Modifier": {
@@ -1469,7 +1469,7 @@
  },
  {
   "_name": "DefiledKeepReaper",
-  "_pathid": 64806,
+  "_pathid": 66274,
   "_file": "sharedassets0.assets",
   "Species": 2,
   "Rarity": 3,
@@ -1478,12 +1478,12 @@
   "Capacity": 30,
   "Prefab": {
    "fileID": 0,
-   "pathID": 6546
+   "pathID": 6615
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5122
+    "pathID": 5174
    },
    "Volume": 1.0,
    "Pitch": 1.0
@@ -1496,7 +1496,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5383
+     "pathID": 5440
     },
     "Title": "Storm of Souls",
     "Modifier": {
@@ -1533,13 +1533,13 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64785
+    "pathID": 66253
    }
   ]
  },
  {
   "_name": "DefiledKeepScarab",
-  "_pathid": 64807,
+  "_pathid": 66275,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 1,
@@ -1548,12 +1548,12 @@
   "Capacity": 25,
   "Prefab": {
    "fileID": 0,
-   "pathID": 6681
+   "pathID": 6753
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5016
+    "pathID": 5065
    },
    "Volume": 0.699999988079071,
    "Pitch": 0.699999988079071
@@ -1566,7 +1566,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5853
+     "pathID": 5913
     },
     "Title": "Gravedigger",
     "Modifier": {
@@ -1604,7 +1604,7 @@
  },
  {
   "_name": "DefiledKeepSuccubus",
-  "_pathid": 64808,
+  "_pathid": 66276,
   "_file": "sharedassets0.assets",
   "Species": 3,
   "Rarity": 2,
@@ -1613,12 +1613,12 @@
   "Capacity": 27,
   "Prefab": {
    "fileID": 0,
-   "pathID": 6558
+   "pathID": 6627
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5162
+    "pathID": 5214
    },
    "Volume": 0.699999988079071,
    "Pitch": 2.0
@@ -1631,7 +1631,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5478
+     "pathID": 5535
     },
     "Title": "Beguiling Whisper",
     "Modifier": {
@@ -1669,7 +1669,7 @@
  },
  {
   "_name": "DesertEagle",
-  "_pathid": 64809,
+  "_pathid": 66277,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 2,
@@ -1678,12 +1678,12 @@
   "Capacity": 25,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21681
+   "pathID": 21947
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4998
+    "pathID": 5045
    },
    "Volume": 0.800000011920929,
    "Pitch": 1.0
@@ -1696,7 +1696,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5731
+     "pathID": 5790
     },
     "Title": "DesertEagle",
     "Modifier": {
@@ -1734,7 +1734,7 @@
  },
  {
   "_name": "DesertHarpy",
-  "_pathid": 64810,
+  "_pathid": 66278,
   "_file": "sharedassets0.assets",
   "Species": 3,
   "Rarity": 3,
@@ -1743,12 +1743,12 @@
   "Capacity": 27,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21578
+   "pathID": 21841
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5135
+    "pathID": 5187
    },
    "Volume": 0.6000000238418579,
    "Pitch": 1.0
@@ -1761,7 +1761,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5417
+     "pathID": 5474
     },
     "Title": "DesertHarpy",
     "Modifier": {
@@ -1798,13 +1798,13 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64781
+    "pathID": 66248
    }
   ]
  },
  {
   "_name": "DesertKoboldThief",
-  "_pathid": 64811,
+  "_pathid": 66279,
   "_file": "sharedassets0.assets",
   "Species": 0,
   "Rarity": 1,
@@ -1813,12 +1813,12 @@
   "Capacity": 20,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21630
+   "pathID": 21895
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5085
+    "pathID": 5137
    },
    "Volume": 0.800000011920929,
    "Pitch": 1.0
@@ -1831,7 +1831,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5837
+     "pathID": 5897
     },
     "Title": "DesertKoboldThief",
     "Modifier": {
@@ -1869,7 +1869,7 @@
  },
  {
   "_name": "DesertKoboldWarrior",
-  "_pathid": 64812,
+  "_pathid": 66280,
   "_file": "sharedassets0.assets",
   "Species": 0,
   "Rarity": 1,
@@ -1878,12 +1878,12 @@
   "Capacity": 25,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21628
+   "pathID": 21893
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5085
+    "pathID": 5137
    },
    "Volume": 0.800000011920929,
    "Pitch": 1.0
@@ -1896,7 +1896,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5607
+     "pathID": 5666
     },
     "Title": "DesertKoboldWarrior",
     "Modifier": {
@@ -1934,7 +1934,7 @@
  },
  {
   "_name": "DesertManticoraBoss",
-  "_pathid": 64813,
+  "_pathid": 66281,
   "_file": "sharedassets0.assets",
   "Species": 3,
   "Rarity": 3,
@@ -1943,12 +1943,12 @@
   "Capacity": 35,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21650
+   "pathID": 21915
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4951
+    "pathID": 4997
    },
    "Volume": 0.6000000238418579,
    "Pitch": 1.0
@@ -1961,7 +1961,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5868
+     "pathID": 5928
     },
     "Title": "DesertManticora",
     "Modifier": {
@@ -1998,13 +1998,13 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64783
+    "pathID": 66251
    }
   ]
  },
  {
   "_name": "DesertWasp",
-  "_pathid": 64814,
+  "_pathid": 66282,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 1,
@@ -2013,12 +2013,12 @@
   "Capacity": 20,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21585
+   "pathID": 21849
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4945
+    "pathID": 4991
    },
    "Volume": 0.800000011920929,
    "Pitch": 1.0
@@ -2031,7 +2031,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5712
+     "pathID": 5771
     },
     "Title": "DesertWasp",
     "Modifier": {
@@ -2069,7 +2069,7 @@
  },
  {
   "_name": "FishingWaterDragon",
-  "_pathid": 64815,
+  "_pathid": 66283,
   "_file": "sharedassets0.assets",
   "Species": 4,
   "Rarity": 3,
@@ -2078,12 +2078,12 @@
   "Capacity": 30,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21619
+   "pathID": 21884
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5005
+    "pathID": 5053
    },
    "Volume": 1.0,
    "Pitch": 0.8999999761581421
@@ -2096,7 +2096,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5946
+     "pathID": 6007
     },
     "Title": "Ocean's Providence",
     "Modifier": {
@@ -2133,13 +2133,13 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64787
+    "pathID": 66255
    }
   ]
  },
  {
   "_name": "ForestSpiderKing",
-  "_pathid": 64816,
+  "_pathid": 66284,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 3,
@@ -2148,12 +2148,12 @@
   "Capacity": 27,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21635
+   "pathID": 21900
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5030
+    "pathID": 5079
    },
    "Volume": 0.6000000238418579,
    "Pitch": 1.2000000476837158
@@ -2166,7 +2166,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5659
+     "pathID": 5718
     },
     "Title": "PoisonArmor",
     "Modifier": {
@@ -2203,13 +2203,13 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64786
+    "pathID": 66254
    }
   ]
  },
  {
   "_name": "GoblinWarrior",
-  "_pathid": 64817,
+  "_pathid": 66285,
   "_file": "sharedassets0.assets",
   "Species": 0,
   "Rarity": 1,
@@ -2218,12 +2218,12 @@
   "Capacity": 25,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21581
+   "pathID": 21845
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5078
+    "pathID": 5130
    },
    "Volume": 0.699999988079071,
    "Pitch": 1.2000000476837158
@@ -2236,7 +2236,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5472
+     "pathID": 5529
     },
     "Title": "Gold Increase I",
     "Modifier": {
@@ -2274,7 +2274,7 @@
  },
  {
   "_name": "Ogre",
-  "_pathid": 64818,
+  "_pathid": 66286,
   "_file": "sharedassets0.assets",
   "Species": 0,
   "Rarity": 3,
@@ -2283,12 +2283,12 @@
   "Capacity": 30,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21611
+   "pathID": 21876
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5085
+    "pathID": 5137
    },
    "Volume": 1.0,
    "Pitch": 1.0
@@ -2301,7 +2301,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5644
+     "pathID": 5703
     },
     "Title": "Damage to Stunned III",
     "Modifier": {
@@ -2337,7 +2337,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5607
+     "pathID": 5666
     },
     "Title": "Iron Hide",
     "Modifier": {
@@ -2375,7 +2375,7 @@
  },
  {
   "_name": "OrcWarrior",
-  "_pathid": 64819,
+  "_pathid": 66287,
   "_file": "sharedassets0.assets",
   "Species": 0,
   "Rarity": 2,
@@ -2384,12 +2384,12 @@
   "Capacity": 30,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21677
+   "pathID": 21943
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5173
+    "pathID": 5225
    },
    "Volume": 0.800000011920929,
    "Pitch": 0.8999999761581421
@@ -2402,7 +2402,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5426
+     "pathID": 5483
     },
     "Title": "Strength I",
     "Modifier": {
@@ -2440,7 +2440,7 @@
  },
  {
   "_name": "PoisonSpider",
-  "_pathid": 64820,
+  "_pathid": 66288,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 1,
@@ -2449,12 +2449,12 @@
   "Capacity": 16,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21669
+   "pathID": 21935
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5030
+    "pathID": 5079
    },
    "Volume": 0.6000000238418579,
    "Pitch": 1.2000000476837158
@@ -2467,7 +2467,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5654
+     "pathID": 5713
     },
     "Title": "Mana I",
     "Modifier": {
@@ -2505,7 +2505,7 @@
  },
  {
   "_name": "Raptor",
-  "_pathid": 64821,
+  "_pathid": 66289,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 3,
@@ -2514,12 +2514,12 @@
   "Capacity": 35,
   "Prefab": {
    "fileID": 0,
-   "pathID": 27882
+   "pathID": 28490
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4950
+    "pathID": 4996
    },
    "Volume": 0.800000011920929,
    "Pitch": 1.2999999523162842
@@ -2532,7 +2532,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5502
+     "pathID": 5559
     },
     "Title": "Serrated Talons",
     "Modifier": {
@@ -2568,7 +2568,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 6042
+     "pathID": 6104
     },
     "Title": "Keen Instinct",
     "Modifier": {
@@ -2604,7 +2604,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 6106
+     "pathID": 6169
     },
     "Title": "Killing Precision",
     "Modifier": {
@@ -2642,7 +2642,7 @@
  },
  {
   "_name": "RedDesertAirWarlord",
-  "_pathid": 64822,
+  "_pathid": 66290,
   "_file": "sharedassets0.assets",
   "Species": 5,
   "Rarity": 3,
@@ -2651,12 +2651,12 @@
   "Capacity": 25,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21666
+   "pathID": 21932
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5099
+    "pathID": 5151
    },
    "Volume": 0.800000011920929,
    "Pitch": 1.0
@@ -2669,7 +2669,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5537
+     "pathID": 5594
     },
     "Title": "RedDesertAirWarlord",
     "Modifier": {
@@ -2706,13 +2706,13 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64774
+    "pathID": 66241
    }
   ]
  },
  {
   "_name": "RedDesertCrocodile",
-  "_pathid": 64823,
+  "_pathid": 66291,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 1,
@@ -2721,12 +2721,12 @@
   "Capacity": 25,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21629
+   "pathID": 21894
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4963
+    "pathID": 5009
    },
    "Volume": 0.800000011920929,
    "Pitch": 1.0
@@ -2739,7 +2739,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5767
+     "pathID": 5827
     },
     "Title": "RedDesertCrocodile",
     "Modifier": {
@@ -2777,7 +2777,7 @@
  },
  {
   "_name": "RedDesertImp",
-  "_pathid": 64824,
+  "_pathid": 66292,
   "_file": "sharedassets0.assets",
   "Species": 3,
   "Rarity": 1,
@@ -2786,12 +2786,12 @@
   "Capacity": 25,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21584
+   "pathID": 21848
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5141
+    "pathID": 5193
    },
    "Volume": 0.800000011920929,
    "Pitch": 1.0
@@ -2804,7 +2804,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5909
+     "pathID": 5970
     },
     "Title": "RedDesertImp",
     "Modifier": {
@@ -2842,7 +2842,7 @@
  },
  {
   "_name": "RedDesertRockGolem",
-  "_pathid": 64825,
+  "_pathid": 66293,
   "_file": "sharedassets0.assets",
   "Species": 5,
   "Rarity": 1,
@@ -2851,12 +2851,12 @@
   "Capacity": 25,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21636
+   "pathID": 21901
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5011
+    "pathID": 5059
    },
    "Volume": 0.800000011920929,
    "Pitch": 1.0
@@ -2869,7 +2869,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5506
+     "pathID": 5563
     },
     "Title": "RedDesertRockGolem",
     "Modifier": {
@@ -2907,7 +2907,7 @@
  },
  {
   "_name": "RedDesertSatyr",
-  "_pathid": 64826,
+  "_pathid": 66294,
   "_file": "sharedassets0.assets",
   "Species": 3,
   "Rarity": 1,
@@ -2916,12 +2916,12 @@
   "Capacity": 25,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21637
+   "pathID": 21902
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5117
+    "pathID": 5169
    },
    "Volume": 0.800000011920929,
    "Pitch": 1.0
@@ -2934,7 +2934,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5480
+     "pathID": 5537
     },
     "Title": "RedDesertSatyr",
     "Modifier": {
@@ -2972,7 +2972,7 @@
  },
  {
   "_name": "RedDesertSerparmat",
-  "_pathid": 64827,
+  "_pathid": 66295,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 3,
@@ -2981,12 +2981,12 @@
   "Capacity": 30,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21663
+   "pathID": 21929
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4973
+    "pathID": 5020
    },
    "Volume": 0.800000011920929,
    "Pitch": 1.0
@@ -2999,7 +2999,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5823
+     "pathID": 5883
     },
     "Title": "RedDesertSerparmat1",
     "Modifier": {
@@ -3035,7 +3035,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5481
+     "pathID": 5538
     },
     "Title": "RedDesertSerparmat2",
     "Modifier": {
@@ -3073,7 +3073,7 @@
  },
  {
   "_name": "RedForestBear",
-  "_pathid": 64828,
+  "_pathid": 66296,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 1,
@@ -3082,12 +3082,12 @@
   "Capacity": 25,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21654
+   "pathID": 21919
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4951
+    "pathID": 4997
    },
    "Volume": 0.8999999761581421,
    "Pitch": 0.8500000238418579
@@ -3100,7 +3100,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5455
+     "pathID": 5512
     },
     "Title": "Deep Slumber",
     "Modifier": {
@@ -3138,7 +3138,7 @@
  },
  {
   "_name": "RedForestDragon",
-  "_pathid": 64829,
+  "_pathid": 66297,
   "_file": "sharedassets0.assets",
   "Species": 4,
   "Rarity": 3,
@@ -3147,12 +3147,12 @@
   "Capacity": 30,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21614
+   "pathID": 21879
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5005
+    "pathID": 5053
    },
    "Volume": 0.800000011920929,
    "Pitch": 0.75
@@ -3165,7 +3165,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5961
+     "pathID": 6022
     },
     "Title": "Crimson Dominion",
     "Modifier": {
@@ -3202,13 +3202,13 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64777
+    "pathID": 66244
    }
   ]
  },
  {
   "_name": "RedForestFaeDragon",
-  "_pathid": 64830,
+  "_pathid": 66298,
   "_file": "sharedassets0.assets",
   "Species": 4,
   "Rarity": 2,
@@ -3217,12 +3217,12 @@
   "Capacity": 25,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21583
+   "pathID": 21847
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5047
+    "pathID": 5098
    },
    "Volume": 0.6000000238418579,
    "Pitch": 2.0
@@ -3235,7 +3235,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5478
+     "pathID": 5535
     },
     "Title": "Arcane Wing",
     "Modifier": {
@@ -3273,7 +3273,7 @@
  },
  {
   "_name": "RedForestGiant",
-  "_pathid": 64831,
+  "_pathid": 66299,
   "_file": "sharedassets0.assets",
   "Species": 5,
   "Rarity": 1,
@@ -3282,12 +3282,12 @@
   "Capacity": 25,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21609
+   "pathID": 21874
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5011
+    "pathID": 5059
    },
    "Volume": 0.800000011920929,
    "Pitch": 0.8500000238418579
@@ -3300,7 +3300,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5392
+     "pathID": 5449
     },
     "Title": "Stoneheart",
     "Modifier": {
@@ -3338,7 +3338,7 @@
  },
  {
   "_name": "RedForestHobgoblin",
-  "_pathid": 64832,
+  "_pathid": 66300,
   "_file": "sharedassets0.assets",
   "Species": 0,
   "Rarity": 3,
@@ -3347,12 +3347,12 @@
   "Capacity": 25,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21662
+   "pathID": 21928
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5078
+    "pathID": 5130
    },
    "Volume": 0.8999999761581421,
    "Pitch": 0.75
@@ -3365,7 +3365,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5472
+     "pathID": 5529
     },
     "Title": "Goblin Hoard",
     "Modifier": {
@@ -3402,13 +3402,13 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64780
+    "pathID": 66247
    }
   ]
  },
  {
   "_name": "RedForestTiger",
-  "_pathid": 64833,
+  "_pathid": 66301,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 1,
@@ -3417,12 +3417,12 @@
   "Capacity": 25,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21606
+   "pathID": 21870
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4963
+    "pathID": 5009
    },
    "Volume": 0.8999999761581421,
    "Pitch": 1.149999976158142
@@ -3435,7 +3435,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 6072
+     "pathID": 6135
     },
     "Title": "Ambush",
     "Modifier": {
@@ -3473,7 +3473,7 @@
  },
  {
   "_name": "SkeletonArcher",
-  "_pathid": 64834,
+  "_pathid": 66302,
   "_file": "sharedassets0.assets",
   "Species": 2,
   "Rarity": 1,
@@ -3482,12 +3482,12 @@
   "Capacity": 25,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21638
+   "pathID": 21903
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5070
+    "pathID": 5122
    },
    "Volume": 0.6000000238418579,
    "Pitch": 1.2000000476837158
@@ -3500,7 +3500,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5485
+     "pathID": 5542
     },
     "Title": "Critical Hit Chance I",
     "Modifier": {
@@ -3538,7 +3538,7 @@
  },
  {
   "_name": "SkeletonWarrior",
-  "_pathid": 64835,
+  "_pathid": 66303,
   "_file": "sharedassets0.assets",
   "Species": 2,
   "Rarity": 1,
@@ -3547,12 +3547,12 @@
   "Capacity": 30,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21649
+   "pathID": 21914
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5070
+    "pathID": 5122
    },
    "Volume": 0.6000000238418579,
    "Pitch": 1.2000000476837158
@@ -3565,7 +3565,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5625
+     "pathID": 5684
     },
     "Title": "Physical Damage I",
     "Modifier": {
@@ -3603,7 +3603,7 @@
  },
  {
   "_name": "SnowHillFrostDragon",
-  "_pathid": 64836,
+  "_pathid": 66304,
   "_file": "sharedassets0.assets",
   "Species": 4,
   "Rarity": 3,
@@ -3612,12 +3612,12 @@
   "Capacity": 35,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21617
+   "pathID": 21882
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4951
+    "pathID": 4997
    },
    "Volume": 0.8999999761581421,
    "Pitch": 0.75
@@ -3630,7 +3630,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 6000
+     "pathID": 6061
     },
     "Title": "Frozen Reach",
     "Modifier": {
@@ -3667,13 +3667,13 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64779
+    "pathID": 66246
    }
   ]
  },
  {
   "_name": "SnowHillIceHound",
-  "_pathid": 64837,
+  "_pathid": 66305,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 3,
@@ -3682,12 +3682,12 @@
   "Capacity": 35,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21659
+   "pathID": 21925
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4951
+    "pathID": 4997
    },
    "Volume": 0.800000011920929,
    "Pitch": 0.8500000238418579
@@ -3700,7 +3700,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5383
+     "pathID": 5440
     },
     "Title": "Thunderfang",
     "Modifier": {
@@ -3736,7 +3736,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5442
+     "pathID": 5499
     },
     "Title": "Frostclaw",
     "Modifier": {
@@ -3773,13 +3773,13 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64782
+    "pathID": 66249
    }
   ]
  },
  {
   "_name": "SnowHillRockElemental",
-  "_pathid": 64838,
+  "_pathid": 66306,
   "_file": "sharedassets0.assets",
   "Species": 5,
   "Rarity": 2,
@@ -3788,12 +3788,12 @@
   "Capacity": 30,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21612
+   "pathID": 21877
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4951
+    "pathID": 4997
    },
    "Volume": 0.8999999761581421,
    "Pitch": 0.699999988079071
@@ -3806,7 +3806,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5474
+     "pathID": 5531
     },
     "Title": "Grounded Core",
     "Modifier": {
@@ -3842,7 +3842,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5474
+     "pathID": 5531
     },
     "Title": "Runic Ward",
     "Modifier": {
@@ -3880,7 +3880,7 @@
  },
  {
   "_name": "SnowHillSlime",
-  "_pathid": 64839,
+  "_pathid": 66307,
   "_file": "sharedassets0.assets",
   "Species": 5,
   "Rarity": 1,
@@ -3889,12 +3889,12 @@
   "Capacity": 20,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21588
+   "pathID": 21852
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5051
+    "pathID": 5102
    },
    "Volume": 0.699999988079071,
    "Pitch": 1.2000000476837158
@@ -3907,7 +3907,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5501
+     "pathID": 5558
     },
     "Title": "Reconstituting Gel",
     "Modifier": {
@@ -3945,7 +3945,7 @@
  },
  {
   "_name": "SnowHillWhelp",
-  "_pathid": 64840,
+  "_pathid": 66308,
   "_file": "sharedassets0.assets",
   "Species": 4,
   "Rarity": 2,
@@ -3954,12 +3954,12 @@
   "Capacity": 25,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21596
+   "pathID": 21860
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4951
+    "pathID": 4997
    },
    "Volume": 0.800000011920929,
    "Pitch": 1.149999976158142
@@ -3972,7 +3972,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5578
+     "pathID": 5637
     },
     "Title": "Budding Sorcery",
     "Modifier": {
@@ -4010,7 +4010,7 @@
  },
  {
   "_name": "SnowHillZombieWarrior",
-  "_pathid": 64841,
+  "_pathid": 66309,
   "_file": "sharedassets0.assets",
   "Species": 2,
   "Rarity": 1,
@@ -4019,12 +4019,12 @@
   "Capacity": 25,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21616
+   "pathID": 21881
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4951
+    "pathID": 4997
    },
    "Volume": 0.800000011920929,
    "Pitch": 0.8999999761581421
@@ -4037,7 +4037,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5465
+     "pathID": 5522
     },
     "Title": "Frozen Might",
     "Modifier": {
@@ -4075,7 +4075,7 @@
  },
  {
   "_name": "Spider",
-  "_pathid": 64842,
+  "_pathid": 66310,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 1,
@@ -4084,12 +4084,12 @@
   "Capacity": 15,
   "Prefab": {
    "fileID": 0,
-   "pathID": 14728
+   "pathID": 14881
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5030
+    "pathID": 5079
    },
    "Volume": 0.6000000238418579,
    "Pitch": 1.399999976158142
@@ -4102,7 +4102,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5888
+     "pathID": 5949
     },
     "Title": "Poison Damage I",
     "Modifier": {
@@ -4140,7 +4140,7 @@
  },
  {
   "_name": "Stumplin",
-  "_pathid": 64843,
+  "_pathid": 66311,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 1,
@@ -4149,12 +4149,12 @@
   "Capacity": 16,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21626
+   "pathID": 21891
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5081
+    "pathID": 5133
    },
    "Volume": 0.800000011920929,
    "Pitch": 1.7999999523162842
@@ -4167,7 +4167,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5839
+     "pathID": 5899
     },
     "Title": "Thorn I",
     "Modifier": {
@@ -4205,7 +4205,7 @@
  },
  {
   "_name": "TazanCamel",
-  "_pathid": 64844,
+  "_pathid": 66312,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 2,
@@ -4214,12 +4214,12 @@
   "Capacity": 32,
   "Prefab": {
    "fileID": 0,
-   "pathID": 17601
+   "pathID": 17774
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4999
+    "pathID": 5046
    },
    "Volume": 0.8999999761581421,
    "Pitch": 0.75
@@ -4232,7 +4232,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5830
+     "pathID": 5890
     },
     "Title": "Caravan Bearer",
     "Modifier": {
@@ -4270,7 +4270,7 @@
  },
  {
   "_name": "VolcanoCinderlash",
-  "_pathid": 64845,
+  "_pathid": 66313,
   "_file": "sharedassets0.assets",
   "Species": 3,
   "Rarity": 2,
@@ -4279,12 +4279,12 @@
   "Capacity": 28,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21651
+   "pathID": 21916
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5117
+    "pathID": 5169
    },
    "Volume": 0.800000011920929,
    "Pitch": 0.8999999761581421
@@ -4297,7 +4297,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5539
+     "pathID": 5596
     },
     "Title": "Lash of Cinders",
     "Modifier": {
@@ -4335,7 +4335,7 @@
  },
  {
   "_name": "VolcanoDemonLord",
-  "_pathid": 64846,
+  "_pathid": 66314,
   "_file": "sharedassets0.assets",
   "Species": 3,
   "Rarity": 3,
@@ -4344,12 +4344,12 @@
   "Capacity": 35,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21664
+   "pathID": 21930
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5099
+    "pathID": 5151
    },
    "Volume": 0.8999999761581421,
    "Pitch": 0.800000011920929
@@ -4362,7 +4362,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5590
+     "pathID": 5649
     },
     "Title": "Cinder Sovereign",
     "Modifier": {
@@ -4399,13 +4399,13 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64776
+    "pathID": 66243
    }
   ]
  },
  {
   "_name": "VolcanoDragon",
-  "_pathid": 64847,
+  "_pathid": 66315,
   "_file": "sharedassets0.assets",
   "Species": 4,
   "Rarity": 3,
@@ -4414,12 +4414,12 @@
   "Capacity": 30,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21632
+   "pathID": 21897
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5005
+    "pathID": 5053
    },
    "Volume": 1.0,
    "Pitch": 0.8500000238418579
@@ -4432,7 +4432,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 6143
+     "pathID": 6209
     },
     "Title": "Tyrant's Bane",
     "Modifier": {
@@ -4469,13 +4469,13 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64778
+    "pathID": 66245
    }
   ]
  },
  {
   "_name": "VolcanoEmberBat",
-  "_pathid": 64848,
+  "_pathid": 66316,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 1,
@@ -4484,12 +4484,12 @@
   "Capacity": 25,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21594
+   "pathID": 21858
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5135
+    "pathID": 5187
    },
    "Volume": 0.699999988079071,
    "Pitch": 1.5
@@ -4502,7 +4502,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 6120
+     "pathID": 6184
     },
     "Title": "Cinder Hide",
     "Modifier": {
@@ -4540,7 +4540,7 @@
  },
  {
   "_name": "VolcanoHellguard",
-  "_pathid": 64849,
+  "_pathid": 66317,
   "_file": "sharedassets0.assets",
   "Species": 3,
   "Rarity": 2,
@@ -4549,12 +4549,12 @@
   "Capacity": 28,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21601
+   "pathID": 21865
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5011
+    "pathID": 5059
    },
    "Volume": 0.800000011920929,
    "Pitch": 0.8500000238418579
@@ -4567,7 +4567,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5571
+     "pathID": 5629
     },
     "Title": "Infernal Bulwark",
     "Modifier": {
@@ -4605,7 +4605,7 @@
  },
  {
   "_name": "VolcanoMagmaGolem",
-  "_pathid": 64850,
+  "_pathid": 66318,
   "_file": "sharedassets0.assets",
   "Species": 5,
   "Rarity": 2,
@@ -4614,12 +4614,12 @@
   "Capacity": 28,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21642
+   "pathID": 21907
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5145
+    "pathID": 5197
    },
    "Volume": 0.8999999761581421,
    "Pitch": 0.699999988079071
@@ -4632,7 +4632,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5847
+     "pathID": 5907
     },
     "Title": "Molten Core",
     "Modifier": {
@@ -4670,7 +4670,7 @@
  },
  {
   "_name": "Werewolf",
-  "_pathid": 64851,
+  "_pathid": 66319,
   "_file": "sharedassets0.assets",
   "Species": 3,
   "Rarity": 3,
@@ -4679,12 +4679,12 @@
   "Capacity": 25,
   "Prefab": {
    "fileID": 0,
-   "pathID": 25514
+   "pathID": 26003
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5145
+    "pathID": 5197
    },
    "Volume": 1.0,
    "Pitch": 1.0
@@ -4697,7 +4697,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5390
+     "pathID": 5447
     },
     "Title": "Bloodthirst I",
     "Modifier": {
@@ -4733,7 +4733,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5480
+     "pathID": 5537
     },
     "Title": "Savage Strikes",
     "Modifier": {
@@ -4770,13 +4770,13 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64788
+    "pathID": 66256
    }
   ]
  },
  {
   "_name": "WhiteHorse",
-  "_pathid": 64852,
+  "_pathid": 66320,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 2,
@@ -4785,12 +4785,12 @@
   "Capacity": 25,
   "Prefab": {
    "fileID": 0,
-   "pathID": 27064
+   "pathID": 27562
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5037
+    "pathID": 5086
    },
    "Volume": 1.0,
    "Pitch": 1.100000023841858
@@ -4803,7 +4803,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5468
+     "pathID": 5525
     },
     "Title": "Fast Travel III",
     "Modifier": {
@@ -4841,7 +4841,7 @@
  },
  {
   "_name": "Wolf",
-  "_pathid": 64853,
+  "_pathid": 66321,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 1,
@@ -4850,12 +4850,12 @@
   "Capacity": 15,
   "Prefab": {
    "fileID": 0,
-   "pathID": 14729
+   "pathID": 14882
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4948
+    "pathID": 4994
    },
    "Volume": 0.800000011920929,
    "Pitch": 1.0
@@ -4868,7 +4868,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5724
+     "pathID": 5783
     },
     "Title": "Attack Speed I",
     "Modifier": {
@@ -4905,8 +4905,78 @@
   "Abilities": []
  },
  {
+  "_name": "WorldBossLeviathan",
+  "_pathid": 66322,
+  "_file": "sharedassets0.assets",
+  "Species": 1,
+  "Rarity": 3,
+  "IsLockedInDemo": false,
+  "Location": "WorldBossLeviathan",
+  "Capacity": 35,
+  "Prefab": {
+   "fileID": 0,
+   "pathID": 28492
+  },
+  "SummonSound": {
+   "Clip": {
+    "fileID": 0,
+    "pathID": 4979
+   },
+   "Volume": 0.5,
+   "Pitch": 0.800000011920929
+  },
+  "ZoomOutDistance": 1.2000000476837158,
+  "RunAnimSpeedMultiplier": 1.5,
+  "CastAnimSpeedMultiplier": 1.2000000476837158,
+  "ReinFreeSkillLevels": false,
+  "Passives": [
+   {
+    "Icon": {
+     "fileID": 0,
+     "pathID": 5929
+    },
+    "Title": "Frozen Abyss",
+    "Modifier": {
+     "Stat": 31,
+     "Type": 0,
+     "Value": {
+      "Base": {
+       "__type__": "ObscuredFloat",
+       "hash": 1590307453,
+       "hiddenValue": 47512995,
+       "cryptoKey": 1009850478,
+       "value": 0.4000000059604645,
+       "__tail__": "00000000000000000000000000000000"
+      },
+      "PerLevel": {
+       "__type__": "ObscuredFloat",
+       "hash": 1496042271,
+       "hiddenValue": 1325652544,
+       "cryptoKey": 1928975434,
+       "value": 0.03999999910593033,
+       "__tail__": "00000000000000000000000000000000"
+      }
+     },
+     "Token": {
+      "Name": "value",
+      "Format": "0.#%",
+      "Suffix": "",
+      "Highlight": true,
+      "Floor": false
+     }
+    }
+   }
+  ],
+  "Abilities": [
+   {
+    "fileID": 0,
+    "pathID": 66250
+   }
+  ]
+ },
+ {
   "_name": "WorldBossPumpkin",
-  "_pathid": 64854,
+  "_pathid": 66323,
   "_file": "sharedassets0.assets",
   "Species": 2,
   "Rarity": 3,
@@ -4915,12 +4985,12 @@
   "Capacity": 35,
   "Prefab": {
    "fileID": 0,
-   "pathID": 27878
+   "pathID": 28486
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 5054
+    "pathID": 5105
    },
    "Volume": 1.0,
    "Pitch": 0.699999988079071
@@ -4933,7 +5003,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5767
+     "pathID": 5827
     },
     "Title": "Damage to Injured III",
     "Modifier": {
@@ -4970,13 +5040,13 @@
   "Abilities": [
    {
     "fileID": 0,
-    "pathID": 64784
+    "pathID": 66252
    }
   ]
  },
  {
   "_name": "ZombieWolf",
-  "_pathid": 64855,
+  "_pathid": 66324,
   "_file": "sharedassets0.assets",
   "Species": 1,
   "Rarity": 2,
@@ -4985,12 +5055,12 @@
   "Capacity": 20,
   "Prefab": {
    "fileID": 0,
-   "pathID": 21679
+   "pathID": 21945
   },
   "SummonSound": {
    "Clip": {
     "fileID": 0,
-    "pathID": 4953
+    "pathID": 4999
    },
    "Volume": 0.800000011920929,
    "Pitch": 1.0
@@ -5003,7 +5073,7 @@
    {
     "Icon": {
      "fileID": 0,
-     "pathID": 5481
+     "pathID": 5538
     },
     "Title": "Life On Hit I",
     "Modifier": {

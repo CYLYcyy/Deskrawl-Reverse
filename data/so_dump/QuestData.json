@@ -1,7 +1,7 @@
 [
  {
   "_name": "QuestAuctionTradable",
-  "_pathid": 64693,
+  "_pathid": 66160,
   "_file": "sharedassets0.assets",
   "Requirements": [],
   "Dialogue": "Quest.AuctionTradable",
@@ -55,7 +55,7 @@
  },
  {
   "_name": "QuestFinalBossInferno",
-  "_pathid": 64694,
+  "_pathid": 66161,
   "_file": "sharedassets0.assets",
   "Requirements": [
    {
@@ -80,7 +80,7 @@
  },
  {
   "_name": "QuestFinalBossNightmare",
-  "_pathid": 64695,
+  "_pathid": 66162,
   "_file": "sharedassets0.assets",
   "Requirements": [
    {
@@ -105,7 +105,7 @@
  },
  {
   "_name": "QuestFinalBossNormal",
-  "_pathid": 64696,
+  "_pathid": 66163,
   "_file": "sharedassets0.assets",
   "Requirements": [
    {
@@ -130,7 +130,7 @@
  },
  {
   "_name": "QuestFishingBeach",
-  "_pathid": 64697,
+  "_pathid": 66164,
   "_file": "sharedassets0.assets",
   "Requirements": [
    {
@@ -138,7 +138,7 @@
     "Level": 1,
     "Map": {
      "fileID": 0,
-     "pathID": 64633
+     "pathID": 66098
     },
     "Difficulty": 0
    }
@@ -158,7 +158,7 @@
  },
  {
   "_name": "QuestFishingSnowLake",
-  "_pathid": 64698,
+  "_pathid": 66165,
   "_file": "sharedassets0.assets",
   "Requirements": [
    {
@@ -166,7 +166,7 @@
     "Level": 1,
     "Map": {
      "fileID": 0,
-     "pathID": 64675
+     "pathID": 66141
     },
     "Difficulty": 0
    }
@@ -186,7 +186,7 @@
  },
  {
   "_name": "QuestFishingVolcanoLake",
-  "_pathid": 64699,
+  "_pathid": 66166,
   "_file": "sharedassets0.assets",
   "Requirements": [
    {
@@ -194,7 +194,7 @@
     "Level": 1,
     "Map": {
      "fileID": 0,
-     "pathID": 64688
+     "pathID": 66154
     },
     "Difficulty": 0
    }
@@ -214,7 +214,7 @@
  },
  {
   "_name": "QuestJewelerRunes",
-  "_pathid": 64700,
+  "_pathid": 66167,
   "_file": "sharedassets0.assets",
   "Requirements": [
    {
@@ -239,7 +239,7 @@
  },
  {
   "_name": "QuestMysteryBlackMist",
-  "_pathid": 64701,
+  "_pathid": 66168,
   "_file": "sharedassets0.assets",
   "Requirements": [
    {
@@ -273,7 +273,7 @@
  },
  {
   "_name": "QuestMysteryDivine",
-  "_pathid": 64702,
+  "_pathid": 66169,
   "_file": "sharedassets0.assets",
   "Requirements": [
    {
@@ -307,7 +307,7 @@
  },
  {
   "_name": "QuestPotionUpgrade15",
-  "_pathid": 64703,
+  "_pathid": 66170,
   "_file": "sharedassets0.assets",
   "Requirements": [
    {
@@ -332,7 +332,7 @@
  },
  {
   "_name": "QuestPotionUpgrade25",
-  "_pathid": 64704,
+  "_pathid": 66171,
   "_file": "sharedassets0.assets",
   "Requirements": [
    {
@@ -357,7 +357,7 @@
  },
  {
   "_name": "QuestPotionUpgrade35",
-  "_pathid": 64705,
+  "_pathid": 66172,
   "_file": "sharedassets0.assets",
   "Requirements": [
    {
@@ -382,7 +382,7 @@
  },
  {
   "_name": "QuestPotionUpgrade45",
-  "_pathid": 64706,
+  "_pathid": 66173,
   "_file": "sharedassets0.assets",
   "Requirements": [
    {
@@ -407,7 +407,7 @@
  },
  {
   "_name": "QuestPotionUpgrade5",
-  "_pathid": 64707,
+  "_pathid": 66174,
   "_file": "sharedassets0.assets",
   "Requirements": [
    {
@@ -432,7 +432,7 @@
  },
  {
   "_name": "QuestPotionUpgrade55",
-  "_pathid": 64708,
+  "_pathid": 66175,
   "_file": "sharedassets0.assets",
   "Requirements": [
    {
@@ -457,7 +457,7 @@
  },
  {
   "_name": "QuestPotionUpgrade65",
-  "_pathid": 64709,
+  "_pathid": 66176,
   "_file": "sharedassets0.assets",
   "Requirements": [
    {
@@ -482,7 +482,7 @@
  },
  {
   "_name": "QuestRoadToTazan",
-  "_pathid": 64710,
+  "_pathid": 66177,
   "_file": "sharedassets0.assets",
   "Requirements": [
    {
@@ -490,7 +490,7 @@
     "Level": 1,
     "Map": {
      "fileID": 0,
-     "pathID": 64636
+     "pathID": 66101
     },
     "Difficulty": 0
    }
@@ -510,7 +510,7 @@
  },
  {
   "_name": "QuestRoadToVeldak",
-  "_pathid": 64711,
+  "_pathid": 66178,
   "_file": "sharedassets0.assets",
   "Requirements": [
    {
@@ -518,7 +518,7 @@
     "Level": 1,
     "Map": {
      "fileID": 0,
-     "pathID": 64671
+     "pathID": 66137
     },
     "Difficulty": 0
    }
@@ -538,7 +538,7 @@
  },
  {
   "_name": "QuestWelcomeAldenreach",
-  "_pathid": 64712,
+  "_pathid": 66179,
   "_file": "sharedassets0.assets",
   "Requirements": [],
   "Dialogue": "Quest.WelcomeAldenreach",
@@ -546,7 +546,7 @@
  },
  {
   "_name": "QuestWelcomeTazan",
-  "_pathid": 64713,
+  "_pathid": 66180,
   "_file": "sharedassets0.assets",
   "Requirements": [
    {
@@ -554,7 +554,7 @@
     "Level": 1,
     "Map": {
      "fileID": 0,
-     "pathID": 64636
+     "pathID": 66101
     },
     "Difficulty": 0
    }
@@ -583,7 +583,7 @@
  },
  {
   "_name": "QuestWelcomeVeldak",
-  "_pathid": 64714,
+  "_pathid": 66181,
   "_file": "sharedassets0.assets",
   "Requirements": [],
   "Dialogue": "Quest.WelcomeVeldak",

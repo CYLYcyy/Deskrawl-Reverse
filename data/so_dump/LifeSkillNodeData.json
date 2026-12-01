@@ -1,11 +1,11 @@
 [
  {
   "_name": "LifeSkill 1",
-  "_pathid": 64519,
+  "_pathid": 65984,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5858
+   "pathID": 5918
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -13,24 +13,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64607
+   "pathID": 66072
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64495
+    "pathID": 65960
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 10",
-  "_pathid": 64520,
+  "_pathid": 65985,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5858
+   "pathID": 5918
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -38,24 +38,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64519
+   "pathID": 65984
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64495
+    "pathID": 65960
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 11",
-  "_pathid": 64521,
+  "_pathid": 65986,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5887
+   "pathID": 5948
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -63,24 +63,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64541
+   "pathID": 66006
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64486
+    "pathID": 65951
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 12",
-  "_pathid": 64522,
+  "_pathid": 65987,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5619
+   "pathID": 5678
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -88,24 +88,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64541
+   "pathID": 66006
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64512
+    "pathID": 65977
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 13",
-  "_pathid": 64523,
+  "_pathid": 65988,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5874
+   "pathID": 5935
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -113,24 +113,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64574
+   "pathID": 66039
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64514
+    "pathID": 65979
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 14",
-  "_pathid": 64524,
+  "_pathid": 65989,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6044
+   "pathID": 6106
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -138,24 +138,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64563
+   "pathID": 66028
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64497
+    "pathID": 65962
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 15",
-  "_pathid": 64525,
+  "_pathid": 65990,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5984
+   "pathID": 6045
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -163,24 +163,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64563
+   "pathID": 66028
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64496
+    "pathID": 65961
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 16",
-  "_pathid": 64526,
+  "_pathid": 65991,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5858
+   "pathID": 5918
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -188,24 +188,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64563
+   "pathID": 66028
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64495
+    "pathID": 65960
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 17",
-  "_pathid": 64527,
+  "_pathid": 65992,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5702
+   "pathID": 5761
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -213,24 +213,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64523
+   "pathID": 65988
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64510
+    "pathID": 65975
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 18",
-  "_pathid": 64528,
+  "_pathid": 65993,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5702
+   "pathID": 5761
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -238,24 +238,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64523
+   "pathID": 65988
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64499
+    "pathID": 65964
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 19",
-  "_pathid": 64529,
+  "_pathid": 65994,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5984
+   "pathID": 6045
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -263,24 +263,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64523
+   "pathID": 65988
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64496
+    "pathID": 65961
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 2",
-  "_pathid": 64530,
+  "_pathid": 65995,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5984
+   "pathID": 6045
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -288,24 +288,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64607
+   "pathID": 66072
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64496
+    "pathID": 65961
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 20",
-  "_pathid": 64531,
+  "_pathid": 65996,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5858
+   "pathID": 5918
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -313,24 +313,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64522
+   "pathID": 65987
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64495
+    "pathID": 65960
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 21",
-  "_pathid": 64532,
+  "_pathid": 65997,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6044
+   "pathID": 6106
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -338,24 +338,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64522
+   "pathID": 65987
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64497
+    "pathID": 65962
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 22",
-  "_pathid": 64533,
+  "_pathid": 65998,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5518
+   "pathID": 5575
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -363,24 +363,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64522
+   "pathID": 65987
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64492
+    "pathID": 65957
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 23",
-  "_pathid": 64534,
+  "_pathid": 65999,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5702
+   "pathID": 5761
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -388,24 +388,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64521
+   "pathID": 65986
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64499
+    "pathID": 65964
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 24",
-  "_pathid": 64535,
+  "_pathid": 66000,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5984
+   "pathID": 6045
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -413,24 +413,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64521
+   "pathID": 65986
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64496
+    "pathID": 65961
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 25",
-  "_pathid": 64536,
+  "_pathid": 66001,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5471
+   "pathID": 5528
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -438,24 +438,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64521
+   "pathID": 65986
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64484
+    "pathID": 65949
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 26",
-  "_pathid": 64537,
+  "_pathid": 66002,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5984
+   "pathID": 6045
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -463,24 +463,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64585
+   "pathID": 66050
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64507
+    "pathID": 65972
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 27",
-  "_pathid": 64538,
+  "_pathid": 66003,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5858
+   "pathID": 5918
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -488,24 +488,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64585
+   "pathID": 66050
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64495
+    "pathID": 65960
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 28",
-  "_pathid": 64539,
+  "_pathid": 66004,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6123
+   "pathID": 6187
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -513,24 +513,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64585
+   "pathID": 66050
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64506
+    "pathID": 65971
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 29",
-  "_pathid": 64540,
+  "_pathid": 66005,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5732
+   "pathID": 5791
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -538,24 +538,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64596
+   "pathID": 66061
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64493
+    "pathID": 65958
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 3",
-  "_pathid": 64541,
+  "_pathid": 66006,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5471
+   "pathID": 5528
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -563,24 +563,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64607
+   "pathID": 66072
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64484
+    "pathID": 65949
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 30",
-  "_pathid": 64542,
+  "_pathid": 66007,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5976
+   "pathID": 6037
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -588,24 +588,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64596
+   "pathID": 66061
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64481
+    "pathID": 65946
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 31",
-  "_pathid": 64543,
+  "_pathid": 66008,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5633
+   "pathID": 5692
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -613,24 +613,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64596
+   "pathID": 66061
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64501
+    "pathID": 65966
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 32",
-  "_pathid": 64544,
+  "_pathid": 66009,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6044
+   "pathID": 6106
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -638,24 +638,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64520
+   "pathID": 65985
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64497
+    "pathID": 65962
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 33",
-  "_pathid": 64545,
+  "_pathid": 66010,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5844
+   "pathID": 5904
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -663,24 +663,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64520
+   "pathID": 65985
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64498
+    "pathID": 65963
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 34",
-  "_pathid": 64546,
+  "_pathid": 66011,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6123
+   "pathID": 6187
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -688,24 +688,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64520
+   "pathID": 65985
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64506
+    "pathID": 65971
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 35",
-  "_pathid": 64547,
+  "_pathid": 66012,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5833
+   "pathID": 5893
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -713,24 +713,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64606
+   "pathID": 66071
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64487
+    "pathID": 65952
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 36",
-  "_pathid": 64548,
+  "_pathid": 66013,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5984
+   "pathID": 6045
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -738,24 +738,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64606
+   "pathID": 66071
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64496
+    "pathID": 65961
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 37",
-  "_pathid": 64549,
+  "_pathid": 66014,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5518
+   "pathID": 5575
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -763,24 +763,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64606
+   "pathID": 66071
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64492
+    "pathID": 65957
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 38",
-  "_pathid": 64550,
+  "_pathid": 66015,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5518
+   "pathID": 5575
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -788,24 +788,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64549
+   "pathID": 66014
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64492
+    "pathID": 65957
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 39",
-  "_pathid": 64551,
+  "_pathid": 66016,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5702
+   "pathID": 5761
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -813,24 +813,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64548
+   "pathID": 66013
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64510
+    "pathID": 65975
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 4",
-  "_pathid": 64552,
+  "_pathid": 66017,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6123
+   "pathID": 6187
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -838,24 +838,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64607
+   "pathID": 66072
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64506
+    "pathID": 65971
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 40",
-  "_pathid": 64553,
+  "_pathid": 66018,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5858
+   "pathID": 5918
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -863,24 +863,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64547
+   "pathID": 66012
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64495
+    "pathID": 65960
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 41",
-  "_pathid": 64554,
+  "_pathid": 66019,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6123
+   "pathID": 6187
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -888,24 +888,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64546
+   "pathID": 66011
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64506
+    "pathID": 65971
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 42",
-  "_pathid": 64555,
+  "_pathid": 66020,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5844
+   "pathID": 5904
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -913,24 +913,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64545
+   "pathID": 66010
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64498
+    "pathID": 65963
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 43",
-  "_pathid": 64556,
+  "_pathid": 66021,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6044
+   "pathID": 6106
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -938,24 +938,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64544
+   "pathID": 66009
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64508
+    "pathID": 65973
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 44",
-  "_pathid": 64557,
+  "_pathid": 66022,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5633
+   "pathID": 5692
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -963,24 +963,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64543
+   "pathID": 66008
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64502
+    "pathID": 65967
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 45",
-  "_pathid": 64558,
+  "_pathid": 66023,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5976
+   "pathID": 6037
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -988,24 +988,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64542
+   "pathID": 66007
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64482
+    "pathID": 65947
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 46",
-  "_pathid": 64559,
+  "_pathid": 66024,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5732
+   "pathID": 5791
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1013,24 +1013,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64540
+   "pathID": 66005
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64494
+    "pathID": 65959
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 47",
-  "_pathid": 64560,
+  "_pathid": 66025,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5518
+   "pathID": 5575
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1038,24 +1038,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64537
+   "pathID": 66002
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64492
+    "pathID": 65957
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 48",
-  "_pathid": 64561,
+  "_pathid": 66026,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5858
+   "pathID": 5918
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1063,24 +1063,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64538
+   "pathID": 66003
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64491
+    "pathID": 65956
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 49",
-  "_pathid": 64562,
+  "_pathid": 66027,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6123
+   "pathID": 6187
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1088,24 +1088,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64539
+   "pathID": 66004
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64506
+    "pathID": 65971
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 5",
-  "_pathid": 64563,
+  "_pathid": 66028,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5733
+   "pathID": 5792
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1113,24 +1113,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64552
+   "pathID": 66017
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64490
+    "pathID": 65955
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 50",
-  "_pathid": 64564,
+  "_pathid": 66029,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5471
+   "pathID": 5528
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1138,24 +1138,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64536
+   "pathID": 66001
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64511
+    "pathID": 65976
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 51",
-  "_pathid": 64565,
+  "_pathid": 66030,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6123
+   "pathID": 6187
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1163,24 +1163,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64535
+   "pathID": 66000
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64506
+    "pathID": 65971
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 52",
-  "_pathid": 64566,
+  "_pathid": 66031,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5702
+   "pathID": 5761
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1188,24 +1188,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64534
+   "pathID": 65999
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64499
+    "pathID": 65964
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 53",
-  "_pathid": 64567,
+  "_pathid": 66032,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6044
+   "pathID": 6106
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1213,24 +1213,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64532
+   "pathID": 65997
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64508
+    "pathID": 65973
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 54",
-  "_pathid": 64568,
+  "_pathid": 66033,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5518
+   "pathID": 5575
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1238,24 +1238,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64533
+   "pathID": 65998
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64480
+    "pathID": 65945
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 55",
-  "_pathid": 64569,
+  "_pathid": 66034,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6044
+   "pathID": 6106
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1263,24 +1263,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64531
+   "pathID": 65996
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64497
+    "pathID": 65962
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 56",
-  "_pathid": 64570,
+  "_pathid": 66035,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5471
+   "pathID": 5528
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1288,24 +1288,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64529
+   "pathID": 65994
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64484
+    "pathID": 65949
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 57",
-  "_pathid": 64571,
+  "_pathid": 66036,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5702
+   "pathID": 5761
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1313,24 +1313,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64528
+   "pathID": 65993
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64499
+    "pathID": 65964
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 58",
-  "_pathid": 64572,
+  "_pathid": 66037,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5779
+   "pathID": 5839
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1338,24 +1338,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64550
+   "pathID": 66015
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64488
+    "pathID": 65953
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 59",
-  "_pathid": 64573,
+  "_pathid": 66038,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5858
+   "pathID": 5918
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1363,24 +1363,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64526
+   "pathID": 65991
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64491
+    "pathID": 65956
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 6",
-  "_pathid": 64574,
+  "_pathid": 66039,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5518
+   "pathID": 5575
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1388,24 +1388,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64552
+   "pathID": 66017
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64492
+    "pathID": 65957
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 60",
-  "_pathid": 64575,
+  "_pathid": 66040,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6044
+   "pathID": 6106
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1413,24 +1413,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64524
+   "pathID": 65989
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64497
+    "pathID": 65962
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 61",
-  "_pathid": 64576,
+  "_pathid": 66041,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5984
+   "pathID": 6045
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1438,24 +1438,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64525
+   "pathID": 65990
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64496
+    "pathID": 65961
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 62",
-  "_pathid": 64577,
+  "_pathid": 66042,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6044
+   "pathID": 6106
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1463,24 +1463,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64527
+   "pathID": 65992
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64508
+    "pathID": 65973
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 63",
-  "_pathid": 64578,
+  "_pathid": 66043,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5858
+   "pathID": 5918
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1488,24 +1488,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64553
+   "pathID": 66018
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64491
+    "pathID": 65956
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 64",
-  "_pathid": 64579,
+  "_pathid": 66044,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6123
+   "pathID": 6187
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1513,24 +1513,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64554
+   "pathID": 66019
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64518
+    "pathID": 65983
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 65",
-  "_pathid": 64580,
+  "_pathid": 66045,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5844
+   "pathID": 5904
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1538,24 +1538,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64555
+   "pathID": 66020
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64509
+    "pathID": 65974
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 66",
-  "_pathid": 64581,
+  "_pathid": 66046,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5633
+   "pathID": 5692
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1563,24 +1563,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64557
+   "pathID": 66022
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64503
+    "pathID": 65968
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 67",
-  "_pathid": 64582,
+  "_pathid": 66047,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5976
+   "pathID": 6037
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1588,24 +1588,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64558
+   "pathID": 66023
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64483
+    "pathID": 65948
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 68",
-  "_pathid": 64583,
+  "_pathid": 66048,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5518
+   "pathID": 5575
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1613,24 +1613,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64560
+   "pathID": 66025
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64480
+    "pathID": 65945
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 69",
-  "_pathid": 64584,
+  "_pathid": 66049,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6123
+   "pathID": 6187
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1638,24 +1638,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64562
+   "pathID": 66027
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64518
+    "pathID": 65983
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 7",
-  "_pathid": 64585,
+  "_pathid": 66050,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5518
+   "pathID": 5575
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1663,24 +1663,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64530
+   "pathID": 65995
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64492
+    "pathID": 65957
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 70",
-  "_pathid": 64586,
+  "_pathid": 66051,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6123
+   "pathID": 6187
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1688,24 +1688,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64565
+   "pathID": 66030
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64518
+    "pathID": 65983
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 71",
-  "_pathid": 64587,
+  "_pathid": 66052,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5702
+   "pathID": 5761
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1713,24 +1713,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64567
+   "pathID": 66032
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64510
+    "pathID": 65975
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 72",
-  "_pathid": 64588,
+  "_pathid": 66053,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5858
+   "pathID": 5918
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1738,24 +1738,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64569
+   "pathID": 66034
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64491
+    "pathID": 65956
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 73",
-  "_pathid": 64589,
+  "_pathid": 66054,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5874
+   "pathID": 5935
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1763,24 +1763,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64570
+   "pathID": 66035
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64514
+    "pathID": 65979
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 74",
-  "_pathid": 64590,
+  "_pathid": 66055,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6044
+   "pathID": 6106
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1788,24 +1788,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64575
+   "pathID": 66040
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64508
+    "pathID": 65973
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 75",
-  "_pathid": 64591,
+  "_pathid": 66056,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5984
+   "pathID": 6045
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1813,24 +1813,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64576
+   "pathID": 66041
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64507
+    "pathID": 65972
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 76",
-  "_pathid": 64592,
+  "_pathid": 66057,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5874
+   "pathID": 5935
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1838,24 +1838,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64559
+   "pathID": 66024
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64514
+    "pathID": 65979
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 77",
-  "_pathid": 64593,
+  "_pathid": 66058,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6123
+   "pathID": 6187
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1863,24 +1863,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64571
+   "pathID": 66036
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64518
+    "pathID": 65983
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 78",
-  "_pathid": 64594,
+  "_pathid": 66059,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5618
+   "pathID": 5677
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1888,24 +1888,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64566
+   "pathID": 66031
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64517
+    "pathID": 65982
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 79",
-  "_pathid": 64595,
+  "_pathid": 66060,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6006
+   "pathID": 6067
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1913,24 +1913,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64594
+   "pathID": 66059
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64513
+    "pathID": 65978
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 8",
-  "_pathid": 64596,
+  "_pathid": 66061,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5633
+   "pathID": 5692
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1938,24 +1938,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64530
+   "pathID": 65995
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64500
+    "pathID": 65965
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 80",
-  "_pathid": 64597,
+  "_pathid": 66062,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6123
+   "pathID": 6187
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1963,24 +1963,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64595
+   "pathID": 66060
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64518
+    "pathID": 65983
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 81",
-  "_pathid": 64598,
+  "_pathid": 66063,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5858
+   "pathID": 5918
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -1988,24 +1988,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64595
+   "pathID": 66060
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64491
+    "pathID": 65956
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 82",
-  "_pathid": 64599,
+  "_pathid": 66064,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5518
+   "pathID": 5575
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -2013,24 +2013,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64595
+   "pathID": 66060
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64480
+    "pathID": 65945
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 83",
-  "_pathid": 64600,
+  "_pathid": 66065,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6123
+   "pathID": 6187
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -2038,24 +2038,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64589
+   "pathID": 66054
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64518
+    "pathID": 65983
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 84",
-  "_pathid": 64601,
+  "_pathid": 66066,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5858
+   "pathID": 5918
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -2063,24 +2063,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64593
+   "pathID": 66058
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64491
+    "pathID": 65956
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 85",
-  "_pathid": 64602,
+  "_pathid": 66067,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5633
+   "pathID": 5692
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -2088,24 +2088,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64581
+   "pathID": 66046
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64504
+    "pathID": 65969
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill 86",
-  "_pathid": 64603,
+  "_pathid": 66068,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5633
+   "pathID": 5692
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -2113,24 +2113,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64602
+   "pathID": 66067
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64505
+    "pathID": 65970
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 87",
-  "_pathid": 64604,
+  "_pathid": 66069,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5920
+   "pathID": 5981
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -2138,24 +2138,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64584
+   "pathID": 66049
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64515
+    "pathID": 65980
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 88",
-  "_pathid": 64605,
+  "_pathid": 66070,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5920
+   "pathID": 5981
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -2163,24 +2163,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64604
+   "pathID": 66069
   },
   "IsLockedInDemo": true,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64516
+    "pathID": 65981
    }
   ],
   "IsNotable": true
  },
  {
   "_name": "LifeSkill 9",
-  "_pathid": 64606,
+  "_pathid": 66071,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5779
+   "pathID": 5839
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -2188,24 +2188,24 @@
   ],
   "Prerequisite": {
    "fileID": 0,
-   "pathID": 64519
+   "pathID": 65984
   },
   "IsLockedInDemo": false,
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64489
+    "pathID": 65954
    }
   ],
   "IsNotable": false
  },
  {
   "_name": "LifeSkill",
-  "_pathid": 64607,
+  "_pathid": 66072,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5384
+   "pathID": 5441
   },
   "MaxLevel": 1,
   "GoldCosts": [
@@ -2216,7 +2216,7 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64485
+    "pathID": 65950
    }
   ],
   "IsNotable": false

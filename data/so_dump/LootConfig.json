@@ -1,7 +1,7 @@
 [
  {
   "_name": "BetaLootConfig",
-  "_pathid": 5101,
+  "_pathid": 5167,
   "_file": "resources.assets",
   "NormalDropSettings": {
    "PotionChargeDropChance": 0.30000001192092896,
@@ -126,20 +126,20 @@
   },
   "BossMaterial": {
    "fileID": 2,
-   "pathID": 64396
+   "pathID": 65860
   },
   "BossMaterialLevelsPerUnit": 5,
   "TreasureNodeMaterial": {
    "fileID": 2,
-   "pathID": 64397
+   "pathID": 65861
   },
   "TreasureNodeMaterialNightmare": {
    "fileID": 2,
-   "pathID": 64399
+   "pathID": 65863
   },
   "TreasureNodeMaterialInferno": {
    "fileID": 2,
-   "pathID": 64398
+   "pathID": 65862
   },
   "TreasureNodeMaterialChance": 0.0010000000474974513,
   "RuneDrops": {
@@ -161,7 +161,7 @@
   "OfflineTradableDropMultiplier": 4.0,
   "SoloSelfFoundStatus": {
    "fileID": 2,
-   "pathID": 64916
+   "pathID": 66387
   },
   "MinBlackMistDifficulty": 1,
   "MinDivineDifficulty": 2,
@@ -169,7 +169,7 @@
  },
  {
   "_name": "LootConfig",
-  "_pathid": 64608,
+  "_pathid": 66073,
   "_file": "sharedassets0.assets",
   "NormalDropSettings": {
    "PotionChargeDropChance": 0.30000001192092896,
@@ -284,21 +284,21 @@
     {
      "Item": {
       "fileID": 0,
-      "pathID": 64283
+      "pathID": 65740
      },
      "Chance": 0.10000000149011612
     },
     {
      "Item": {
       "fileID": 0,
-      "pathID": 64263
+      "pathID": 65720
      },
      "Chance": 0.0020000000949949026
     },
     {
      "Item": {
       "fileID": 0,
-      "pathID": 64264
+      "pathID": 65721
      },
      "Chance": 0.0013000000035390258
     }
@@ -316,20 +316,20 @@
   },
   "BossMaterial": {
    "fileID": 0,
-   "pathID": 64396
+   "pathID": 65860
   },
   "BossMaterialLevelsPerUnit": 10,
   "TreasureNodeMaterial": {
    "fileID": 0,
-   "pathID": 64397
+   "pathID": 65861
   },
   "TreasureNodeMaterialNightmare": {
    "fileID": 0,
-   "pathID": 64399
+   "pathID": 65863
   },
   "TreasureNodeMaterialInferno": {
    "fileID": 0,
-   "pathID": 64398
+   "pathID": 65862
   },
   "TreasureNodeMaterialChance": 0.0005000000237487257,
   "RuneDrops": {
@@ -351,7 +351,7 @@
   "OfflineTradableDropMultiplier": 4.0,
   "SoloSelfFoundStatus": {
    "fileID": 0,
-   "pathID": 64916
+   "pathID": 66387
   },
   "MinBlackMistDifficulty": 1,
   "MinDivineDifficulty": 2,

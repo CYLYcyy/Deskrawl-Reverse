@@ -1,11 +1,11 @@
 [
  {
   "_name": "HpPotion1",
-  "_pathid": 64376,
+  "_pathid": 65840,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5702
+   "pathID": 5761
   },
   "InstantHealAmount": 25.0,
   "HotMaxHPFraction": 0.30000001192092896,
@@ -14,11 +14,11 @@
  },
  {
   "_name": "HpPotion2",
-  "_pathid": 64377,
+  "_pathid": 65841,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5640
+   "pathID": 5699
   },
   "InstantHealAmount": 75.0,
   "HotMaxHPFraction": 0.30000001192092896,
@@ -27,11 +27,11 @@
  },
  {
   "_name": "HpPotion3",
-  "_pathid": 64378,
+  "_pathid": 65842,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5652
+   "pathID": 5711
   },
   "InstantHealAmount": 150.0,
   "HotMaxHPFraction": 0.3499999940395355,
@@ -40,11 +40,11 @@
  },
  {
   "_name": "HpPotion4",
-  "_pathid": 64379,
+  "_pathid": 65843,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5378
+   "pathID": 5434
   },
   "InstantHealAmount": 300.0,
   "HotMaxHPFraction": 0.3499999940395355,
@@ -53,11 +53,11 @@
  },
  {
   "_name": "HpPotion5",
-  "_pathid": 64380,
+  "_pathid": 65844,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5886
+   "pathID": 5947
   },
   "InstantHealAmount": 600.0,
   "HotMaxHPFraction": 0.4000000059604645,
@@ -66,11 +66,11 @@
  },
  {
   "_name": "HpPotion6",
-  "_pathid": 64381,
+  "_pathid": 65845,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5639
+   "pathID": 5698
   },
   "InstantHealAmount": 1000.0,
   "HotMaxHPFraction": 0.4000000059604645,
@@ -79,11 +79,11 @@
  },
  {
   "_name": "HpPotion7",
-  "_pathid": 64382,
+  "_pathid": 65846,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5812
+   "pathID": 5872
   },
   "InstantHealAmount": 1500.0,
   "HotMaxHPFraction": 0.44999998807907104,
@@ -92,11 +92,11 @@
  },
  {
   "_name": "HpPotion8",
-  "_pathid": 64383,
+  "_pathid": 65847,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5944
+   "pathID": 6005
   },
   "InstantHealAmount": 2000.0,
   "HotMaxHPFraction": 0.44999998807907104,

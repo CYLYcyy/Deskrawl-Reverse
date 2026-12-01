@@ -1,7 +1,7 @@
 [
  {
   "_name": "IncreasePotionCharge1",
-  "_pathid": 5748,
+  "_pathid": 5821,
   "_file": "resources.assets",
   "_class": "LifeSkillEffect_StatModifier",
   "StatModifiers": [
@@ -38,7 +38,7 @@
  },
  {
   "_name": "CapacityNotable",
-  "_pathid": 64480,
+  "_pathid": 65945,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_StatModifier",
   "StatModifiers": [
@@ -75,7 +75,7 @@
  },
  {
   "_name": "DecreaseFishingTime1",
-  "_pathid": 64481,
+  "_pathid": 65946,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_FishingTime",
   "TimeReduction": 0.10000000149011612,
@@ -89,7 +89,7 @@
  },
  {
   "_name": "DecreaseFishingTime2",
-  "_pathid": 64482,
+  "_pathid": 65947,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_FishingTime",
   "TimeReduction": 0.15000000596046448,
@@ -103,7 +103,7 @@
  },
  {
   "_name": "DecreaseFishingTime3",
-  "_pathid": 64483,
+  "_pathid": 65948,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_FishingTime",
   "TimeReduction": 0.25,
@@ -117,7 +117,7 @@
  },
  {
   "_name": "DecreaseReviveCooldown",
-  "_pathid": 64484,
+  "_pathid": 65949,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_ReviveCooldown",
   "SecondsReduced": {
@@ -148,7 +148,7 @@
  },
  {
   "_name": "EnableAutoRecover",
-  "_pathid": 64485,
+  "_pathid": 65950,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_FeatureFlag",
   "Features": [
@@ -157,7 +157,7 @@
  },
  {
   "_name": "EnableAutoRefill",
-  "_pathid": 64486,
+  "_pathid": 65951,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_FeatureFlag",
   "Features": [
@@ -166,7 +166,7 @@
  },
  {
   "_name": "EnableCarriageAutoFillInventory",
-  "_pathid": 64487,
+  "_pathid": 65952,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_FeatureFlag",
   "Features": [
@@ -175,7 +175,7 @@
  },
  {
   "_name": "EnableCarriageAutoSalvage",
-  "_pathid": 64488,
+  "_pathid": 65953,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_FeatureFlag",
   "Features": [
@@ -184,7 +184,7 @@
  },
  {
   "_name": "EnableCarriageAutoSell",
-  "_pathid": 64489,
+  "_pathid": 65954,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_FeatureFlag",
   "Features": [
@@ -193,7 +193,7 @@
  },
  {
   "_name": "EnableOfflineRewards",
-  "_pathid": 64490,
+  "_pathid": 65955,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_FeatureFlag",
   "Features": [
@@ -202,7 +202,7 @@
  },
  {
   "_name": "GoldFindNotable",
-  "_pathid": 64491,
+  "_pathid": 65956,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_StatModifier",
   "StatModifiers": [
@@ -239,7 +239,7 @@
  },
  {
   "_name": "IncreaseCapacity1",
-  "_pathid": 64492,
+  "_pathid": 65957,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_StatModifier",
   "StatModifiers": [
@@ -276,7 +276,7 @@
  },
  {
   "_name": "IncreaseFishingSuccess1",
-  "_pathid": 64493,
+  "_pathid": 65958,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_FishingSuccess",
   "SuccessBonus": 0.25,
@@ -290,7 +290,7 @@
  },
  {
   "_name": "IncreaseFishingSuccess2",
-  "_pathid": 64494,
+  "_pathid": 65959,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_FishingSuccess",
   "SuccessBonus": 0.3499999940395355,
@@ -304,7 +304,7 @@
  },
  {
   "_name": "IncreaseGoldFind1",
-  "_pathid": 64495,
+  "_pathid": 65960,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_StatModifier",
   "StatModifiers": [
@@ -341,7 +341,7 @@
  },
  {
   "_name": "IncreaseMagicFind1",
-  "_pathid": 64496,
+  "_pathid": 65961,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_StatModifier",
   "StatModifiers": [
@@ -378,7 +378,7 @@
  },
  {
   "_name": "IncreaseMaterialFind1",
-  "_pathid": 64497,
+  "_pathid": 65962,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_StatModifier",
   "StatModifiers": [
@@ -415,7 +415,7 @@
  },
  {
   "_name": "IncreaseOfflineCap1",
-  "_pathid": 64498,
+  "_pathid": 65963,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_OfflineTimeCap",
   "HoursAdded": 2.0,
@@ -429,7 +429,7 @@
  },
  {
   "_name": "IncreasePotionFind1",
-  "_pathid": 64499,
+  "_pathid": 65964,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_StatModifier",
   "StatModifiers": [
@@ -466,12 +466,12 @@
  },
  {
   "_name": "IncreaseSoulCap1",
-  "_pathid": 64500,
+  "_pathid": 65965,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_MaterialCarryCap",
   "Material": {
    "fileID": 0,
-   "pathID": 64396
+   "pathID": 65860
   },
   "CapAdded": 100,
   "Token": {
@@ -484,12 +484,12 @@
  },
  {
   "_name": "IncreaseSoulCap2",
-  "_pathid": 64501,
+  "_pathid": 65966,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_MaterialCarryCap",
   "Material": {
    "fileID": 0,
-   "pathID": 64396
+   "pathID": 65860
   },
   "CapAdded": 200,
   "Token": {
@@ -502,12 +502,12 @@
  },
  {
   "_name": "IncreaseSoulCap3",
-  "_pathid": 64502,
+  "_pathid": 65967,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_MaterialCarryCap",
   "Material": {
    "fileID": 0,
-   "pathID": 64396
+   "pathID": 65860
   },
   "CapAdded": 300,
   "Token": {
@@ -520,12 +520,12 @@
  },
  {
   "_name": "IncreaseSoulCap4",
-  "_pathid": 64503,
+  "_pathid": 65968,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_MaterialCarryCap",
   "Material": {
    "fileID": 0,
-   "pathID": 64396
+   "pathID": 65860
   },
   "CapAdded": 400,
   "Token": {
@@ -538,12 +538,12 @@
  },
  {
   "_name": "IncreaseSoulCap5",
-  "_pathid": 64504,
+  "_pathid": 65969,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_MaterialCarryCap",
   "Material": {
    "fileID": 0,
-   "pathID": 64396
+   "pathID": 65860
   },
   "CapAdded": 500,
   "Token": {
@@ -556,12 +556,12 @@
  },
  {
   "_name": "IncreaseSoulCap6",
-  "_pathid": 64505,
+  "_pathid": 65970,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_MaterialCarryCap",
   "Material": {
    "fileID": 0,
-   "pathID": 64396
+   "pathID": 65860
   },
   "CapAdded": 500,
   "Token": {
@@ -574,7 +574,7 @@
  },
  {
   "_name": "IncreaseXPGain1",
-  "_pathid": 64506,
+  "_pathid": 65971,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_StatModifier",
   "StatModifiers": [
@@ -611,7 +611,7 @@
  },
  {
   "_name": "MagicFindNotable",
-  "_pathid": 64507,
+  "_pathid": 65972,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_StatModifier",
   "StatModifiers": [
@@ -648,7 +648,7 @@
  },
  {
   "_name": "MaterialFindNotable",
-  "_pathid": 64508,
+  "_pathid": 65973,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_StatModifier",
   "StatModifiers": [
@@ -685,7 +685,7 @@
  },
  {
   "_name": "OfflineCapNotable",
-  "_pathid": 64509,
+  "_pathid": 65974,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_OfflineTimeCap",
   "HoursAdded": 4.0,
@@ -699,7 +699,7 @@
  },
  {
   "_name": "PotionFindNotable",
-  "_pathid": 64510,
+  "_pathid": 65975,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_StatModifier",
   "StatModifiers": [
@@ -736,7 +736,7 @@
  },
  {
   "_name": "ReviveNotable",
-  "_pathid": 64511,
+  "_pathid": 65976,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_ReviveCooldown",
   "SecondsReduced": {
@@ -767,28 +767,28 @@
  },
  {
   "_name": "UnlockCombatPotionSlot",
-  "_pathid": 64512,
+  "_pathid": 65977,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_UnlockConsumableSlot",
   "Category": 1
  },
  {
   "_name": "UnlockFoodSlot",
-  "_pathid": 64513,
+  "_pathid": 65978,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_UnlockConsumableSlot",
   "Category": 3
  },
  {
   "_name": "UnlockStoragePage",
-  "_pathid": 64514,
+  "_pathid": 65979,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_UnlockStoragePage",
   "Pages": 1
  },
  {
   "_name": "UnlockTalentLoadout2",
-  "_pathid": 64515,
+  "_pathid": 65980,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_FeatureFlag",
   "Features": [
@@ -797,7 +797,7 @@
  },
  {
   "_name": "UnlockTalentLoadout3",
-  "_pathid": 64516,
+  "_pathid": 65981,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_FeatureFlag",
   "Features": [
@@ -806,14 +806,14 @@
  },
  {
   "_name": "UnlockUtilityPotionSlot",
-  "_pathid": 64517,
+  "_pathid": 65982,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_UnlockConsumableSlot",
   "Category": 2
  },
  {
   "_name": "XPGainNotable",
-  "_pathid": 64518,
+  "_pathid": 65983,
   "_file": "sharedassets0.assets",
   "_class": "LifeSkillEffect_StatModifier",
   "StatModifiers": [

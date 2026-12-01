@@ -1,20 +1,20 @@
 [
  {
   "_name": "PotionPlaceholder",
-  "_pathid": 5750,
+  "_pathid": 5823,
   "_file": "resources.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 2,
-     "pathID": 64406
+     "pathID": 65870
     },
     "Amount": 2
    }
   ],
   "OutputItem": {
    "fileID": 2,
-   "pathID": 64270
+   "pathID": 65727
   },
   "OutputQuantity": 1,
   "GoldCost": 0,
@@ -22,13 +22,13 @@
  },
  {
   "_name": "UpgradeRecipeUncommon",
-  "_pathid": 5751,
+  "_pathid": 5824,
   "_file": "resources.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 2,
-     "pathID": 64402
+     "pathID": 65866
     },
     "Amount": 2
    }
@@ -40,20 +40,20 @@
  },
  {
   "_name": "GemUpgradeAmethyst2",
-  "_pathid": 64717,
+  "_pathid": 66184,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64333
+     "pathID": 65797
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64334
+   "pathID": 65798
   },
   "OutputQuantity": 1,
   "GoldCost": 300,
@@ -61,20 +61,20 @@
  },
  {
   "_name": "GemUpgradeAmethyst3",
-  "_pathid": 64718,
+  "_pathid": 66185,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64334
+     "pathID": 65798
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64335
+   "pathID": 65799
   },
   "OutputQuantity": 1,
   "GoldCost": 1300,
@@ -82,20 +82,20 @@
  },
  {
   "_name": "GemUpgradeAmethyst4",
-  "_pathid": 64719,
+  "_pathid": 66186,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64335
+     "pathID": 65799
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64336
+   "pathID": 65800
   },
   "OutputQuantity": 1,
   "GoldCost": 5500,
@@ -103,20 +103,20 @@
  },
  {
   "_name": "GemUpgradeAmethyst5",
-  "_pathid": 64720,
+  "_pathid": 66187,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64336
+     "pathID": 65800
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64337
+   "pathID": 65801
   },
   "OutputQuantity": 1,
   "GoldCost": 23000,
@@ -124,20 +124,20 @@
  },
  {
   "_name": "GemUpgradeAmethyst6",
-  "_pathid": 64721,
+  "_pathid": 66188,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64337
+     "pathID": 65801
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64338
+   "pathID": 65802
   },
   "OutputQuantity": 1,
   "GoldCost": 100000,
@@ -145,20 +145,20 @@
  },
  {
   "_name": "GemUpgradeAmethyst7",
-  "_pathid": 64722,
+  "_pathid": 66189,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64338
+     "pathID": 65802
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64339
+   "pathID": 65803
   },
   "OutputQuantity": 1,
   "GoldCost": 1000000,
@@ -166,20 +166,20 @@
  },
  {
   "_name": "GemUpgradeDiamond2",
-  "_pathid": 64723,
+  "_pathid": 66190,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64340
+     "pathID": 65804
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64341
+   "pathID": 65805
   },
   "OutputQuantity": 1,
   "GoldCost": 300,
@@ -187,20 +187,20 @@
  },
  {
   "_name": "GemUpgradeDiamond3",
-  "_pathid": 64724,
+  "_pathid": 66191,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64341
+     "pathID": 65805
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64342
+   "pathID": 65806
   },
   "OutputQuantity": 1,
   "GoldCost": 1300,
@@ -208,20 +208,20 @@
  },
  {
   "_name": "GemUpgradeDiamond4",
-  "_pathid": 64725,
+  "_pathid": 66192,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64342
+     "pathID": 65806
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64343
+   "pathID": 65807
   },
   "OutputQuantity": 1,
   "GoldCost": 5500,
@@ -229,20 +229,20 @@
  },
  {
   "_name": "GemUpgradeDiamond5",
-  "_pathid": 64726,
+  "_pathid": 66193,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64343
+     "pathID": 65807
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64344
+   "pathID": 65808
   },
   "OutputQuantity": 1,
   "GoldCost": 23000,
@@ -250,20 +250,20 @@
  },
  {
   "_name": "GemUpgradeDiamond6",
-  "_pathid": 64727,
+  "_pathid": 66194,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64344
+     "pathID": 65808
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64345
+   "pathID": 65809
   },
   "OutputQuantity": 1,
   "GoldCost": 100000,
@@ -271,20 +271,20 @@
  },
  {
   "_name": "GemUpgradeDiamond7",
-  "_pathid": 64728,
+  "_pathid": 66195,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64345
+     "pathID": 65809
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64346
+   "pathID": 65810
   },
   "OutputQuantity": 1,
   "GoldCost": 1000000,
@@ -292,20 +292,20 @@
  },
  {
   "_name": "GemUpgradeEmerald2",
-  "_pathid": 64729,
+  "_pathid": 66196,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64347
+     "pathID": 65811
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64348
+   "pathID": 65812
   },
   "OutputQuantity": 1,
   "GoldCost": 300,
@@ -313,20 +313,20 @@
  },
  {
   "_name": "GemUpgradeEmerald3",
-  "_pathid": 64730,
+  "_pathid": 66197,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64348
+     "pathID": 65812
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64349
+   "pathID": 65813
   },
   "OutputQuantity": 1,
   "GoldCost": 1300,
@@ -334,20 +334,20 @@
  },
  {
   "_name": "GemUpgradeEmerald4",
-  "_pathid": 64731,
+  "_pathid": 66198,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64349
+     "pathID": 65813
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64350
+   "pathID": 65814
   },
   "OutputQuantity": 1,
   "GoldCost": 5500,
@@ -355,20 +355,20 @@
  },
  {
   "_name": "GemUpgradeEmerald5",
-  "_pathid": 64732,
+  "_pathid": 66199,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64350
+     "pathID": 65814
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64351
+   "pathID": 65815
   },
   "OutputQuantity": 1,
   "GoldCost": 23000,
@@ -376,20 +376,20 @@
  },
  {
   "_name": "GemUpgradeEmerald6",
-  "_pathid": 64733,
+  "_pathid": 66200,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64351
+     "pathID": 65815
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64352
+   "pathID": 65816
   },
   "OutputQuantity": 1,
   "GoldCost": 100000,
@@ -397,20 +397,20 @@
  },
  {
   "_name": "GemUpgradeEmerald7",
-  "_pathid": 64734,
+  "_pathid": 66201,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64352
+     "pathID": 65816
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64353
+   "pathID": 65817
   },
   "OutputQuantity": 1,
   "GoldCost": 1000000,
@@ -418,20 +418,20 @@
  },
  {
   "_name": "GemUpgradeRuby2",
-  "_pathid": 64735,
+  "_pathid": 66202,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64354
+     "pathID": 65818
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64355
+   "pathID": 65819
   },
   "OutputQuantity": 1,
   "GoldCost": 300,
@@ -439,20 +439,20 @@
  },
  {
   "_name": "GemUpgradeRuby3",
-  "_pathid": 64736,
+  "_pathid": 66203,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64355
+     "pathID": 65819
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64356
+   "pathID": 65820
   },
   "OutputQuantity": 1,
   "GoldCost": 1300,
@@ -460,20 +460,20 @@
  },
  {
   "_name": "GemUpgradeRuby4",
-  "_pathid": 64737,
+  "_pathid": 66204,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64356
+     "pathID": 65820
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64357
+   "pathID": 65821
   },
   "OutputQuantity": 1,
   "GoldCost": 5500,
@@ -481,20 +481,20 @@
  },
  {
   "_name": "GemUpgradeRuby5",
-  "_pathid": 64738,
+  "_pathid": 66205,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64357
+     "pathID": 65821
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64358
+   "pathID": 65822
   },
   "OutputQuantity": 1,
   "GoldCost": 23000,
@@ -502,20 +502,20 @@
  },
  {
   "_name": "GemUpgradeRuby6",
-  "_pathid": 64739,
+  "_pathid": 66206,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64358
+     "pathID": 65822
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64359
+   "pathID": 65823
   },
   "OutputQuantity": 1,
   "GoldCost": 100000,
@@ -523,20 +523,20 @@
  },
  {
   "_name": "GemUpgradeRuby7",
-  "_pathid": 64740,
+  "_pathid": 66207,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64359
+     "pathID": 65823
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64360
+   "pathID": 65824
   },
   "OutputQuantity": 1,
   "GoldCost": 1000000,
@@ -544,20 +544,20 @@
  },
  {
   "_name": "GemUpgradeSapphire2",
-  "_pathid": 64741,
+  "_pathid": 66208,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64361
+     "pathID": 65825
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64362
+   "pathID": 65826
   },
   "OutputQuantity": 1,
   "GoldCost": 300,
@@ -565,20 +565,20 @@
  },
  {
   "_name": "GemUpgradeSapphire3",
-  "_pathid": 64742,
+  "_pathid": 66209,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64362
+     "pathID": 65826
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64363
+   "pathID": 65827
   },
   "OutputQuantity": 1,
   "GoldCost": 1300,
@@ -586,20 +586,20 @@
  },
  {
   "_name": "GemUpgradeSapphire4",
-  "_pathid": 64743,
+  "_pathid": 66210,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64363
+     "pathID": 65827
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64364
+   "pathID": 65828
   },
   "OutputQuantity": 1,
   "GoldCost": 5500,
@@ -607,20 +607,20 @@
  },
  {
   "_name": "GemUpgradeSapphire5",
-  "_pathid": 64744,
+  "_pathid": 66211,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64364
+     "pathID": 65828
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64365
+   "pathID": 65829
   },
   "OutputQuantity": 1,
   "GoldCost": 23000,
@@ -628,20 +628,20 @@
  },
  {
   "_name": "GemUpgradeSapphire6",
-  "_pathid": 64745,
+  "_pathid": 66212,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64365
+     "pathID": 65829
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64366
+   "pathID": 65830
   },
   "OutputQuantity": 1,
   "GoldCost": 100000,
@@ -649,20 +649,20 @@
  },
  {
   "_name": "GemUpgradeSapphire7",
-  "_pathid": 64746,
+  "_pathid": 66213,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64366
+     "pathID": 65830
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64367
+   "pathID": 65831
   },
   "OutputQuantity": 1,
   "GoldCost": 1000000,
@@ -670,20 +670,20 @@
  },
  {
   "_name": "GemUpgradeTopaz2",
-  "_pathid": 64747,
+  "_pathid": 66214,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64368
+     "pathID": 65832
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64369
+   "pathID": 65833
   },
   "OutputQuantity": 1,
   "GoldCost": 300,
@@ -691,20 +691,20 @@
  },
  {
   "_name": "GemUpgradeTopaz3",
-  "_pathid": 64748,
+  "_pathid": 66215,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64369
+     "pathID": 65833
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64370
+   "pathID": 65834
   },
   "OutputQuantity": 1,
   "GoldCost": 1300,
@@ -712,20 +712,20 @@
  },
  {
   "_name": "GemUpgradeTopaz4",
-  "_pathid": 64749,
+  "_pathid": 66216,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64370
+     "pathID": 65834
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64371
+   "pathID": 65835
   },
   "OutputQuantity": 1,
   "GoldCost": 5500,
@@ -733,20 +733,20 @@
  },
  {
   "_name": "GemUpgradeTopaz5",
-  "_pathid": 64750,
+  "_pathid": 66217,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64371
+     "pathID": 65835
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64372
+   "pathID": 65836
   },
   "OutputQuantity": 1,
   "GoldCost": 23000,
@@ -754,20 +754,20 @@
  },
  {
   "_name": "GemUpgradeTopaz6",
-  "_pathid": 64751,
+  "_pathid": 66218,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64372
+     "pathID": 65836
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64373
+   "pathID": 65837
   },
   "OutputQuantity": 1,
   "GoldCost": 100000,
@@ -775,20 +775,20 @@
  },
  {
   "_name": "GemUpgradeTopaz7",
-  "_pathid": 64752,
+  "_pathid": 66219,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64373
+     "pathID": 65837
     },
     "Amount": 10
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64374
+   "pathID": 65838
   },
   "OutputQuantity": 1,
   "GoldCost": 1000000,
@@ -796,27 +796,27 @@
  },
  {
   "_name": "ArmorPotionLv1",
-  "_pathid": 64753,
+  "_pathid": 66220,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64407
+     "pathID": 65871
     },
     "Amount": 6
    },
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64385
+     "pathID": 65849
     },
     "Amount": 2
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64265
+   "pathID": 65722
   },
   "OutputQuantity": 1,
   "GoldCost": 0,
@@ -824,27 +824,27 @@
  },
  {
   "_name": "AttackSpeedPotionLv1",
-  "_pathid": 64754,
+  "_pathid": 66221,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64406
+     "pathID": 65870
     },
     "Amount": 3
    },
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64389
+     "pathID": 65853
     },
     "Amount": 1
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64266
+   "pathID": 65723
   },
   "OutputQuantity": 1,
   "GoldCost": 0,
@@ -852,27 +852,27 @@
  },
  {
   "_name": "AttackSpeedPotionLv2",
-  "_pathid": 64755,
+  "_pathid": 66222,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64408
+     "pathID": 65872
     },
     "Amount": 6
    },
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64389
+     "pathID": 65853
     },
     "Amount": 2
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64267
+   "pathID": 65724
   },
   "OutputQuantity": 1,
   "GoldCost": 0,
@@ -880,27 +880,27 @@
  },
  {
   "_name": "CinderbloodPotionRecipe",
-  "_pathid": 64756,
+  "_pathid": 66223,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64410
+     "pathID": 65874
     },
     "Amount": 6
    },
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64400
+     "pathID": 65864
     },
     "Amount": 2
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64268
+   "pathID": 65725
   },
   "OutputQuantity": 1,
   "GoldCost": 0,
@@ -908,27 +908,27 @@
  },
  {
   "_name": "CrimsonHuntPotionRecipe",
-  "_pathid": 64757,
+  "_pathid": 66224,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64408
+     "pathID": 65872
     },
     "Amount": 6
    },
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64391
+     "pathID": 65855
     },
     "Amount": 2
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64269
+   "pathID": 65726
   },
   "OutputQuantity": 1,
   "GoldCost": 0,
@@ -936,27 +936,27 @@
  },
  {
   "_name": "CritPotionLv1",
-  "_pathid": 64758,
+  "_pathid": 66225,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64406
+     "pathID": 65870
     },
     "Amount": 3
    },
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64387
+     "pathID": 65851
     },
     "Amount": 1
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64270
+   "pathID": 65727
   },
   "OutputQuantity": 1,
   "GoldCost": 0,
@@ -964,27 +964,27 @@
  },
  {
   "_name": "CritPotionLv2",
-  "_pathid": 64759,
+  "_pathid": 66226,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64408
+     "pathID": 65872
     },
     "Amount": 6
    },
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64387
+     "pathID": 65851
     },
     "Amount": 2
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64271
+   "pathID": 65728
   },
   "OutputQuantity": 1,
   "GoldCost": 0,
@@ -992,27 +992,27 @@
  },
  {
   "_name": "DodgePotionLv1",
-  "_pathid": 64760,
+  "_pathid": 66227,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64405
+     "pathID": 65869
     },
     "Amount": 10
    },
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64401
+     "pathID": 65865
     },
     "Amount": 1
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64272
+   "pathID": 65729
   },
   "OutputQuantity": 1,
   "GoldCost": 0,
@@ -1020,20 +1020,20 @@
  },
  {
   "_name": "ExpPotionLv1",
-  "_pathid": 64761,
+  "_pathid": 66228,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64405
+     "pathID": 65869
     },
     "Amount": 15
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64273
+   "pathID": 65730
   },
   "OutputQuantity": 1,
   "GoldCost": 0,
@@ -1041,27 +1041,27 @@
  },
  {
   "_name": "FrostmindPotionRecipe",
-  "_pathid": 64762,
+  "_pathid": 66229,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64406
+     "pathID": 65870
     },
     "Amount": 6
    },
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64395
+     "pathID": 65859
     },
     "Amount": 2
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64274
+   "pathID": 65731
   },
   "OutputQuantity": 1,
   "GoldCost": 0,
@@ -1069,27 +1069,27 @@
  },
  {
   "_name": "GoldPotionLv1",
-  "_pathid": 64763,
+  "_pathid": 66230,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64406
+     "pathID": 65870
     },
     "Amount": 3
    },
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64403
+     "pathID": 65867
     },
     "Amount": 2
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64275
+   "pathID": 65732
   },
   "OutputQuantity": 1,
   "GoldCost": 0,
@@ -1097,20 +1097,20 @@
  },
  {
   "_name": "MovementPotiontLv1",
-  "_pathid": 64764,
+  "_pathid": 66231,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64406
+     "pathID": 65870
     },
     "Amount": 4
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64277
+   "pathID": 65734
   },
   "OutputQuantity": 1,
   "GoldCost": 0,
@@ -1118,27 +1118,27 @@
  },
  {
   "_name": "StormheartPotionRecipe",
-  "_pathid": 64765,
+  "_pathid": 66232,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64409
+     "pathID": 65873
     },
     "Amount": 6
    },
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64390
+     "pathID": 65854
     },
     "Amount": 2
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64280
+   "pathID": 65737
   },
   "OutputQuantity": 1,
   "GoldCost": 0,
@@ -1146,27 +1146,27 @@
  },
  {
   "_name": "WyrmwardPotionRecipe",
-  "_pathid": 64766,
+  "_pathid": 66233,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64407
+     "pathID": 65871
     },
     "Amount": 6
    },
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64386
+     "pathID": 65850
     },
     "Amount": 2
    }
   ],
   "OutputItem": {
    "fileID": 0,
-   "pathID": 64287
+   "pathID": 65747
   },
   "OutputQuantity": 1,
   "GoldCost": 0,
@@ -1174,13 +1174,13 @@
  },
  {
   "_name": "UpgradeRecipeCommon",
-  "_pathid": 64767,
+  "_pathid": 66234,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64402
+     "pathID": 65866
     },
     "Amount": 1
    }
@@ -1192,27 +1192,27 @@
  },
  {
   "_name": "UpgradeRecipeDivine",
-  "_pathid": 64768,
+  "_pathid": 66235,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64402
+     "pathID": 65866
     },
     "Amount": 5
    },
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64403
+     "pathID": 65867
     },
     "Amount": 3
    },
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64404
+     "pathID": 65868
     },
     "Amount": 2
    }
@@ -1224,27 +1224,27 @@
  },
  {
   "_name": "UpgradeRecipeLegendary",
-  "_pathid": 64769,
+  "_pathid": 66236,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64402
+     "pathID": 65866
     },
     "Amount": 3
    },
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64403
+     "pathID": 65867
     },
     "Amount": 2
    },
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64404
+     "pathID": 65868
     },
     "Amount": 1
    }
@@ -1256,20 +1256,20 @@
  },
  {
   "_name": "UpgradeRecipeRare",
-  "_pathid": 64770,
+  "_pathid": 66237,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64402
+     "pathID": 65866
     },
     "Amount": 2
    },
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64403
+     "pathID": 65867
     },
     "Amount": 1
    }
@@ -1281,13 +1281,13 @@
  },
  {
   "_name": "UpgradeRecipeSpecial",
-  "_pathid": 64771,
+  "_pathid": 66238,
   "_file": "sharedassets0.assets",
   "Ingredients": [
    {
     "Item": {
      "fileID": 0,
-     "pathID": 64264
+     "pathID": 65721
     },
     "Amount": 1
    }

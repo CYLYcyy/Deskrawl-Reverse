@@ -1,7 +1,7 @@
 [
  {
   "_name": "Brittle",
-  "_pathid": 5755,
+  "_pathid": 5828,
   "_file": "resources.assets",
   "_managedRefs": {
    "__header__": [
@@ -12,7 +12,7 @@
   },
   "Icon": {
    "fileID": 2,
-   "pathID": 6024
+   "pathID": 6086
   },
   "ShowInTooltipExplanation": true,
   "Stackable": true,
@@ -61,8 +61,626 @@
   "HpOrbMaterial": null
  },
  {
+  "_name": "BasicAttackPotion1",
+  "_pathid": 5829,
+  "_file": "resources.assets",
+  "_managedRefs": {
+   "__header__": [
+    2,
+    1
+   ],
+   "__items__": [
+    {
+     "__hash__": "740044b16869614a",
+     "__type__": "StatModifierBehavior",
+     "__asm__": "Assembly-CSharp",
+     "Modifiers": [
+      {
+       "Stat": 6,
+       "Type": 0,
+       "Value": {
+        "Base": {
+         "__type__": "ObscuredFloat",
+         "hash": -2115551783,
+         "hiddenValue": 1208502051,
+         "cryptoKey": 1995717392,
+         "value": 0.3499999940395355,
+         "__tail__": "00000000000000000000000000000000"
+        },
+        "PerLevel": {
+         "__type__": "ObscuredFloat",
+         "hash": 723851361,
+         "hiddenValue": 1686484979,
+         "cryptoKey": 1689748979,
+         "value": 0.0,
+         "__tail__": "00000000000000000000000000000000"
+        }
+       },
+       "Token": {
+        "Name": "value",
+        "Format": "0%",
+        "Suffix": "",
+        "Highlight": true,
+        "Floor": false
+       }
+      }
+     ],
+     "__end__": 405
+    }
+   ]
+  },
+  "Icon": {
+   "fileID": 0,
+   "pathID": 1044
+  },
+  "ShowInTooltipExplanation": true,
+  "Stackable": false,
+  "MaxStacks": 1,
+  "Duration": {
+   "Base": {
+    "__type__": "ObscuredFloat",
+    "hash": 1810454737,
+    "hiddenValue": 1419502991,
+    "cryptoKey": 483220367,
+    "value": 172800.0,
+    "__tail__": "00000000000000000000000000000000"
+   },
+   "PerLevel": {
+    "__type__": "ObscuredFloat",
+    "hash": 723851361,
+    "hiddenValue": 1438536716,
+    "cryptoKey": 1431617036,
+    "value": 0.0,
+    "__tail__": "00000000000000000000000000000000"
+   }
+  },
+  "DurationToken": {
+   "Name": "",
+   "Format": "0.#",
+   "Suffix": "s",
+   "Highlight": true,
+   "Floor": false
+  },
+  "TickRate": 0.0,
+  "PersistAcrossSessions": true,
+  "Behaviors": [
+   {
+    "__managed_ref_hash__": "740044b16869614a"
+   }
+  ],
+  "ScaleUpTarget": false,
+  "ScalePerStack": 0.20000000298023224,
+  "ScaleLerpTime": 0.25,
+  "AnimatorBool": "",
+  "PersistentVFXPrefab": null,
+  "PersistentVFXAnchor": 1,
+  "ApplyColorTint": false,
+  "TintColor": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "HpOrbMaterial": null
+ },
+ {
+  "_name": "EliteDamagePotion1",
+  "_pathid": 5830,
+  "_file": "resources.assets",
+  "_managedRefs": {
+   "__header__": [
+    2,
+    1
+   ],
+   "__items__": [
+    {
+     "__hash__": "740044b16869614a",
+     "__type__": "StatModifierBehavior",
+     "__asm__": "Assembly-CSharp",
+     "Modifiers": [
+      {
+       "Stat": 32,
+       "Type": 0,
+       "Value": {
+        "Base": {
+         "__type__": "ObscuredFloat",
+         "hash": -2119459477,
+         "hiddenValue": 1225312035,
+         "cryptoKey": 1995717392,
+         "value": 0.699999988079071,
+         "__tail__": "00000000000000000000000000000000"
+        },
+        "PerLevel": {
+         "__type__": "ObscuredFloat",
+         "hash": 723851361,
+         "hiddenValue": 1686484979,
+         "cryptoKey": 1689748979,
+         "value": 0.0,
+         "__tail__": "00000000000000000000000000000000"
+        }
+       },
+       "Token": {
+        "Name": "value",
+        "Format": "0%",
+        "Suffix": "",
+        "Highlight": true,
+        "Floor": false
+       }
+      }
+     ],
+     "__end__": 405
+    }
+   ]
+  },
+  "Icon": {
+   "fileID": 0,
+   "pathID": 1109
+  },
+  "ShowInTooltipExplanation": true,
+  "Stackable": false,
+  "MaxStacks": 1,
+  "Duration": {
+   "Base": {
+    "__type__": "ObscuredFloat",
+    "hash": 1810454737,
+    "hiddenValue": 1419502991,
+    "cryptoKey": 483220367,
+    "value": 172800.0,
+    "__tail__": "00000000000000000000000000000000"
+   },
+   "PerLevel": {
+    "__type__": "ObscuredFloat",
+    "hash": 723851361,
+    "hiddenValue": 1438536716,
+    "cryptoKey": 1431617036,
+    "value": 0.0,
+    "__tail__": "00000000000000000000000000000000"
+   }
+  },
+  "DurationToken": {
+   "Name": "",
+   "Format": "0.#",
+   "Suffix": "s",
+   "Highlight": true,
+   "Floor": false
+  },
+  "TickRate": 0.0,
+  "PersistAcrossSessions": true,
+  "Behaviors": [
+   {
+    "__managed_ref_hash__": "740044b16869614a"
+   }
+  ],
+  "ScaleUpTarget": false,
+  "ScalePerStack": 0.20000000298023224,
+  "ScaleLerpTime": 0.25,
+  "AnimatorBool": "",
+  "PersistentVFXPrefab": null,
+  "PersistentVFXAnchor": 1,
+  "ApplyColorTint": false,
+  "TintColor": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "HpOrbMaterial": null
+ },
+ {
+  "_name": "ExpPotion2",
+  "_pathid": 5831,
+  "_file": "resources.assets",
+  "_managedRefs": {
+   "__header__": [
+    2,
+    1
+   ],
+   "__items__": [
+    {
+     "__hash__": "740044b16869614a",
+     "__type__": "StatModifierBehavior",
+     "__asm__": "Assembly-CSharp",
+     "Modifiers": [
+      {
+       "Stat": 41,
+       "Type": 0,
+       "Value": {
+        "Base": {
+         "__type__": "ObscuredFloat",
+         "hash": 1590307453,
+         "hiddenValue": -1106830555,
+         "cryptoKey": -2133341208,
+         "value": 0.4000000059604645,
+         "__tail__": "00000000000000000000000000000000"
+        },
+        "PerLevel": {
+         "__type__": "ObscuredFloat",
+         "hash": 723851361,
+         "hiddenValue": 1346686618,
+         "cryptoKey": 1355695258,
+         "value": 0.0,
+         "__tail__": "00000000000000000000000000000000"
+        }
+       },
+       "Token": {
+        "Name": "value",
+        "Format": "0%",
+        "Suffix": "",
+        "Highlight": true,
+        "Floor": false
+       }
+      }
+     ],
+     "__end__": 397
+    }
+   ]
+  },
+  "Icon": {
+   "fileID": 0,
+   "pathID": 906
+  },
+  "ShowInTooltipExplanation": true,
+  "Stackable": false,
+  "MaxStacks": 1,
+  "Duration": {
+   "Base": {
+    "__type__": "ObscuredFloat",
+    "hash": 1810454737,
+    "hiddenValue": -1339128231,
+    "cryptoKey": -122753447,
+    "value": 172800.0,
+    "__tail__": "00000000000000000000000000000000"
+   },
+   "PerLevel": {
+    "__type__": "ObscuredFloat",
+    "hash": 723851361,
+    "hiddenValue": 1241240730,
+    "cryptoKey": 1238694810,
+    "value": 0.0,
+    "__tail__": "00000000000000000000000000000000"
+   }
+  },
+  "DurationToken": {
+   "Name": "",
+   "Format": "0.#",
+   "Suffix": "s",
+   "Highlight": true,
+   "Floor": false
+  },
+  "TickRate": 0.0,
+  "PersistAcrossSessions": true,
+  "Behaviors": [
+   {
+    "__managed_ref_hash__": "740044b16869614a"
+   }
+  ],
+  "ScaleUpTarget": false,
+  "ScalePerStack": 0.20000000298023224,
+  "ScaleLerpTime": 0.25,
+  "AnimatorBool": "",
+  "PersistentVFXPrefab": null,
+  "PersistentVFXAnchor": 1,
+  "ApplyColorTint": false,
+  "TintColor": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "HpOrbMaterial": null
+ },
+ {
+  "_name": "GoldPotion2",
+  "_pathid": 5832,
+  "_file": "resources.assets",
+  "_managedRefs": {
+   "__header__": [
+    2,
+    1
+   ],
+   "__items__": [
+    {
+     "__hash__": "740044b16869614a",
+     "__type__": "StatModifierBehavior",
+     "__asm__": "Assembly-CSharp",
+     "Modifiers": [
+      {
+       "Stat": 15,
+       "Type": 0,
+       "Value": {
+        "Base": {
+         "__type__": "ObscuredFloat",
+         "hash": 170189967,
+         "hiddenValue": -1515927181,
+         "cryptoKey": -1698061197,
+         "value": 0.5,
+         "__tail__": "00000000000000000000000000000000"
+        },
+        "PerLevel": {
+         "__type__": "ObscuredFloat",
+         "hash": 723851361,
+         "hiddenValue": 1346686618,
+         "cryptoKey": 1355695258,
+         "value": 0.0,
+         "__tail__": "00000000000000000000000000000000"
+        }
+       },
+       "Token": {
+        "Name": "value",
+        "Format": "0%",
+        "Suffix": "",
+        "Highlight": true,
+        "Floor": false
+       }
+      }
+     ],
+     "__end__": 397
+    }
+   ]
+  },
+  "Icon": {
+   "fileID": 0,
+   "pathID": 1171
+  },
+  "ShowInTooltipExplanation": true,
+  "Stackable": false,
+  "MaxStacks": 1,
+  "Duration": {
+   "Base": {
+    "__type__": "ObscuredFloat",
+    "hash": 1810454737,
+    "hiddenValue": -1065824536,
+    "cryptoKey": -1998145304,
+    "value": 172800.0,
+    "__tail__": "00000000000000000000000000000000"
+   },
+   "PerLevel": {
+    "__type__": "ObscuredFloat",
+    "hash": 723851361,
+    "hiddenValue": 1241240730,
+    "cryptoKey": 1238694810,
+    "value": 0.0,
+    "__tail__": "00000000000000000000000000000000"
+   }
+  },
+  "DurationToken": {
+   "Name": "",
+   "Format": "0.#",
+   "Suffix": "s",
+   "Highlight": true,
+   "Floor": false
+  },
+  "TickRate": 0.0,
+  "PersistAcrossSessions": true,
+  "Behaviors": [
+   {
+    "__managed_ref_hash__": "740044b16869614a"
+   }
+  ],
+  "ScaleUpTarget": false,
+  "ScalePerStack": 0.20000000298023224,
+  "ScaleLerpTime": 0.25,
+  "AnimatorBool": "",
+  "PersistentVFXPrefab": null,
+  "PersistentVFXAnchor": 1,
+  "ApplyColorTint": false,
+  "TintColor": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "HpOrbMaterial": null
+ },
+ {
+  "_name": "MagicFindPotion1",
+  "_pathid": 5833,
+  "_file": "resources.assets",
+  "_managedRefs": {
+   "__header__": [
+    2,
+    1
+   ],
+   "__items__": [
+    {
+     "__hash__": "740044b16869614a",
+     "__type__": "StatModifierBehavior",
+     "__asm__": "Assembly-CSharp",
+     "Modifiers": [
+      {
+       "Stat": 16,
+       "Type": 0,
+       "Value": {
+        "Base": {
+         "__type__": "ObscuredFloat",
+         "hash": 170189967,
+         "hiddenValue": -1077159960,
+         "cryptoKey": -2133341208,
+         "value": 0.5,
+         "__tail__": "00000000000000000000000000000000"
+        },
+        "PerLevel": {
+         "__type__": "ObscuredFloat",
+         "hash": 723851361,
+         "hiddenValue": 1346686618,
+         "cryptoKey": 1355695258,
+         "value": 0.0,
+         "__tail__": "00000000000000000000000000000000"
+        }
+       },
+       "Token": {
+        "Name": "value",
+        "Format": "0%",
+        "Suffix": "",
+        "Highlight": true,
+        "Floor": false
+       }
+      }
+     ],
+     "__end__": 401
+    }
+   ]
+  },
+  "Icon": {
+   "fileID": 0,
+   "pathID": 912
+  },
+  "ShowInTooltipExplanation": true,
+  "Stackable": false,
+  "MaxStacks": 1,
+  "Duration": {
+   "Base": {
+    "__type__": "ObscuredFloat",
+    "hash": 1810454737,
+    "hiddenValue": -1339128231,
+    "cryptoKey": -122753447,
+    "value": 172800.0,
+    "__tail__": "00000000000000000000000000000000"
+   },
+   "PerLevel": {
+    "__type__": "ObscuredFloat",
+    "hash": 723851361,
+    "hiddenValue": 1241240730,
+    "cryptoKey": 1238694810,
+    "value": 0.0,
+    "__tail__": "00000000000000000000000000000000"
+   }
+  },
+  "DurationToken": {
+   "Name": "",
+   "Format": "0.#",
+   "Suffix": "s",
+   "Highlight": true,
+   "Floor": false
+  },
+  "TickRate": 0.0,
+  "PersistAcrossSessions": true,
+  "Behaviors": [
+   {
+    "__managed_ref_hash__": "740044b16869614a"
+   }
+  ],
+  "ScaleUpTarget": false,
+  "ScalePerStack": 0.20000000298023224,
+  "ScaleLerpTime": 0.25,
+  "AnimatorBool": "",
+  "PersistentVFXPrefab": null,
+  "PersistentVFXAnchor": 1,
+  "ApplyColorTint": false,
+  "TintColor": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "HpOrbMaterial": null
+ },
+ {
+  "_name": "StrongAttackPotion1",
+  "_pathid": 5834,
+  "_file": "resources.assets",
+  "_managedRefs": {
+   "__header__": [
+    2,
+    1
+   ],
+   "__items__": [
+    {
+     "__hash__": "740044b16869614a",
+     "__type__": "StatModifierBehavior",
+     "__asm__": "Assembly-CSharp",
+     "Modifiers": [
+      {
+       "Stat": 34,
+       "Type": 0,
+       "Value": {
+        "Base": {
+         "__type__": "ObscuredFloat",
+         "hash": 1627770383,
+         "hiddenValue": 1240971485,
+         "cryptoKey": 1995717392,
+         "value": 0.800000011920929,
+         "__tail__": "00000000000000000000000000000000"
+        },
+        "PerLevel": {
+         "__type__": "ObscuredFloat",
+         "hash": 723851361,
+         "hiddenValue": 1686484979,
+         "cryptoKey": 1689748979,
+         "value": 0.0,
+         "__tail__": "00000000000000000000000000000000"
+        }
+       },
+       "Token": {
+        "Name": "value",
+        "Format": "0%",
+        "Suffix": "",
+        "Highlight": true,
+        "Floor": false
+       }
+      }
+     ],
+     "__end__": 405
+    }
+   ]
+  },
+  "Icon": {
+   "fileID": 0,
+   "pathID": 1264
+  },
+  "ShowInTooltipExplanation": true,
+  "Stackable": false,
+  "MaxStacks": 1,
+  "Duration": {
+   "Base": {
+    "__type__": "ObscuredFloat",
+    "hash": 1810454737,
+    "hiddenValue": 1419502991,
+    "cryptoKey": 483220367,
+    "value": 172800.0,
+    "__tail__": "00000000000000000000000000000000"
+   },
+   "PerLevel": {
+    "__type__": "ObscuredFloat",
+    "hash": 723851361,
+    "hiddenValue": 1438536716,
+    "cryptoKey": 1431617036,
+    "value": 0.0,
+    "__tail__": "00000000000000000000000000000000"
+   }
+  },
+  "DurationToken": {
+   "Name": "",
+   "Format": "0.#",
+   "Suffix": "s",
+   "Highlight": true,
+   "Floor": false
+  },
+  "TickRate": 0.0,
+  "PersistAcrossSessions": true,
+  "Behaviors": [
+   {
+    "__managed_ref_hash__": "740044b16869614a"
+   }
+  ],
+  "ScaleUpTarget": false,
+  "ScalePerStack": 0.20000000298023224,
+  "ScaleLerpTime": 0.25,
+  "AnimatorBool": "",
+  "PersistentVFXPrefab": null,
+  "PersistentVFXAnchor": 1,
+  "ApplyColorTint": false,
+  "TintColor": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "HpOrbMaterial": null
+ },
+ {
   "_name": "CrowAttack",
-  "_pathid": 5756,
+  "_pathid": 5835,
   "_file": "resources.assets",
   "_managedRefs": {
    "__header__": [
@@ -91,7 +709,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 1054
+   "pathID": 1074
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -134,7 +752,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 2671
+   "pathID": 2714
   },
   "PersistentVFXAnchor": 1,
   "ApplyColorTint": false,
@@ -148,7 +766,7 @@
  },
  {
   "_name": "AncientReckoning",
-  "_pathid": 5757,
+  "_pathid": 5836,
   "_file": "resources.assets",
   "_managedRefs": {
    "__header__": [
@@ -195,7 +813,10 @@
     }
    ]
   },
-  "Icon": null,
+  "Icon": {
+   "fileID": 0,
+   "pathID": 894
+  },
   "ShowInTooltipExplanation": true,
   "Stackable": true,
   "MaxStacks": 50,
@@ -248,7 +869,7 @@
  },
  {
   "_name": "DeathMark",
-  "_pathid": 5758,
+  "_pathid": 5837,
   "_file": "resources.assets",
   "_managedRefs": {
    "__header__": [
@@ -274,7 +895,7 @@
   },
   "Icon": {
    "fileID": 2,
-   "pathID": 5737
+   "pathID": 5796
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -317,7 +938,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 2447
+   "pathID": 2488
   },
   "PersistentVFXAnchor": 2,
   "ApplyColorTint": false,
@@ -331,7 +952,7 @@
  },
  {
   "_name": "DivineSword1_HarvestOfSouls",
-  "_pathid": 5759,
+  "_pathid": 5838,
   "_file": "resources.assets",
   "_managedRefs": {
    "__header__": [
@@ -342,7 +963,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 958
+   "pathID": 976
   },
   "ShowInTooltipExplanation": false,
   "Stackable": true,
@@ -392,7 +1013,7 @@
  },
  {
   "_name": "Focus",
-  "_pathid": 5760,
+  "_pathid": 5839,
   "_file": "resources.assets",
   "_managedRefs": {
    "__header__": [
@@ -403,7 +1024,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 1137
+   "pathID": 1158
   },
   "ShowInTooltipExplanation": true,
   "Stackable": true,
@@ -453,7 +1074,7 @@
  },
  {
   "_name": "HunterSetRune3_VenomSlow",
-  "_pathid": 5761,
+  "_pathid": 5840,
   "_file": "resources.assets",
   "_managedRefs": {
    "__header__": [
@@ -531,7 +1152,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 825
+   "pathID": 840
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -585,7 +1206,7 @@
  },
  {
   "_name": "KillingFocus",
-  "_pathid": 5762,
+  "_pathid": 5841,
   "_file": "resources.assets",
   "_managedRefs": {
    "__header__": [
@@ -634,7 +1255,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 936
+   "pathID": 954
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -688,7 +1309,7 @@
  },
  {
   "_name": "LegendaryBelt3",
-  "_pathid": 5763,
+  "_pathid": 5842,
   "_file": "resources.assets",
   "_managedRefs": {
    "__header__": [
@@ -737,7 +1358,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 934
+   "pathID": 952
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -791,7 +1412,7 @@
  },
  {
   "_name": "LegendaryBoots1",
-  "_pathid": 5764,
+  "_pathid": 5843,
   "_file": "resources.assets",
   "_managedRefs": {
    "__header__": [
@@ -840,7 +1461,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 884
+   "pathID": 900
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -894,7 +1515,7 @@
  },
  {
   "_name": "LegendaryChest3",
-  "_pathid": 5765,
+  "_pathid": 5844,
   "_file": "resources.assets",
   "_managedRefs": {
    "__header__": [
@@ -928,16 +1549,16 @@
       "Base": {
        "__type__": "ObscuredFloat",
        "hash": 723851361,
-       "hiddenValue": 1960914180,
-       "cryptoKey": 1949163780,
+       "hiddenValue": 1012562938,
+       "cryptoKey": 1014717178,
        "value": 0.0,
        "__tail__": "00000000000000000000000000000000"
       },
       "PerLevel": {
        "__type__": "ObscuredFloat",
        "hash": 723851361,
-       "hiddenValue": 1883115823,
-       "cryptoKey": 1880178223,
+       "hiddenValue": 1217400876,
+       "cryptoKey": 1209045036,
        "value": 0.0,
        "__tail__": "00000000000000000000000000000000"
       }
@@ -963,7 +1584,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 1158
+   "pathID": 1180
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -1006,7 +1627,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 1504
+   "pathID": 1529
   },
   "PersistentVFXAnchor": 0,
   "ApplyColorTint": false,
@@ -1020,7 +1641,7 @@
  },
  {
   "_name": "LegendaryGloves8Status",
-  "_pathid": 5768,
+  "_pathid": 5847,
   "_file": "resources.assets",
   "_managedRefs": {
    "__header__": [
@@ -1031,7 +1652,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 1092
+   "pathID": 1113
   },
   "ShowInTooltipExplanation": false,
   "Stackable": true,
@@ -1081,7 +1702,7 @@
  },
  {
   "_name": "LegendaryHelm1",
-  "_pathid": 5769,
+  "_pathid": 5848,
   "_file": "resources.assets",
   "_managedRefs": {
    "__header__": [
@@ -1130,7 +1751,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 952
+   "pathID": 970
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -1173,7 +1794,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 2,
-   "pathID": 14453
+   "pathID": 14606
   },
   "PersistentVFXAnchor": 0,
   "ApplyColorTint": false,
@@ -1187,7 +1808,7 @@
  },
  {
   "_name": "LegendaryPants3",
-  "_pathid": 5770,
+  "_pathid": 5849,
   "_file": "resources.assets",
   "_managedRefs": {
    "__header__": [
@@ -1236,7 +1857,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 1157
+   "pathID": 1179
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -1290,7 +1911,7 @@
  },
  {
   "_name": "LegendaryRing2",
-  "_pathid": 5771,
+  "_pathid": 5850,
   "_file": "resources.assets",
   "_managedRefs": {
    "__header__": [
@@ -1339,7 +1960,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 928
+   "pathID": 946
   },
   "ShowInTooltipExplanation": false,
   "Stackable": true,
@@ -1393,7 +2014,7 @@
  },
  {
   "_name": "LegendaryShoulder2",
-  "_pathid": 5772,
+  "_pathid": 5851,
   "_file": "resources.assets",
   "_managedRefs": {
    "__header__": [
@@ -1500,7 +2121,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 883
+   "pathID": 899
   },
   "ShowInTooltipExplanation": false,
   "Stackable": true,
@@ -1554,7 +2175,7 @@
  },
  {
   "_name": "Reckoning",
-  "_pathid": 5773,
+  "_pathid": 5852,
   "_file": "resources.assets",
   "_managedRefs": {
    "__header__": [
@@ -1601,7 +2222,10 @@
     }
    ]
   },
-  "Icon": null,
+  "Icon": {
+   "fileID": 0,
+   "pathID": 894
+  },
   "ShowInTooltipExplanation": true,
   "Stackable": true,
   "MaxStacks": 50,
@@ -1654,7 +2278,7 @@
  },
  {
   "_name": "FrozenLong",
-  "_pathid": 5774,
+  "_pathid": 5853,
   "_file": "resources.assets",
   "_managedRefs": {
    "__header__": [
@@ -1672,7 +2296,7 @@
   },
   "Icon": {
    "fileID": 2,
-   "pathID": 5762
+   "pathID": 5822
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -1715,7 +2339,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 2,
-   "pathID": 6161
+   "pathID": 6227
   },
   "PersistentVFXAnchor": 0,
   "ApplyColorTint": false,
@@ -1729,7 +2353,7 @@
  },
  {
   "_name": "InternalWound",
-  "_pathid": 5775,
+  "_pathid": 5854,
   "_file": "resources.assets",
   "_managedRefs": {
    "__header__": [
@@ -1740,7 +2364,7 @@
   },
   "Icon": {
    "fileID": 2,
-   "pathID": 5823
+   "pathID": 5883
   },
   "ShowInTooltipExplanation": true,
   "Stackable": true,
@@ -1790,7 +2414,7 @@
  },
  {
   "_name": "MonkSetRune5_Effect4Status",
-  "_pathid": 5776,
+  "_pathid": 5855,
   "_file": "resources.assets",
   "_managedRefs": {
    "__header__": [
@@ -1859,7 +2483,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 916
+   "pathID": 934
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -1913,7 +2537,7 @@
  },
  {
   "_name": "MonkSetRune5_Effect6Status",
-  "_pathid": 5777,
+  "_pathid": 5856,
   "_file": "resources.assets",
   "_managedRefs": {
    "__header__": [
@@ -1924,7 +2548,7 @@
   },
   "Icon": {
    "fileID": 2,
-   "pathID": 6069
+   "pathID": 6132
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -1974,7 +2598,7 @@
  },
  {
   "_name": "NumbingCold",
-  "_pathid": 5778,
+  "_pathid": 5857,
   "_file": "resources.assets",
   "_managedRefs": {
    "__header__": [
@@ -2017,7 +2641,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 839
+   "pathID": 854
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -2071,7 +2695,7 @@
  },
  {
   "_name": "MonkTalent12",
-  "_pathid": 5779,
+  "_pathid": 5858,
   "_file": "resources.assets",
   "_managedRefs": {
    "__header__": [
@@ -2120,7 +2744,7 @@
   },
   "Icon": {
    "fileID": 2,
-   "pathID": 5935
+   "pathID": 5996
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -2174,7 +2798,7 @@
  },
  {
   "_name": "WarriorTalent20",
-  "_pathid": 5780,
+  "_pathid": 5859,
   "_file": "resources.assets",
   "_managedRefs": {
    "__header__": [
@@ -2223,7 +2847,7 @@
   },
   "Icon": {
    "fileID": 2,
-   "pathID": 5999
+   "pathID": 6060
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -2277,7 +2901,7 @@
  },
  {
   "_name": "WarriorCrescentMomentum",
-  "_pathid": 5781,
+  "_pathid": 5860,
   "_file": "resources.assets",
   "_managedRefs": {
    "__header__": [
@@ -2355,7 +2979,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 1220
+   "pathID": 1242
   },
   "ShowInTooltipExplanation": true,
   "Stackable": true,
@@ -2409,7 +3033,7 @@
  },
  {
   "_name": "WarriorFractured",
-  "_pathid": 5782,
+  "_pathid": 5861,
   "_file": "resources.assets",
   "_managedRefs": {
    "__header__": [
@@ -2420,7 +3044,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 1195
+   "pathID": 1217
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -2470,7 +3094,7 @@
  },
  {
   "_name": "ArcaneGrip",
-  "_pathid": 64856,
+  "_pathid": 66325,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -2488,7 +3112,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5638
+   "pathID": 5697
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -2531,7 +3155,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 27685
+   "pathID": 28292
   },
   "PersistentVFXAnchor": 1,
   "ApplyColorTint": false,
@@ -2545,7 +3169,7 @@
  },
  {
   "_name": "Bleeding",
-  "_pathid": 64857,
+  "_pathid": 66326,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -2574,7 +3198,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5684
+   "pathID": 5743
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -2628,7 +3252,7 @@
  },
  {
   "_name": "BossTenacity",
-  "_pathid": 64858,
+  "_pathid": 66327,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -2648,7 +3272,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 6062
+   "pathID": 6125
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -2702,7 +3326,7 @@
  },
  {
   "_name": "Burn",
-  "_pathid": 64859,
+  "_pathid": 66328,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -2731,7 +3355,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5522
+   "pathID": 5579
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -2774,7 +3398,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 27384
+   "pathID": 27980
   },
   "PersistentVFXAnchor": 1,
   "ApplyColorTint": false,
@@ -2788,7 +3412,7 @@
  },
  {
   "_name": "ChiWardShield",
-  "_pathid": 64860,
+  "_pathid": 66329,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -2857,7 +3481,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 6085
+   "pathID": 6148
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -2911,7 +3535,7 @@
  },
  {
   "_name": "Chill",
-  "_pathid": 64861,
+  "_pathid": 66330,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -2989,7 +3613,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5643
+   "pathID": 5702
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -3043,7 +3667,7 @@
  },
  {
   "_name": "ArmorPotion1",
-  "_pathid": 64862,
+  "_pathid": 66331,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -3092,7 +3716,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5649
+   "pathID": 5708
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -3146,7 +3770,7 @@
  },
  {
   "_name": "AttackSpeedPotion1",
-  "_pathid": 64863,
+  "_pathid": 66332,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -3176,315 +3800,6 @@
          "hash": 723851361,
          "hiddenValue": 1281178074,
          "cryptoKey": 1278827994,
-         "value": 0.0,
-         "__tail__": "00000000000000000000000000000000"
-        }
-       },
-       "Token": {
-        "Name": "value",
-        "Format": "0%",
-        "Suffix": "",
-        "Highlight": true,
-        "Floor": false
-       }
-      }
-     ],
-     "__end__": 405
-    }
-   ]
-  },
-  "Icon": {
-   "fileID": 0,
-   "pathID": 5883
-  },
-  "ShowInTooltipExplanation": true,
-  "Stackable": false,
-  "MaxStacks": 1,
-  "Duration": {
-   "Base": {
-    "__type__": "ObscuredFloat",
-    "hash": 353678719,
-    "hiddenValue": 946761217,
-    "cryptoKey": 2098163201,
-    "value": 3600.0,
-    "__tail__": "00000000000000000000000000000000"
-   },
-   "PerLevel": {
-    "__type__": "ObscuredFloat",
-    "hash": 723851361,
-    "hiddenValue": 1438536716,
-    "cryptoKey": 1431617036,
-    "value": 0.0,
-    "__tail__": "00000000000000000000000000000000"
-   }
-  },
-  "DurationToken": {
-   "Name": "",
-   "Format": "0.#",
-   "Suffix": "s",
-   "Highlight": true,
-   "Floor": false
-  },
-  "TickRate": 0.0,
-  "PersistAcrossSessions": true,
-  "Behaviors": [
-   {
-    "__managed_ref_hash__": "740044b16869614a"
-   }
-  ],
-  "ScaleUpTarget": false,
-  "ScalePerStack": 0.20000000298023224,
-  "ScaleLerpTime": 0.25,
-  "AnimatorBool": "",
-  "PersistentVFXPrefab": null,
-  "PersistentVFXAnchor": 1,
-  "ApplyColorTint": false,
-  "TintColor": [
-   1.0,
-   1.0,
-   1.0,
-   1.0
-  ],
-  "HpOrbMaterial": null
- },
- {
-  "_name": "AttackSpeedPotion2",
-  "_pathid": 64864,
-  "_file": "sharedassets0.assets",
-  "_managedRefs": {
-   "__header__": [
-    2,
-    1
-   ],
-   "__items__": [
-    {
-     "__hash__": "0140bf09dee71651",
-     "__type__": "StatModifierBehavior",
-     "__asm__": "Assembly-CSharp",
-     "Modifiers": [
-      {
-       "Stat": 6,
-       "Type": 0,
-       "Value": {
-        "Base": {
-         "__type__": "ObscuredFloat",
-         "hash": 1610992765,
-         "hiddenValue": 1904871056,
-         "cryptoKey": 1330267741,
-         "value": 0.20000000298023224,
-         "__tail__": "00000000000000000000000000000000"
-        },
-        "PerLevel": {
-         "__type__": "ObscuredFloat",
-         "hash": 723851361,
-         "hiddenValue": 618628943,
-         "cryptoKey": 612884303,
-         "value": 0.0,
-         "__tail__": "00000000000000000000000000000000"
-        }
-       },
-       "Token": {
-        "Name": "value",
-        "Format": "0%",
-        "Suffix": "",
-        "Highlight": true,
-        "Floor": false
-       }
-      }
-     ],
-     "__end__": 405
-    }
-   ]
-  },
-  "Icon": {
-   "fileID": 0,
-   "pathID": 5896
-  },
-  "ShowInTooltipExplanation": true,
-  "Stackable": false,
-  "MaxStacks": 1,
-  "Duration": {
-   "Base": {
-    "__type__": "ObscuredFloat",
-    "hash": 353678719,
-    "hiddenValue": 875530809,
-    "cryptoKey": 1911238457,
-    "value": 3600.0,
-    "__tail__": "00000000000000000000000000000000"
-   },
-   "PerLevel": {
-    "__type__": "ObscuredFloat",
-    "hash": 723851361,
-    "hiddenValue": -1046431099,
-    "cryptoKey": -1044733819,
-    "value": 0.0,
-    "__tail__": "00000000000000000000000000000000"
-   }
-  },
-  "DurationToken": {
-   "Name": "",
-   "Format": "0.#",
-   "Suffix": "s",
-   "Highlight": true,
-   "Floor": false
-  },
-  "TickRate": 0.0,
-  "PersistAcrossSessions": true,
-  "Behaviors": [
-   {
-    "__managed_ref_hash__": "0140bf09dee71651"
-   }
-  ],
-  "ScaleUpTarget": false,
-  "ScalePerStack": 0.20000000298023224,
-  "ScaleLerpTime": 0.25,
-  "AnimatorBool": "",
-  "PersistentVFXPrefab": null,
-  "PersistentVFXAnchor": 1,
-  "ApplyColorTint": false,
-  "TintColor": [
-   1.0,
-   1.0,
-   1.0,
-   1.0
-  ],
-  "HpOrbMaterial": null
- },
- {
-  "_name": "CinderbloodPotion",
-  "_pathid": 64865,
-  "_file": "sharedassets0.assets",
-  "_managedRefs": {
-   "__header__": [
-    2,
-    1
-   ],
-   "__items__": [
-    {
-     "__hash__": "740044b16869614a",
-     "__type__": "StatModifierBehavior",
-     "__asm__": "Assembly-CSharp",
-     "Modifiers": [
-      {
-       "Stat": 42,
-       "Type": 0,
-       "Value": {
-        "Base": {
-         "__type__": "ObscuredFloat",
-         "hash": -649440399,
-         "hiddenValue": 2077041590,
-         "cryptoKey": 1161450540,
-         "value": 0.15000000596046448,
-         "__tail__": "00000000000000000000000000000000"
-        },
-        "PerLevel": {
-         "__type__": "ObscuredFloat",
-         "hash": 723851361,
-         "hiddenValue": 1708573473,
-         "cryptoKey": 1707333153,
-         "value": 0.0,
-         "__tail__": "00000000000000000000000000000000"
-        }
-       },
-       "Token": {
-        "Name": "value",
-        "Format": "0%",
-        "Suffix": "",
-        "Highlight": true,
-        "Floor": false
-       }
-      }
-     ],
-     "__end__": 405
-    }
-   ]
-  },
-  "Icon": {
-   "fileID": 0,
-   "pathID": 5564
-  },
-  "ShowInTooltipExplanation": true,
-  "Stackable": false,
-  "MaxStacks": 1,
-  "Duration": {
-   "Base": {
-    "__type__": "ObscuredFloat",
-    "hash": 353678719,
-    "hiddenValue": 946761217,
-    "cryptoKey": 2098163201,
-    "value": 3600.0,
-    "__tail__": "00000000000000000000000000000000"
-   },
-   "PerLevel": {
-    "__type__": "ObscuredFloat",
-    "hash": 723851361,
-    "hiddenValue": 1438536716,
-    "cryptoKey": 1431617036,
-    "value": 0.0,
-    "__tail__": "00000000000000000000000000000000"
-   }
-  },
-  "DurationToken": {
-   "Name": "",
-   "Format": "0.#",
-   "Suffix": "s",
-   "Highlight": true,
-   "Floor": false
-  },
-  "TickRate": 0.0,
-  "PersistAcrossSessions": true,
-  "Behaviors": [
-   {
-    "__managed_ref_hash__": "740044b16869614a"
-   }
-  ],
-  "ScaleUpTarget": false,
-  "ScalePerStack": 0.20000000298023224,
-  "ScaleLerpTime": 0.25,
-  "AnimatorBool": "",
-  "PersistentVFXPrefab": null,
-  "PersistentVFXAnchor": 1,
-  "ApplyColorTint": false,
-  "TintColor": [
-   1.0,
-   1.0,
-   1.0,
-   1.0
-  ],
-  "HpOrbMaterial": null
- },
- {
-  "_name": "CrimsonHuntPotion",
-  "_pathid": 64866,
-  "_file": "sharedassets0.assets",
-  "_managedRefs": {
-   "__header__": [
-    2,
-    1
-   ],
-   "__items__": [
-    {
-     "__hash__": "740044b16869614a",
-     "__type__": "StatModifierBehavior",
-     "__asm__": "Assembly-CSharp",
-     "Modifiers": [
-      {
-       "Stat": 32,
-       "Type": 0,
-       "Value": {
-        "Base": {
-         "__type__": "ObscuredFloat",
-         "hash": 1610992765,
-         "hiddenValue": 1698000020,
-         "cryptoKey": 1528887641,
-         "value": 0.20000000298023224,
-         "__tail__": "00000000000000000000000000000000"
-        },
-        "PerLevel": {
-         "__type__": "ObscuredFloat",
-         "hash": 723851361,
-         "hiddenValue": 1708573473,
-         "cryptoKey": 1707333153,
          "value": 0.0,
          "__tail__": "00000000000000000000000000000000"
         }
@@ -3557,8 +3872,317 @@
   "HpOrbMaterial": null
  },
  {
+  "_name": "AttackSpeedPotion2",
+  "_pathid": 66333,
+  "_file": "sharedassets0.assets",
+  "_managedRefs": {
+   "__header__": [
+    2,
+    1
+   ],
+   "__items__": [
+    {
+     "__hash__": "0140bf09dee71651",
+     "__type__": "StatModifierBehavior",
+     "__asm__": "Assembly-CSharp",
+     "Modifiers": [
+      {
+       "Stat": 6,
+       "Type": 0,
+       "Value": {
+        "Base": {
+         "__type__": "ObscuredFloat",
+         "hash": 1610992765,
+         "hiddenValue": 1904871056,
+         "cryptoKey": 1330267741,
+         "value": 0.20000000298023224,
+         "__tail__": "00000000000000000000000000000000"
+        },
+        "PerLevel": {
+         "__type__": "ObscuredFloat",
+         "hash": 723851361,
+         "hiddenValue": 618628943,
+         "cryptoKey": 612884303,
+         "value": 0.0,
+         "__tail__": "00000000000000000000000000000000"
+        }
+       },
+       "Token": {
+        "Name": "value",
+        "Format": "0%",
+        "Suffix": "",
+        "Highlight": true,
+        "Floor": false
+       }
+      }
+     ],
+     "__end__": 405
+    }
+   ]
+  },
+  "Icon": {
+   "fileID": 0,
+   "pathID": 5957
+  },
+  "ShowInTooltipExplanation": true,
+  "Stackable": false,
+  "MaxStacks": 1,
+  "Duration": {
+   "Base": {
+    "__type__": "ObscuredFloat",
+    "hash": 353678719,
+    "hiddenValue": 875530809,
+    "cryptoKey": 1911238457,
+    "value": 3600.0,
+    "__tail__": "00000000000000000000000000000000"
+   },
+   "PerLevel": {
+    "__type__": "ObscuredFloat",
+    "hash": 723851361,
+    "hiddenValue": -1046431099,
+    "cryptoKey": -1044733819,
+    "value": 0.0,
+    "__tail__": "00000000000000000000000000000000"
+   }
+  },
+  "DurationToken": {
+   "Name": "",
+   "Format": "0.#",
+   "Suffix": "s",
+   "Highlight": true,
+   "Floor": false
+  },
+  "TickRate": 0.0,
+  "PersistAcrossSessions": true,
+  "Behaviors": [
+   {
+    "__managed_ref_hash__": "0140bf09dee71651"
+   }
+  ],
+  "ScaleUpTarget": false,
+  "ScalePerStack": 0.20000000298023224,
+  "ScaleLerpTime": 0.25,
+  "AnimatorBool": "",
+  "PersistentVFXPrefab": null,
+  "PersistentVFXAnchor": 1,
+  "ApplyColorTint": false,
+  "TintColor": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "HpOrbMaterial": null
+ },
+ {
+  "_name": "CinderbloodPotion",
+  "_pathid": 66334,
+  "_file": "sharedassets0.assets",
+  "_managedRefs": {
+   "__header__": [
+    2,
+    1
+   ],
+   "__items__": [
+    {
+     "__hash__": "740044b16869614a",
+     "__type__": "StatModifierBehavior",
+     "__asm__": "Assembly-CSharp",
+     "Modifiers": [
+      {
+       "Stat": 42,
+       "Type": 0,
+       "Value": {
+        "Base": {
+         "__type__": "ObscuredFloat",
+         "hash": -649440399,
+         "hiddenValue": 2077041590,
+         "cryptoKey": 1161450540,
+         "value": 0.15000000596046448,
+         "__tail__": "00000000000000000000000000000000"
+        },
+        "PerLevel": {
+         "__type__": "ObscuredFloat",
+         "hash": 723851361,
+         "hiddenValue": 1708573473,
+         "cryptoKey": 1707333153,
+         "value": 0.0,
+         "__tail__": "00000000000000000000000000000000"
+        }
+       },
+       "Token": {
+        "Name": "value",
+        "Format": "0%",
+        "Suffix": "",
+        "Highlight": true,
+        "Floor": false
+       }
+      }
+     ],
+     "__end__": 405
+    }
+   ]
+  },
+  "Icon": {
+   "fileID": 0,
+   "pathID": 5622
+  },
+  "ShowInTooltipExplanation": true,
+  "Stackable": false,
+  "MaxStacks": 1,
+  "Duration": {
+   "Base": {
+    "__type__": "ObscuredFloat",
+    "hash": 353678719,
+    "hiddenValue": 946761217,
+    "cryptoKey": 2098163201,
+    "value": 3600.0,
+    "__tail__": "00000000000000000000000000000000"
+   },
+   "PerLevel": {
+    "__type__": "ObscuredFloat",
+    "hash": 723851361,
+    "hiddenValue": 1438536716,
+    "cryptoKey": 1431617036,
+    "value": 0.0,
+    "__tail__": "00000000000000000000000000000000"
+   }
+  },
+  "DurationToken": {
+   "Name": "",
+   "Format": "0.#",
+   "Suffix": "s",
+   "Highlight": true,
+   "Floor": false
+  },
+  "TickRate": 0.0,
+  "PersistAcrossSessions": true,
+  "Behaviors": [
+   {
+    "__managed_ref_hash__": "740044b16869614a"
+   }
+  ],
+  "ScaleUpTarget": false,
+  "ScalePerStack": 0.20000000298023224,
+  "ScaleLerpTime": 0.25,
+  "AnimatorBool": "",
+  "PersistentVFXPrefab": null,
+  "PersistentVFXAnchor": 1,
+  "ApplyColorTint": false,
+  "TintColor": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "HpOrbMaterial": null
+ },
+ {
+  "_name": "CrimsonHuntPotion",
+  "_pathid": 66335,
+  "_file": "sharedassets0.assets",
+  "_managedRefs": {
+   "__header__": [
+    2,
+    1
+   ],
+   "__items__": [
+    {
+     "__hash__": "740044b16869614a",
+     "__type__": "StatModifierBehavior",
+     "__asm__": "Assembly-CSharp",
+     "Modifiers": [
+      {
+       "Stat": 32,
+       "Type": 0,
+       "Value": {
+        "Base": {
+         "__type__": "ObscuredFloat",
+         "hash": 1610992765,
+         "hiddenValue": 1698000020,
+         "cryptoKey": 1528887641,
+         "value": 0.20000000298023224,
+         "__tail__": "00000000000000000000000000000000"
+        },
+        "PerLevel": {
+         "__type__": "ObscuredFloat",
+         "hash": 723851361,
+         "hiddenValue": 1708573473,
+         "cryptoKey": 1707333153,
+         "value": 0.0,
+         "__tail__": "00000000000000000000000000000000"
+        }
+       },
+       "Token": {
+        "Name": "value",
+        "Format": "0%",
+        "Suffix": "",
+        "Highlight": true,
+        "Floor": false
+       }
+      }
+     ],
+     "__end__": 405
+    }
+   ]
+  },
+  "Icon": {
+   "fileID": 0,
+   "pathID": 6005
+  },
+  "ShowInTooltipExplanation": true,
+  "Stackable": false,
+  "MaxStacks": 1,
+  "Duration": {
+   "Base": {
+    "__type__": "ObscuredFloat",
+    "hash": 353678719,
+    "hiddenValue": 946761217,
+    "cryptoKey": 2098163201,
+    "value": 3600.0,
+    "__tail__": "00000000000000000000000000000000"
+   },
+   "PerLevel": {
+    "__type__": "ObscuredFloat",
+    "hash": 723851361,
+    "hiddenValue": 1438536716,
+    "cryptoKey": 1431617036,
+    "value": 0.0,
+    "__tail__": "00000000000000000000000000000000"
+   }
+  },
+  "DurationToken": {
+   "Name": "",
+   "Format": "0.#",
+   "Suffix": "s",
+   "Highlight": true,
+   "Floor": false
+  },
+  "TickRate": 0.0,
+  "PersistAcrossSessions": true,
+  "Behaviors": [
+   {
+    "__managed_ref_hash__": "740044b16869614a"
+   }
+  ],
+  "ScaleUpTarget": false,
+  "ScalePerStack": 0.20000000298023224,
+  "ScaleLerpTime": 0.25,
+  "AnimatorBool": "",
+  "PersistentVFXPrefab": null,
+  "PersistentVFXAnchor": 1,
+  "ApplyColorTint": false,
+  "TintColor": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "HpOrbMaterial": null
+ },
+ {
   "_name": "CritPotion1",
-  "_pathid": 64867,
+  "_pathid": 66336,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -3607,7 +4231,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 6017
+   "pathID": 6079
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -3661,7 +4285,7 @@
  },
  {
   "_name": "CritPotion2",
-  "_pathid": 64868,
+  "_pathid": 66337,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -3710,7 +4334,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5619
+   "pathID": 5678
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -3764,7 +4388,7 @@
  },
  {
   "_name": "DodgePotion1",
-  "_pathid": 64869,
+  "_pathid": 66338,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -3813,7 +4437,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5424
+   "pathID": 5481
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -3867,7 +4491,7 @@
  },
  {
   "_name": "ExpPotion1",
-  "_pathid": 64870,
+  "_pathid": 66339,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -3916,7 +4540,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5957
+   "pathID": 6018
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -3970,7 +4594,7 @@
  },
  {
   "_name": "FrostmindPotion",
-  "_pathid": 64871,
+  "_pathid": 66340,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -4019,7 +4643,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5440
+   "pathID": 5497
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -4073,7 +4697,7 @@
  },
  {
   "_name": "GoldPotion1",
-  "_pathid": 64872,
+  "_pathid": 66341,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -4122,7 +4746,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 6012
+   "pathID": 6074
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -4176,7 +4800,7 @@
  },
  {
   "_name": "MovementPotion1",
-  "_pathid": 64873,
+  "_pathid": 66342,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -4225,7 +4849,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5396
+   "pathID": 5453
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -4279,7 +4903,7 @@
  },
  {
   "_name": "PotionFish1",
-  "_pathid": 64874,
+  "_pathid": 66343,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -4328,7 +4952,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5553
+   "pathID": 5610
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -4382,7 +5006,7 @@
  },
  {
   "_name": "PotionFish2",
-  "_pathid": 64875,
+  "_pathid": 66344,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -4431,7 +5055,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5690
+   "pathID": 5749
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -4485,7 +5109,7 @@
  },
  {
   "_name": "PotionFish3",
-  "_pathid": 64876,
+  "_pathid": 66345,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -4534,7 +5158,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5562
+   "pathID": 5620
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -4588,7 +5212,7 @@
  },
  {
   "_name": "PotionFish4",
-  "_pathid": 64877,
+  "_pathid": 66346,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -4637,7 +5261,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5512
+   "pathID": 5569
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -4691,7 +5315,7 @@
  },
  {
   "_name": "StormheartPotion",
-  "_pathid": 64878,
+  "_pathid": 66347,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -4740,7 +5364,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5980
+   "pathID": 6041
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -4794,7 +5418,7 @@
  },
  {
   "_name": "WyrmwardPotion",
-  "_pathid": 64879,
+  "_pathid": 66348,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -4843,7 +5467,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5527
+   "pathID": 5584
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -4897,7 +5521,7 @@
  },
  {
   "_name": "Dazed",
-  "_pathid": 64880,
+  "_pathid": 66349,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -4975,7 +5599,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5758
+   "pathID": 5818
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -5018,7 +5642,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 6163
+   "pathID": 6229
   },
   "PersistentVFXAnchor": 2,
   "ApplyColorTint": false,
@@ -5032,7 +5656,7 @@
  },
  {
   "_name": "Dizzy",
-  "_pathid": 64881,
+  "_pathid": 66350,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -5110,7 +5734,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5759
+   "pathID": 5819
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -5153,7 +5777,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 6163
+   "pathID": 6229
   },
   "PersistentVFXAnchor": 2,
   "ApplyColorTint": false,
@@ -5167,7 +5791,7 @@
  },
  {
   "_name": "EnemyAirWarlordScaleUp",
-  "_pathid": 64882,
+  "_pathid": 66351,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -5216,7 +5840,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5517
+   "pathID": 5574
   },
   "ShowInTooltipExplanation": false,
   "Stackable": true,
@@ -5270,7 +5894,7 @@
  },
  {
   "_name": "EnemyBleeding",
-  "_pathid": 64883,
+  "_pathid": 66352,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -5299,7 +5923,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5684
+   "pathID": 5743
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -5351,12 +5975,12 @@
   ],
   "HpOrbMaterial": {
    "fileID": 0,
-   "pathID": 894
+   "pathID": 901
   }
  },
  {
   "_name": "EnemyDefiledWyrmRegen",
-  "_pathid": 64884,
+  "_pathid": 66353,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -5428,7 +6052,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5726
+   "pathID": 5785
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -5471,7 +6095,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 18321
+   "pathID": 18561
   },
   "PersistentVFXAnchor": 1,
   "ApplyColorTint": false,
@@ -5485,7 +6109,7 @@
  },
  {
   "_name": "EnemyDefiledWyrmRegenMythic",
-  "_pathid": 64885,
+  "_pathid": 66354,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -5557,7 +6181,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5726
+   "pathID": 5785
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -5600,7 +6224,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 18321
+   "pathID": 18561
   },
   "PersistentVFXAnchor": 1,
   "ApplyColorTint": false,
@@ -5614,7 +6238,7 @@
  },
  {
   "_name": "EnemyHobgoblinFrenzy",
-  "_pathid": 64886,
+  "_pathid": 66355,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -5663,7 +6287,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5789
+   "pathID": 5849
   },
   "ShowInTooltipExplanation": false,
   "Stackable": true,
@@ -5706,7 +6330,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 14454
+   "pathID": 14607
   },
   "PersistentVFXAnchor": 0,
   "ApplyColorTint": false,
@@ -5720,7 +6344,7 @@
  },
  {
   "_name": "EnemyImmune",
-  "_pathid": 64887,
+  "_pathid": 66356,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -5738,7 +6362,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 6062
+   "pathID": 6125
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -5792,7 +6416,7 @@
  },
  {
   "_name": "EnemyPoison",
-  "_pathid": 64888,
+  "_pathid": 66357,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -5821,7 +6445,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5421
+   "pathID": 5478
   },
   "ShowInTooltipExplanation": true,
   "Stackable": true,
@@ -5873,12 +6497,12 @@
   ],
   "HpOrbMaterial": {
    "fileID": 0,
-   "pathID": 895
+   "pathID": 902
   }
  },
  {
   "_name": "EnemySlow",
-  "_pathid": 64889,
+  "_pathid": 66358,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -5927,7 +6551,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 6081
+   "pathID": 6144
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -5981,7 +6605,7 @@
  },
  {
   "_name": "HunterSetRune2_RapidFireGuard",
-  "_pathid": 64890,
+  "_pathid": 66359,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -6026,7 +6650,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5671
+   "pathID": 5730
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -6069,7 +6693,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 16605
+   "pathID": 16768
   },
   "PersistentVFXAnchor": 1,
   "ApplyColorTint": false,
@@ -6083,7 +6707,7 @@
  },
  {
   "_name": "LegendaryBoots3",
-  "_pathid": 64891,
+  "_pathid": 66360,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -6155,7 +6779,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5929
+   "pathID": 5990
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -6209,7 +6833,7 @@
  },
  {
   "_name": "LegendaryChestArmor5",
-  "_pathid": 64892,
+  "_pathid": 66361,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -6227,7 +6851,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5645
+   "pathID": 5704
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -6281,7 +6905,7 @@
  },
  {
   "_name": "LegendaryGloves2",
-  "_pathid": 64893,
+  "_pathid": 66362,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -6330,7 +6954,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5692
+   "pathID": 5751
   },
   "ShowInTooltipExplanation": false,
   "Stackable": true,
@@ -6384,7 +7008,7 @@
  },
  {
   "_name": "LegendaryNeck1",
-  "_pathid": 64894,
+  "_pathid": 66363,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -6433,7 +7057,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5932
+   "pathID": 5993
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -6487,7 +7111,7 @@
  },
  {
   "_name": "LegendaryPants2",
-  "_pathid": 64895,
+  "_pathid": 66364,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -6532,7 +7156,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5986
+   "pathID": 6047
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -6586,7 +7210,7 @@
  },
  {
   "_name": "Exposed",
-  "_pathid": 64896,
+  "_pathid": 66365,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -6597,7 +7221,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5492
+   "pathID": 5549
   },
   "ShowInTooltipExplanation": true,
   "Stackable": true,
@@ -6647,7 +7271,7 @@
  },
  {
   "_name": "Frozen",
-  "_pathid": 64897,
+  "_pathid": 66366,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -6665,7 +7289,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5762
+   "pathID": 5822
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -6708,7 +7332,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 6161
+   "pathID": 6227
   },
   "PersistentVFXAnchor": 0,
   "ApplyColorTint": false,
@@ -6722,7 +7346,7 @@
  },
  {
   "_name": "HunterPoison",
-  "_pathid": 64898,
+  "_pathid": 66367,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -6751,7 +7375,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5421
+   "pathID": 5478
   },
   "ShowInTooltipExplanation": true,
   "Stackable": true,
@@ -6803,12 +7427,12 @@
   ],
   "HpOrbMaterial": {
    "fileID": 0,
-   "pathID": 895
+   "pathID": 902
   }
  },
  {
   "_name": "HunterSpecial5Status",
-  "_pathid": 64899,
+  "_pathid": 66368,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -6886,7 +7510,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 6145
+   "pathID": 6211
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -6929,7 +7553,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 13551
+   "pathID": 13697
   },
   "PersistentVFXAnchor": 0,
   "ApplyColorTint": false,
@@ -6943,7 +7567,7 @@
  },
  {
   "_name": "IceBlock",
-  "_pathid": 64900,
+  "_pathid": 66369,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -6969,11 +7593,11 @@
      "Radius": 4.0,
      "CastVFXPrefab": {
       "fileID": 0,
-      "pathID": 9662
+      "pathID": 9770
      },
      "CastSFX": {
       "fileID": 0,
-      "pathID": 4932
+      "pathID": 4978
      },
      "CastSFXVolume": [
       1.0,
@@ -6991,7 +7615,7 @@
      "__asm__": "Assembly-CSharp",
      "ImpactVFXPrefab": {
       "fileID": 0,
-      "pathID": 24969
+      "pathID": 25454
      },
      "ImpactSFX": null,
      "ImpactSFXVolume": [
@@ -7026,6 +7650,7 @@
      "SuppressTargetHitVFX": false,
      "DamageType": 2,
      "MoveStutter": 0.0,
+     "SourceHitFraction": 0.0,
      "AttackScalingToken": {
       "Name": "",
       "Format": "0.##",
@@ -7040,19 +7665,26 @@
       "Highlight": true,
       "Floor": false
      },
-     "__end__": 657
+     "SourceHitFractionToken": {
+      "Name": "",
+      "Format": "0%",
+      "Suffix": "",
+      "Highlight": true,
+      "Floor": false
+     },
+     "__end__": 685
     },
     {
      "__hash__": "8a00344b9d69614a",
      "__type__": "StunnedBehavior",
      "__asm__": "Assembly-CSharp",
-     "__end__": 712
+     "__end__": 740
     }
    ]
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5469
+   "pathID": 5526
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -7101,7 +7733,7 @@
   "AnimatorBool": "Frozen",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 6167
+   "pathID": 6233
   },
   "PersistentVFXAnchor": 1,
   "ApplyColorTint": true,
@@ -7115,7 +7747,7 @@
  },
  {
   "_name": "MageFlameAura",
-  "_pathid": 64901,
+  "_pathid": 66370,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -7193,7 +7825,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5476
+   "pathID": 5533
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -7236,7 +7868,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 23550
+   "pathID": 24017
   },
   "PersistentVFXAnchor": 0,
   "ApplyColorTint": false,
@@ -7250,7 +7882,7 @@
  },
  {
   "_name": "MonkBasicAttack2Status",
-  "_pathid": 64902,
+  "_pathid": 66371,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -7299,7 +7931,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5624
+   "pathID": 5683
   },
   "ShowInTooltipExplanation": false,
   "Stackable": true,
@@ -7342,7 +7974,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 23551
+   "pathID": 24018
   },
   "PersistentVFXAnchor": 1,
   "ApplyColorTint": false,
@@ -7356,7 +7988,7 @@
  },
  {
   "_name": "MonkSpecial2Status",
-  "_pathid": 64903,
+  "_pathid": 66372,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -7428,7 +8060,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5529
+   "pathID": 5586
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -7471,7 +8103,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 8336
+   "pathID": 8426
   },
   "PersistentVFXAnchor": 0,
   "ApplyColorTint": false,
@@ -7485,7 +8117,7 @@
  },
  {
   "_name": "MonkSpecial5Status",
-  "_pathid": 64904,
+  "_pathid": 66373,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -7534,7 +8166,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5397
+   "pathID": 5454
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -7577,7 +8209,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 25944
+   "pathID": 26433
   },
   "PersistentVFXAnchor": 0,
   "ApplyColorTint": false,
@@ -7591,7 +8223,7 @@
  },
  {
   "_name": "QuickStun",
-  "_pathid": 64905,
+  "_pathid": 66374,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -7609,7 +8241,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5693
+   "pathID": 5752
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -7652,7 +8284,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 6159
+   "pathID": 6225
   },
   "PersistentVFXAnchor": 2,
   "ApplyColorTint": false,
@@ -7666,7 +8298,7 @@
  },
  {
   "_name": "RageShieldStatus",
-  "_pathid": 64906,
+  "_pathid": 66375,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -7700,16 +8332,16 @@
       "Base": {
        "__type__": "ObscuredFloat",
        "hash": 723851361,
-       "hiddenValue": 1058593702,
-       "cryptoKey": 1071323302,
+       "hiddenValue": 1160852523,
+       "cryptoKey": 1161048363,
        "value": 0.0,
        "__tail__": "00000000000000000000000000000000"
       },
       "PerLevel": {
        "__type__": "ObscuredFloat",
        "hash": 723851361,
-       "hiddenValue": 1259755962,
-       "cryptoKey": 1264129722,
+       "hiddenValue": 1484948376,
+       "cryptoKey": 1485013656,
        "value": 0.0,
        "__tail__": "00000000000000000000000000000000"
       }
@@ -7735,7 +8367,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 6068
+   "pathID": 6131
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -7778,7 +8410,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 8335
+   "pathID": 8425
   },
   "PersistentVFXAnchor": 0,
   "ApplyColorTint": false,
@@ -7791,8 +8423,107 @@
   "HpOrbMaterial": null
  },
  {
+  "_name": "Shatterfrost",
+  "_pathid": 66376,
+  "_file": "sharedassets0.assets",
+  "_managedRefs": {
+   "__header__": [
+    2,
+    1
+   ],
+   "__items__": [
+    {
+     "__hash__": "880064e978fee829",
+     "__type__": "DamageAmplificationBehavior",
+     "__asm__": "Assembly-CSharp",
+     "AmplificationPercent": {
+      "Base": {
+       "__type__": "ObscuredFloat",
+       "hash": 132727037,
+       "hiddenValue": 1179164007,
+       "cryptoKey": 2015184999,
+       "value": 0.25,
+       "__tail__": "00000000000000000000000000000000"
+      },
+      "PerLevel": {
+       "__type__": "ObscuredFloat",
+       "hash": 723851361,
+       "hiddenValue": 1653104884,
+       "cryptoKey": 1650493684,
+       "value": 0.0,
+       "__tail__": "00000000000000000000000000000000"
+      }
+     },
+     "FilterByDamageType": true,
+     "AffectedDamageType": 2,
+     "AmplificationToken": {
+      "Name": "value",
+      "Format": "0%",
+      "Suffix": "",
+      "Highlight": true,
+      "Floor": false
+     },
+     "__end__": 409
+    }
+   ]
+  },
+  "Icon": {
+   "fileID": 0,
+   "pathID": 6086
+  },
+  "ShowInTooltipExplanation": true,
+  "Stackable": false,
+  "MaxStacks": 1,
+  "Duration": {
+   "Base": {
+    "__type__": "ObscuredFloat",
+    "hash": 1807961569,
+    "hiddenValue": 163330037,
+    "cryptoKey": 1232583925,
+    "value": 3.0,
+    "__tail__": "00000000000000000000000000000000"
+   },
+   "PerLevel": {
+    "__type__": "ObscuredFloat",
+    "hash": 723851361,
+    "hiddenValue": 1653104884,
+    "cryptoKey": 1650493684,
+    "value": 0.0,
+    "__tail__": "00000000000000000000000000000000"
+   }
+  },
+  "DurationToken": {
+   "Name": "duration",
+   "Format": "0.#",
+   "Suffix": "s",
+   "Highlight": true,
+   "Floor": false
+  },
+  "TickRate": 0.0,
+  "PersistAcrossSessions": false,
+  "Behaviors": [
+   {
+    "__managed_ref_hash__": "880064e978fee829"
+   }
+  ],
+  "ScaleUpTarget": false,
+  "ScalePerStack": 0.20000000298023224,
+  "ScaleLerpTime": 0.25,
+  "AnimatorBool": "",
+  "PersistentVFXPrefab": null,
+  "PersistentVFXAnchor": 1,
+  "ApplyColorTint": false,
+  "TintColor": [
+   0.37061989307403564,
+   0.7318117022514343,
+   1.0,
+   1.0
+  ],
+  "HpOrbMaterial": null
+ },
+ {
   "_name": "SlaveAirWarlordBuff",
-  "_pathid": 64907,
+  "_pathid": 66377,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -7841,7 +8572,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5517
+   "pathID": 5574
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -7895,7 +8626,7 @@
  },
  {
   "_name": "SlaveCinderLordWrath",
-  "_pathid": 64908,
+  "_pathid": 66378,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -7944,7 +8675,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5669
+   "pathID": 5728
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -7987,7 +8718,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 12311
+   "pathID": 12451
   },
   "PersistentVFXAnchor": 2,
   "ApplyColorTint": false,
@@ -8001,7 +8732,7 @@
  },
  {
   "_name": "SlaveHarpyWind",
-  "_pathid": 64909,
+  "_pathid": 66379,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -8050,7 +8781,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5926
+   "pathID": 5987
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -8104,7 +8835,7 @@
  },
  {
   "_name": "SlaveIceHoundCapacitorShell",
-  "_pathid": 64910,
+  "_pathid": 66380,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -8181,11 +8912,11 @@
      "Radius": 3.5999999046325684,
      "CastVFXPrefab": {
       "fileID": 0,
-      "pathID": 16026
+      "pathID": 16187
      },
      "CastSFX": {
       "fileID": 0,
-      "pathID": 5020
+      "pathID": 5069
      },
      "CastSFXVolume": [
       1.0,
@@ -8213,7 +8944,7 @@
      ],
      "StatusEffect": {
       "fileID": 0,
-      "pathID": 64905
+      "pathID": 66374
      },
      "Chance": {
       "Base": {
@@ -8249,7 +8980,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5645
+   "pathID": 5704
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -8295,7 +9026,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 11481
+   "pathID": 11608
   },
   "PersistentVFXAnchor": 1,
   "ApplyColorTint": false,
@@ -8308,8 +9039,134 @@
   "HpOrbMaterial": null
  },
  {
+  "_name": "SlaveLeviathanAbyssalShield",
+  "_pathid": 66381,
+  "_file": "sharedassets0.assets",
+  "_managedRefs": {
+   "__header__": [
+    2,
+    1
+   ],
+   "__items__": [
+    {
+     "__hash__": "9a00cc5f62106a26",
+     "__type__": "ShieldBehavior",
+     "__asm__": "Assembly-CSharp",
+     "MaxHPPercent": {
+      "Base": {
+       "__type__": "ObscuredFloat",
+       "hash": 1573529835,
+       "hiddenValue": 2137790356,
+       "cryptoKey": 1121689689,
+       "value": 0.10000000149011612,
+       "__tail__": "00000000000000000000000000000000"
+      },
+      "PerLevel": {
+       "__type__": "ObscuredFloat",
+       "hash": 1479264653,
+       "hiddenValue": 1101116609,
+       "cryptoKey": 2107078347,
+       "value": 0.009999999776482582,
+       "__tail__": "00000000000000000000000000000000"
+      }
+     },
+     "MaxManaPercent": {
+      "Base": {
+       "__type__": "ObscuredFloat",
+       "hash": 723851361,
+       "hiddenValue": 1473876177,
+       "cryptoKey": 1469110737,
+       "value": 0.0,
+       "__tail__": "00000000000000000000000000000000"
+      },
+      "PerLevel": {
+       "__type__": "ObscuredFloat",
+       "hash": 723851361,
+       "hiddenValue": 1542103391,
+       "cryptoKey": 1537337951,
+       "value": 0.0,
+       "__tail__": "00000000000000000000000000000000"
+      }
+     },
+     "AddOnReapply": false,
+     "MaxHPPercentToken": {
+      "Name": "shield",
+      "Format": "0%",
+      "Suffix": "",
+      "Highlight": true,
+      "Floor": false
+     },
+     "MaxManaPercentToken": {
+      "Name": "",
+      "Format": "0%",
+      "Suffix": "",
+      "Highlight": true,
+      "Floor": false
+     },
+     "__end__": 489
+    }
+   ]
+  },
+  "Icon": {
+   "fileID": 0,
+   "pathID": 5616
+  },
+  "ShowInTooltipExplanation": false,
+  "Stackable": false,
+  "MaxStacks": 1,
+  "Duration": {
+   "Base": {
+    "__type__": "ObscuredFloat",
+    "hash": 1814396531,
+    "hiddenValue": 392189293,
+    "cryptoKey": 1448435821,
+    "value": 8.0,
+    "__tail__": "00000000000000000000000000000000"
+   },
+   "PerLevel": {
+    "__type__": "ObscuredFloat",
+    "hash": 723851361,
+    "hiddenValue": 1429835308,
+    "cryptoKey": 1435384108,
+    "value": 0.0,
+    "__tail__": "00000000000000000000000000000000"
+   }
+  },
+  "DurationToken": {
+   "Name": "duration",
+   "Format": "0.#",
+   "Suffix": "s",
+   "Highlight": true,
+   "Floor": false
+  },
+  "TickRate": 0.0,
+  "PersistAcrossSessions": false,
+  "Behaviors": [
+   {
+    "__managed_ref_hash__": "9a00cc5f62106a26"
+   }
+  ],
+  "ScaleUpTarget": false,
+  "ScalePerStack": 0.20000000298023224,
+  "ScaleLerpTime": 0.25,
+  "AnimatorBool": "",
+  "PersistentVFXPrefab": {
+   "fileID": 0,
+   "pathID": 8429
+  },
+  "PersistentVFXAnchor": 0,
+  "ApplyColorTint": false,
+  "TintColor": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "HpOrbMaterial": null
+ },
+ {
   "_name": "SlaveManticoraPoison",
-  "_pathid": 64911,
+  "_pathid": 66382,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -8338,7 +9195,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5421
+   "pathID": 5478
   },
   "ShowInTooltipExplanation": true,
   "Stackable": true,
@@ -8390,12 +9247,12 @@
   ],
   "HpOrbMaterial": {
    "fileID": 0,
-   "pathID": 895
+   "pathID": 902
   }
  },
  {
   "_name": "SlavePumpkinHarvestFury",
-  "_pathid": 64912,
+  "_pathid": 66383,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -8473,7 +9330,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5818
+   "pathID": 5878
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -8516,7 +9373,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 27383
+   "pathID": 27979
   },
   "PersistentVFXAnchor": 2,
   "ApplyColorTint": false,
@@ -8530,7 +9387,7 @@
  },
  {
   "_name": "SlaveWaterDragonManaSurge",
-  "_pathid": 64913,
+  "_pathid": 66384,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -8579,7 +9436,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5781
+   "pathID": 5841
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -8622,7 +9479,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 16716
+   "pathID": 16879
   },
   "PersistentVFXAnchor": 0,
   "ApplyColorTint": false,
@@ -8636,7 +9493,7 @@
  },
  {
   "_name": "SlaveWerewolfHowl",
-  "_pathid": 64914,
+  "_pathid": 66385,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -8685,7 +9542,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5427
+   "pathID": 5484
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -8728,7 +9585,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 14453
+   "pathID": 14606
   },
   "PersistentVFXAnchor": 0,
   "ApplyColorTint": false,
@@ -8742,7 +9599,7 @@
  },
  {
   "_name": "SlaveWerewolfHowlH",
-  "_pathid": 64915,
+  "_pathid": 66386,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -8791,7 +9648,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5427
+   "pathID": 5484
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -8834,7 +9691,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 14453
+   "pathID": 14606
   },
   "PersistentVFXAnchor": 0,
   "ApplyColorTint": false,
@@ -8848,7 +9705,7 @@
  },
  {
   "_name": "SoloSelfFound",
-  "_pathid": 64916,
+  "_pathid": 66387,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -8859,7 +9716,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5516
+   "pathID": 5573
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -8909,7 +9766,7 @@
  },
  {
   "_name": "StaticElectricity",
-  "_pathid": 64917,
+  "_pathid": 66388,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -8954,7 +9811,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5962
+   "pathID": 6023
   },
   "ShowInTooltipExplanation": true,
   "Stackable": true,
@@ -8997,7 +9854,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 19194
+   "pathID": 19441
   },
   "PersistentVFXAnchor": 1,
   "ApplyColorTint": false,
@@ -9011,7 +9868,7 @@
  },
  {
   "_name": "Stunned",
-  "_pathid": 64918,
+  "_pathid": 66389,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -9029,7 +9886,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5693
+   "pathID": 5752
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -9072,7 +9929,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 6159
+   "pathID": 6225
   },
   "PersistentVFXAnchor": 2,
   "ApplyColorTint": false,
@@ -9086,7 +9943,7 @@
  },
  {
   "_name": "ArcaneCharge",
-  "_pathid": 64919,
+  "_pathid": 66390,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -9135,7 +9992,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5387
+   "pathID": 5444
   },
   "ShowInTooltipExplanation": true,
   "Stackable": true,
@@ -9189,7 +10046,7 @@
  },
  {
   "_name": "ArcaneCorrosion",
-  "_pathid": 64920,
+  "_pathid": 66391,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -9200,7 +10057,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 6041
+   "pathID": 6103
   },
   "ShowInTooltipExplanation": true,
   "Stackable": true,
@@ -9250,7 +10107,7 @@
  },
  {
   "_name": "MonkGatheredForce",
-  "_pathid": 64921,
+  "_pathid": 66392,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -9261,7 +10118,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5488
+   "pathID": 5545
   },
   "ShowInTooltipExplanation": false,
   "Stackable": true,
@@ -9311,7 +10168,7 @@
  },
  {
   "_name": "MonkIronConstitution",
-  "_pathid": 64922,
+  "_pathid": 66393,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -9356,7 +10213,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5486
+   "pathID": 5543
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -9410,7 +10267,7 @@
  },
  {
   "_name": "MonkSpiritStreamDamageReduction",
-  "_pathid": 64923,
+  "_pathid": 66394,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -9455,7 +10312,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5391
+   "pathID": 5448
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -9509,7 +10366,7 @@
  },
  {
   "_name": "MonkTalent30",
-  "_pathid": 64924,
+  "_pathid": 66395,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -9558,7 +10415,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5926
+   "pathID": 5987
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -9612,7 +10469,7 @@
  },
  {
   "_name": "MonkTalent43",
-  "_pathid": 64925,
+  "_pathid": 66396,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -9661,7 +10518,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 6097
+   "pathID": 6160
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -9715,7 +10572,7 @@
  },
  {
   "_name": "SorcererTalent40",
-  "_pathid": 64926,
+  "_pathid": 66397,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -9764,7 +10621,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5630
+   "pathID": 5689
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -9818,7 +10675,7 @@
  },
  {
   "_name": "WarriorDemoralized",
-  "_pathid": 64927,
+  "_pathid": 66398,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -9861,7 +10718,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5939
+   "pathID": 6000
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -9915,7 +10772,7 @@
  },
  {
   "_name": "WarriorTalent10",
-  "_pathid": 64928,
+  "_pathid": 66399,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -9964,7 +10821,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5694
+   "pathID": 5753
   },
   "ShowInTooltipExplanation": false,
   "Stackable": true,
@@ -10018,7 +10875,7 @@
  },
  {
   "_name": "Vulnerable",
-  "_pathid": 64929,
+  "_pathid": 66400,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -10036,7 +10893,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5961
+   "pathID": 6022
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -10090,7 +10947,7 @@
  },
  {
   "_name": "WarriorBloodlust",
-  "_pathid": 64930,
+  "_pathid": 66401,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -10101,7 +10958,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5905
+   "pathID": 5966
   },
   "ShowInTooltipExplanation": false,
   "Stackable": true,
@@ -10151,7 +11008,7 @@
  },
  {
   "_name": "WarriorBulwark",
-  "_pathid": 64931,
+  "_pathid": 66402,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -10229,7 +11086,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 6053
+   "pathID": 6116
   },
   "ShowInTooltipExplanation": true,
   "Stackable": true,
@@ -10283,7 +11140,7 @@
  },
  {
   "_name": "WarriorChargedReady",
-  "_pathid": 64932,
+  "_pathid": 66403,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -10332,7 +11189,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 6051
+   "pathID": 6114
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -10386,7 +11243,7 @@
  },
  {
   "_name": "WarriorChargedStacks",
-  "_pathid": 64933,
+  "_pathid": 66404,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -10397,7 +11254,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 6051
+   "pathID": 6114
   },
   "ShowInTooltipExplanation": false,
   "Stackable": true,
@@ -10447,7 +11304,7 @@
  },
  {
   "_name": "WarriorInnerFurnace",
-  "_pathid": 64934,
+  "_pathid": 66405,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -10497,7 +11354,24 @@
      "__type__": "AbilityTagDamageMultiplierBehavior",
      "__asm__": "Assembly-CSharp",
      "Tag": 1,
-     "DamageBonus": 0.30000001192092896,
+     "DamageBonus": {
+      "Base": {
+       "__type__": "ObscuredFloat",
+       "hash": -628755087,
+       "hiddenValue": 1815136245,
+       "cryptoKey": 1381935471,
+       "value": 0.30000001192092896,
+       "__tail__": "00000000000000000000000000000000"
+      },
+      "PerLevel": {
+       "__type__": "ObscuredFloat",
+       "hash": 723851361,
+       "hiddenValue": 1026186036,
+       "cryptoKey": 1029384756,
+       "value": 0.0,
+       "__tail__": "00000000000000000000000000000000"
+      }
+     },
      "DamageBonusToken": {
       "Name": "damage",
       "Format": "0%",
@@ -10505,13 +11379,13 @@
       "Highlight": true,
       "Floor": false
      },
-     "__end__": 533
+     "__end__": 585
     }
    ]
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 6139
+   "pathID": 6205
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -10568,7 +11442,7 @@
  },
  {
   "_name": "WarriorIronThorn",
-  "_pathid": 64935,
+  "_pathid": 66406,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -10626,12 +11500,12 @@
      "Radius": 2.0,
      "PulseVFXPrefab": {
       "fileID": 0,
-      "pathID": 14031
+      "pathID": 14184
      },
      "PulseVFXLifetime": 1.0,
      "PulseSFX": {
       "fileID": 0,
-      "pathID": 5094
+      "pathID": 5146
      },
      "PulseSFXVolume": [
       1.0,
@@ -10650,7 +11524,7 @@
      "ImpactVFXPrefab": null,
      "ImpactSFX": {
       "fileID": 0,
-      "pathID": 5158
+      "pathID": 5210
      },
      "ImpactSFXVolume": [
       1.0,
@@ -10685,7 +11559,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5885
+   "pathID": 5946
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -10731,7 +11605,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 14033
+   "pathID": 14186
   },
   "PersistentVFXAnchor": 0,
   "ApplyColorTint": false,
@@ -10745,7 +11619,7 @@
  },
  {
   "_name": "WarriorIronward",
-  "_pathid": 64936,
+  "_pathid": 66407,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -10779,16 +11653,16 @@
       "Base": {
        "__type__": "ObscuredFloat",
        "hash": 723851361,
-       "hiddenValue": 1409341833,
-       "cryptoKey": 1423507593,
+       "hiddenValue": 1725351439,
+       "cryptoKey": 1724306959,
        "value": 0.0,
        "__tail__": "00000000000000000000000000000000"
       },
       "PerLevel": {
        "__type__": "ObscuredFloat",
        "hash": 723851361,
-       "hiddenValue": 1358797606,
-       "cryptoKey": 1352400166,
+       "hiddenValue": 1602940023,
+       "cryptoKey": 1609337463,
        "value": 0.0,
        "__tail__": "00000000000000000000000000000000"
       }
@@ -10814,7 +11688,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5645
+   "pathID": 5704
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -10868,12 +11742,12 @@
  },
  {
   "_name": "WarriorMoltenMight",
-  "_pathid": 64937,
+  "_pathid": 66408,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
     2,
-    1
+    2
    ],
    "__items__": [
     {
@@ -10881,35 +11755,6 @@
      "__type__": "StatModifierBehavior",
      "__asm__": "Assembly-CSharp",
      "Modifiers": [
-      {
-       "Stat": 34,
-       "Type": 0,
-       "Value": {
-        "Base": {
-         "__type__": "ObscuredFloat",
-         "hash": 132727037,
-         "hiddenValue": 1179164007,
-         "cryptoKey": 2015184999,
-         "value": 0.25,
-         "__tail__": "00000000000000000000000000000000"
-        },
-        "PerLevel": {
-         "__type__": "ObscuredFloat",
-         "hash": 536418157,
-         "hiddenValue": 980361702,
-         "cryptoKey": 114601321,
-         "value": 0.029999999329447746,
-         "__tail__": "00000000000000000000000000000000"
-        }
-       },
-       "Token": {
-        "Name": "damage",
-        "Format": "0%",
-        "Suffix": "",
-        "Highlight": true,
-        "Floor": false
-       }
-      },
       {
        "Stat": 37,
        "Type": 0,
@@ -10924,10 +11769,10 @@
         },
         "PerLevel": {
          "__type__": "ObscuredFloat",
-         "hash": 557103469,
-         "hiddenValue": 1406500246,
+         "hash": 723851361,
+         "hiddenValue": 1863780377,
          "cryptoKey": 1862801177,
-         "value": 0.014999999664723873,
+         "value": 0.0,
          "__tail__": "00000000000000000000000000000000"
         }
        },
@@ -10940,13 +11785,45 @@
        }
       }
      ],
-     "__end__": 517
+     "__end__": 429
+    },
+    {
+     "__hash__": "042a0621697adc4d",
+     "__type__": "AbilityTagDamageMultiplierBehavior",
+     "__asm__": "Assembly-CSharp",
+     "Tag": 1,
+     "DamageBonus": {
+      "Base": {
+       "__type__": "ObscuredFloat",
+       "hash": 132727037,
+       "hiddenValue": 1621327391,
+       "cryptoKey": 1593746207,
+       "value": 0.25,
+       "__tail__": "00000000000000000000000000000000"
+      },
+      "PerLevel": {
+       "__type__": "ObscuredFloat",
+       "hash": -90248545,
+       "hiddenValue": 1380615015,
+       "cryptoKey": 1874620395,
+       "value": 0.046666666865348816,
+       "__tail__": "00000000000000000000000000000000"
+      }
+     },
+     "DamageBonusToken": {
+      "Name": "more",
+      "Format": "0%",
+      "Suffix": "",
+      "Highlight": true,
+      "Floor": false
+     },
+     "__end__": 589
     }
    ]
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 6139
+   "pathID": 6205
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -10962,10 +11839,10 @@
    },
    "PerLevel": {
     "__type__": "ObscuredFloat",
-    "hash": -628755087,
-    "hiddenValue": 1236161559,
+    "hash": 723851361,
+    "hiddenValue": 2000145805,
     "cryptoKey": 2009937805,
-    "value": 0.30000001192092896,
+    "value": 0.0,
     "__tail__": "00000000000000000000000000000000"
    }
   },
@@ -10981,6 +11858,9 @@
   "Behaviors": [
    {
     "__managed_ref_hash__": "012a0621697adc4d"
+   },
+   {
+    "__managed_ref_hash__": "042a0621697adc4d"
    }
   ],
   "ScaleUpTarget": false,
@@ -10989,7 +11869,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 14032
+   "pathID": 14185
   },
   "PersistentVFXAnchor": 0,
   "ApplyColorTint": false,
@@ -11003,7 +11883,7 @@
  },
  {
   "_name": "WarriorRageShout",
-  "_pathid": 64938,
+  "_pathid": 66409,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -11052,7 +11932,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5770
+   "pathID": 5830
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -11095,7 +11975,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 23551
+   "pathID": 24018
   },
   "PersistentVFXAnchor": 1,
   "ApplyColorTint": false,
@@ -11108,8 +11988,8 @@
   "HpOrbMaterial": null
  },
  {
-  "_name": "WorldBossPumpkinDialogue",
-  "_pathid": 64939,
+  "_name": "WorldBossLeviathanDialogue",
+  "_pathid": 66410,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -11121,21 +12001,21 @@
      "__hash__": "c800c4c7678c1209",
      "__type__": "ImmuneBehavior",
      "__asm__": "Assembly-CSharp",
-     "__end__": 324
+     "__end__": 328
     },
     {
      "__hash__": "c900c4c7678c1209",
      "__type__": "DialogueBehavior",
      "__asm__": "Assembly-CSharp",
      "StartDelay": 3.5,
-     "DialogueKey": "Dialogue.WorldBossPumpkin",
-     "__end__": 412
+     "DialogueKey": "Dialogue.WorldBossLeviathan",
+     "__end__": 416
     }
    ]
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5818
+   "pathID": 5431
   },
   "ShowInTooltipExplanation": false,
   "Stackable": false,
@@ -11181,7 +12061,546 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 23551
+   "pathID": 24018
+  },
+  "PersistentVFXAnchor": 1,
+  "ApplyColorTint": false,
+  "TintColor": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "HpOrbMaterial": null
+ },
+ {
+  "_name": "WorldBossLeviathanRoar",
+  "_pathid": 66411,
+  "_file": "sharedassets0.assets",
+  "_managedRefs": {
+   "__header__": [
+    2,
+    1
+   ],
+   "__items__": [
+    {
+     "__hash__": "51015c5f8377ac12",
+     "__type__": "StatModifierBehavior",
+     "__asm__": "Assembly-CSharp",
+     "Modifiers": [
+      {
+       "Stat": 6,
+       "Type": 0,
+       "Value": {
+        "Base": {
+         "__type__": "ObscuredFloat",
+         "hash": -628755087,
+         "hiddenValue": 1236260916,
+         "cryptoKey": 2000762542,
+         "value": 0.30000001192092896,
+         "__tail__": "00000000000000000000000000000000"
+        },
+        "PerLevel": {
+         "__type__": "ObscuredFloat",
+         "hash": 723851361,
+         "hiddenValue": 1106544315,
+         "cryptoKey": 1099363515,
+         "value": 0.0,
+         "__tail__": "00000000000000000000000000000000"
+        }
+       },
+       "Token": {
+        "Name": "attackSpeed",
+        "Format": "0%;0%",
+        "Suffix": "",
+        "Highlight": true,
+        "Floor": false
+       }
+      }
+     ],
+     "__end__": 425
+    }
+   ]
+  },
+  "Icon": {
+   "fileID": 0,
+   "pathID": 5632
+  },
+  "ShowInTooltipExplanation": true,
+  "Stackable": false,
+  "MaxStacks": 1,
+  "Duration": {
+   "Base": {
+    "__type__": "ObscuredFloat",
+    "hash": 1787276257,
+    "hiddenValue": 2078111824,
+    "cryptoKey": 1001971024,
+    "value": 6.0,
+    "__tail__": "00000000000000000000000000000000"
+   },
+   "PerLevel": {
+    "__type__": "ObscuredFloat",
+    "hash": 723851361,
+    "hiddenValue": 1390735062,
+    "cryptoKey": 1391387862,
+    "value": 0.0,
+    "__tail__": "00000000000000000000000000000000"
+   }
+  },
+  "DurationToken": {
+   "Name": "duration",
+   "Format": "0.#",
+   "Suffix": "s",
+   "Highlight": true,
+   "Floor": false
+  },
+  "TickRate": 0.0,
+  "PersistAcrossSessions": false,
+  "Behaviors": [
+   {
+    "__managed_ref_hash__": "51015c5f8377ac12"
+   }
+  ],
+  "ScaleUpTarget": false,
+  "ScalePerStack": 0.20000000298023224,
+  "ScaleLerpTime": 0.25,
+  "AnimatorBool": "",
+  "PersistentVFXPrefab": null,
+  "PersistentVFXAnchor": 1,
+  "ApplyColorTint": true,
+  "TintColor": [
+   0.41999998688697815,
+   0.3199999928474426,
+   0.949999988079071,
+   1.0
+  ],
+  "HpOrbMaterial": null
+ },
+ {
+  "_name": "WorldBossLeviathanShield",
+  "_pathid": 66412,
+  "_file": "sharedassets0.assets",
+  "_managedRefs": {
+   "__header__": [
+    2,
+    1
+   ],
+   "__items__": [
+    {
+     "__hash__": "9a00cc5f62106a26",
+     "__type__": "ShieldBehavior",
+     "__asm__": "Assembly-CSharp",
+     "MaxHPPercent": {
+      "Base": {
+       "__type__": "ObscuredFloat",
+       "hash": 1594215147,
+       "hiddenValue": 1943528641,
+       "cryptoKey": 1319639820,
+       "value": 0.05000000074505806,
+       "__tail__": "00000000000000000000000000000000"
+      },
+      "PerLevel": {
+       "__type__": "ObscuredFloat",
+       "hash": 723851361,
+       "hiddenValue": 1368584557,
+       "cryptoKey": 1374786157,
+       "value": 0.0,
+       "__tail__": "00000000000000000000000000000000"
+      }
+     },
+     "MaxManaPercent": {
+      "Base": {
+       "__type__": "ObscuredFloat",
+       "hash": 723851361,
+       "hiddenValue": 1473876177,
+       "cryptoKey": 1469110737,
+       "value": 0.0,
+       "__tail__": "00000000000000000000000000000000"
+      },
+      "PerLevel": {
+       "__type__": "ObscuredFloat",
+       "hash": 723851361,
+       "hiddenValue": 1542103391,
+       "cryptoKey": 1537337951,
+       "value": 0.0,
+       "__tail__": "00000000000000000000000000000000"
+      }
+     },
+     "AddOnReapply": false,
+     "MaxHPPercentToken": {
+      "Name": "shield",
+      "Format": "0%",
+      "Suffix": "",
+      "Highlight": true,
+      "Floor": false
+     },
+     "MaxManaPercentToken": {
+      "Name": "",
+      "Format": "0%",
+      "Suffix": "",
+      "Highlight": true,
+      "Floor": false
+     },
+     "__end__": 485
+    }
+   ]
+  },
+  "Icon": {
+   "fileID": 0,
+   "pathID": 5616
+  },
+  "ShowInTooltipExplanation": false,
+  "Stackable": false,
+  "MaxStacks": 1,
+  "Duration": {
+   "Base": {
+    "__type__": "ObscuredFloat",
+    "hash": 1814396531,
+    "hiddenValue": 392189293,
+    "cryptoKey": 1448435821,
+    "value": 8.0,
+    "__tail__": "00000000000000000000000000000000"
+   },
+   "PerLevel": {
+    "__type__": "ObscuredFloat",
+    "hash": 723851361,
+    "hiddenValue": 1429835308,
+    "cryptoKey": 1435384108,
+    "value": 0.0,
+    "__tail__": "00000000000000000000000000000000"
+   }
+  },
+  "DurationToken": {
+   "Name": "duration",
+   "Format": "0.#",
+   "Suffix": "s",
+   "Highlight": true,
+   "Floor": false
+  },
+  "TickRate": 0.0,
+  "PersistAcrossSessions": false,
+  "Behaviors": [
+   {
+    "__managed_ref_hash__": "9a00cc5f62106a26"
+   }
+  ],
+  "ScaleUpTarget": false,
+  "ScalePerStack": 0.20000000298023224,
+  "ScaleLerpTime": 0.25,
+  "AnimatorBool": "",
+  "PersistentVFXPrefab": {
+   "fileID": 0,
+   "pathID": 8428
+  },
+  "PersistentVFXAnchor": 0,
+  "ApplyColorTint": false,
+  "TintColor": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "HpOrbMaterial": null
+ },
+ {
+  "_name": "WorldBossLeviathanShield2",
+  "_pathid": 66413,
+  "_file": "sharedassets0.assets",
+  "_managedRefs": {
+   "__header__": [
+    2,
+    3
+   ],
+   "__items__": [
+    {
+     "__hash__": "9a00cc5f62106a26",
+     "__type__": "ShieldBehavior",
+     "__asm__": "Assembly-CSharp",
+     "MaxHPPercent": {
+      "Base": {
+       "__type__": "ObscuredFloat",
+       "hash": 1594215147,
+       "hiddenValue": 2015329218,
+       "cryptoKey": 1161286415,
+       "value": 0.05000000074505806,
+       "__tail__": "00000000000000000000000000000000"
+      },
+      "PerLevel": {
+       "__type__": "ObscuredFloat",
+       "hash": 723851361,
+       "hiddenValue": 1841153438,
+       "cryptoKey": 1841675678,
+       "value": 0.0,
+       "__tail__": "00000000000000000000000000000000"
+      }
+     },
+     "MaxManaPercent": {
+      "Base": {
+       "__type__": "ObscuredFloat",
+       "hash": 723851361,
+       "hiddenValue": 1606659223,
+       "cryptoKey": 1605157783,
+       "value": 0.0,
+       "__tail__": "00000000000000000000000000000000"
+      },
+      "PerLevel": {
+       "__type__": "ObscuredFloat",
+       "hash": 723851361,
+       "hiddenValue": 1771327965,
+       "cryptoKey": 1766954205,
+       "value": 0.0,
+       "__tail__": "00000000000000000000000000000000"
+      }
+     },
+     "AddOnReapply": false,
+     "MaxHPPercentToken": {
+      "Name": "shield",
+      "Format": "0%",
+      "Suffix": "",
+      "Highlight": true,
+      "Floor": false
+     },
+     "MaxManaPercentToken": {
+      "Name": "",
+      "Format": "0%",
+      "Suffix": "",
+      "Highlight": true,
+      "Floor": false
+     },
+     "__end__": 497
+    },
+    {
+     "__hash__": "c500602b88993d49",
+     "__type__": "PeriodicAreaEffectBehavior",
+     "__asm__": "Assembly-CSharp",
+     "Effects": [
+      {
+       "__managed_ref_hash__": "c700602b88993d49"
+      }
+     ],
+     "InheritSourceAbilityDamage": false,
+     "Radius": 4.5,
+     "PulseVFXPrefab": {
+      "fileID": 0,
+      "pathID": 21735
+     },
+     "PulseVFXLifetime": 1.5,
+     "PulseSFX": {
+      "fileID": 0,
+      "pathID": 5093
+     },
+     "PulseSFXVolume": [
+      1.0,
+      1.0
+     ],
+     "PulseSFXPitch": [
+      1.0,
+      1.0
+     ],
+     "__end__": 628
+    },
+    {
+     "__hash__": "c700602b88993d49",
+     "__type__": "DamageEffect",
+     "__asm__": "Assembly-CSharp",
+     "ImpactVFXPrefab": null,
+     "ImpactSFX": {
+      "fileID": 0,
+      "pathID": 5195
+     },
+     "ImpactSFXVolume": [
+      1.0,
+      1.0
+     ],
+     "ImpactSFXPitch": [
+      1.0,
+      1.0
+     ],
+     "BaseDamage": 0,
+     "AttackScaling": {
+      "Base": {
+       "__type__": "ObscuredFloat",
+       "hash": 1797618913,
+       "hiddenValue": 874776897,
+       "cryptoKey": 1946756161,
+       "value": 2.0,
+       "__tail__": "00000000000000000000000000000000"
+      },
+      "PerLevel": {
+       "__type__": "ObscuredFloat",
+       "hash": 723851361,
+       "hiddenValue": 1384189032,
+       "cryptoKey": 1376551272,
+       "value": 0.0,
+       "__tail__": "00000000000000000000000000000000"
+      }
+     },
+     "CanCrit": true,
+     "IsDirect": true,
+     "SuppressTargetHitVFX": false,
+     "DamageType": 0,
+     "MoveStutter": 0.0,
+     "SourceHitFraction": 0.0,
+     "AttackScalingToken": {
+      "Name": "",
+      "Format": "0.##",
+      "Suffix": "x",
+      "Highlight": true,
+      "Floor": false
+     },
+     "BaseDamageToken": {
+      "Name": "",
+      "Format": "0",
+      "Suffix": "",
+      "Highlight": true,
+      "Floor": false
+     },
+     "SourceHitFractionToken": {
+      "Name": "",
+      "Format": "0%",
+      "Suffix": "",
+      "Highlight": true,
+      "Floor": false
+     },
+     "__end__": 877
+    }
+   ]
+  },
+  "Icon": {
+   "fileID": 0,
+   "pathID": 5616
+  },
+  "ShowInTooltipExplanation": false,
+  "Stackable": false,
+  "MaxStacks": 1,
+  "Duration": {
+   "Base": {
+    "__type__": "ObscuredFloat",
+    "hash": 1824739187,
+    "hiddenValue": 519372030,
+    "cryptoKey": 1606219006,
+    "value": 12.0,
+    "__tail__": "00000000000000000000000000000000"
+   },
+   "PerLevel": {
+    "__type__": "ObscuredFloat",
+    "hash": 723851361,
+    "hiddenValue": 1028768931,
+    "cryptoKey": 1036276131,
+    "value": 0.0,
+    "__tail__": "00000000000000000000000000000000"
+   }
+  },
+  "DurationToken": {
+   "Name": "duration",
+   "Format": "0.#",
+   "Suffix": "s",
+   "Highlight": true,
+   "Floor": false
+  },
+  "TickRate": 2.0,
+  "PersistAcrossSessions": false,
+  "Behaviors": [
+   {
+    "__managed_ref_hash__": "9a00cc5f62106a26"
+   },
+   {
+    "__managed_ref_hash__": "c500602b88993d49"
+   }
+  ],
+  "ScaleUpTarget": false,
+  "ScalePerStack": 0.20000000298023224,
+  "ScaleLerpTime": 0.25,
+  "AnimatorBool": "",
+  "PersistentVFXPrefab": {
+   "fileID": 0,
+   "pathID": 8427
+  },
+  "PersistentVFXAnchor": 0,
+  "ApplyColorTint": false,
+  "TintColor": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "HpOrbMaterial": null
+ },
+ {
+  "_name": "WorldBossPumpkinDialogue",
+  "_pathid": 66414,
+  "_file": "sharedassets0.assets",
+  "_managedRefs": {
+   "__header__": [
+    2,
+    2
+   ],
+   "__items__": [
+    {
+     "__hash__": "c800c4c7678c1209",
+     "__type__": "ImmuneBehavior",
+     "__asm__": "Assembly-CSharp",
+     "__end__": 324
+    },
+    {
+     "__hash__": "c900c4c7678c1209",
+     "__type__": "DialogueBehavior",
+     "__asm__": "Assembly-CSharp",
+     "StartDelay": 3.5,
+     "DialogueKey": "Dialogue.WorldBossPumpkin",
+     "__end__": 412
+    }
+   ]
+  },
+  "Icon": {
+   "fileID": 0,
+   "pathID": 5878
+  },
+  "ShowInTooltipExplanation": false,
+  "Stackable": false,
+  "MaxStacks": 1,
+  "Duration": {
+   "Base": {
+    "__type__": "ObscuredFloat",
+    "hash": 199905299,
+    "hiddenValue": 878526305,
+    "cryptoKey": 1965514081,
+    "value": 9.5,
+    "__tail__": "00000000000000000000000000000000"
+   },
+   "PerLevel": {
+    "__type__": "ObscuredFloat",
+    "hash": 723851361,
+    "hiddenValue": 1243443964,
+    "cryptoKey": 1248992764,
+    "value": 0.0,
+    "__tail__": "00000000000000000000000000000000"
+   }
+  },
+  "DurationToken": {
+   "Name": "duration",
+   "Format": "0.#",
+   "Suffix": "s",
+   "Highlight": true,
+   "Floor": false
+  },
+  "TickRate": 0.0,
+  "PersistAcrossSessions": false,
+  "Behaviors": [
+   {
+    "__managed_ref_hash__": "c800c4c7678c1209"
+   },
+   {
+    "__managed_ref_hash__": "c900c4c7678c1209"
+   }
+  ],
+  "ScaleUpTarget": false,
+  "ScalePerStack": 0.20000000298023224,
+  "ScaleLerpTime": 0.25,
+  "AnimatorBool": "",
+  "PersistentVFXPrefab": {
+   "fileID": 0,
+   "pathID": 24018
   },
   "PersistentVFXAnchor": 1,
   "ApplyColorTint": false,
@@ -11195,7 +12614,7 @@
  },
  {
   "_name": "WorldBossPumpkinSelfBuff",
-  "_pathid": 64940,
+  "_pathid": 66415,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -11273,7 +12692,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5818
+   "pathID": 5878
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -11327,7 +12746,7 @@
  },
  {
   "_name": "WorldBossPumpkinSlow",
-  "_pathid": 64941,
+  "_pathid": 66416,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -11405,7 +12824,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5818
+   "pathID": 5878
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -11459,7 +12878,7 @@
  },
  {
   "_name": "WorldBossPumpkinStunDOT",
-  "_pathid": 64942,
+  "_pathid": 66417,
   "_file": "sharedassets0.assets",
   "_managedRefs": {
    "__header__": [
@@ -11494,7 +12913,7 @@
   },
   "Icon": {
    "fileID": 0,
-   "pathID": 5909
+   "pathID": 5970
   },
   "ShowInTooltipExplanation": true,
   "Stackable": false,
@@ -11540,7 +12959,7 @@
   "AnimatorBool": "",
   "PersistentVFXPrefab": {
    "fileID": 0,
-   "pathID": 27382
+   "pathID": 27978
   },
   "PersistentVFXAnchor": 0,
   "ApplyColorTint": false,

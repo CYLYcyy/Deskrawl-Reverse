@@ -1,11 +1,11 @@
 [
  {
   "_name": "HunterTalent14",
-  "_pathid": 5783,
+  "_pathid": 5862,
   "_file": "resources.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 1113
+   "pathID": 1134
   },
   "MaxPoints": 1,
   "LevelRequirement": 0,
@@ -16,17 +16,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 5787
+    "pathID": 5866
    }
   ]
  },
  {
   "_name": "HunterTalent15",
-  "_pathid": 5784,
+  "_pathid": 5863,
   "_file": "resources.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 829
+   "pathID": 844
   },
   "MaxPoints": 1,
   "LevelRequirement": 0,
@@ -37,17 +37,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 5788
+    "pathID": 5867
    }
   ]
  },
  {
   "_name": "HunterTalent19",
-  "_pathid": 5785,
+  "_pathid": 5864,
   "_file": "resources.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 1173
+   "pathID": 1195
   },
   "MaxPoints": 5,
   "LevelRequirement": 0,
@@ -118,11 +118,11 @@
  },
  {
   "_name": "HunterTalent25",
-  "_pathid": 5786,
+  "_pathid": 5865,
   "_file": "resources.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 818
+   "pathID": 833
   },
   "MaxPoints": 1,
   "LevelRequirement": 0,
@@ -133,17 +133,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 5789
+    "pathID": 5868
    }
   ]
  },
  {
   "_name": "MonkTalent35",
-  "_pathid": 5792,
+  "_pathid": 5871,
   "_file": "resources.assets",
   "Icon": {
    "fileID": 2,
-   "pathID": 5953
+   "pathID": 6014
   },
   "MaxPoints": 1,
   "LevelRequirement": 100,
@@ -155,11 +155,11 @@
  },
  {
   "_name": "SorcererTalent13",
-  "_pathid": 5793,
+  "_pathid": 5872,
   "_file": "resources.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 1113
+   "pathID": 1134
   },
   "MaxPoints": 1,
   "LevelRequirement": 15,
@@ -170,17 +170,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 5790
+    "pathID": 5869
    }
   ]
  },
  {
   "_name": "SorcererTalent14",
-  "_pathid": 5794,
+  "_pathid": 5873,
   "_file": "resources.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 829
+   "pathID": 844
   },
   "MaxPoints": 1,
   "LevelRequirement": 15,
@@ -191,17 +191,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 5791
+    "pathID": 5870
    }
   ]
  },
  {
   "_name": "WarriorTalent19",
-  "_pathid": 5795,
+  "_pathid": 5874,
   "_file": "resources.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 1239
+   "pathID": 1261
   },
   "MaxPoints": 1,
   "LevelRequirement": 40,
@@ -212,17 +212,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 5811
+    "pathID": 5890
    }
   ]
  },
  {
   "_name": "WarriorTalent50",
-  "_pathid": 5796,
+  "_pathid": 5875,
   "_file": "resources.assets",
   "Icon": {
    "fileID": 2,
-   "pathID": 5953
+   "pathID": 6014
   },
   "MaxPoints": 1,
   "LevelRequirement": 100,
@@ -234,11 +234,11 @@
  },
  {
   "_name": "WarriorTalent51",
-  "_pathid": 5797,
+  "_pathid": 5876,
   "_file": "resources.assets",
   "Icon": {
    "fileID": 2,
-   "pathID": 5953
+   "pathID": 6014
   },
   "MaxPoints": 1,
   "LevelRequirement": 100,
@@ -250,11 +250,11 @@
  },
  {
   "_name": "WarriorTalent52",
-  "_pathid": 5798,
+  "_pathid": 5877,
   "_file": "resources.assets",
   "Icon": {
    "fileID": 2,
-   "pathID": 5953
+   "pathID": 6014
   },
   "MaxPoints": 1,
   "LevelRequirement": 100,
@@ -266,11 +266,11 @@
  },
  {
   "_name": "WarriorTalent53",
-  "_pathid": 5799,
+  "_pathid": 5878,
   "_file": "resources.assets",
   "Icon": {
    "fileID": 2,
-   "pathID": 5953
+   "pathID": 6014
   },
   "MaxPoints": 1,
   "LevelRequirement": 100,
@@ -282,11 +282,11 @@
  },
  {
   "_name": "WarriorTalent54",
-  "_pathid": 5800,
+  "_pathid": 5879,
   "_file": "resources.assets",
   "Icon": {
    "fileID": 2,
-   "pathID": 5953
+   "pathID": 6014
   },
   "MaxPoints": 1,
   "LevelRequirement": 100,
@@ -298,11 +298,11 @@
  },
  {
   "_name": "WarriorTalent55",
-  "_pathid": 5801,
+  "_pathid": 5880,
   "_file": "resources.assets",
   "Icon": {
    "fileID": 2,
-   "pathID": 5953
+   "pathID": 6014
   },
   "MaxPoints": 1,
   "LevelRequirement": 100,
@@ -314,11 +314,11 @@
  },
  {
   "_name": "WarriorTalent56",
-  "_pathid": 5802,
+  "_pathid": 5881,
   "_file": "resources.assets",
   "Icon": {
    "fileID": 2,
-   "pathID": 5953
+   "pathID": 6014
   },
   "MaxPoints": 1,
   "LevelRequirement": 100,
@@ -330,11 +330,11 @@
  },
  {
   "_name": "WarriorTalent57",
-  "_pathid": 5803,
+  "_pathid": 5882,
   "_file": "resources.assets",
   "Icon": {
    "fileID": 2,
-   "pathID": 5953
+   "pathID": 6014
   },
   "MaxPoints": 1,
   "LevelRequirement": 100,
@@ -346,11 +346,11 @@
  },
  {
   "_name": "WarriorTalent58",
-  "_pathid": 5804,
+  "_pathid": 5883,
   "_file": "resources.assets",
   "Icon": {
    "fileID": 2,
-   "pathID": 5953
+   "pathID": 6014
   },
   "MaxPoints": 1,
   "LevelRequirement": 100,
@@ -362,11 +362,11 @@
  },
  {
   "_name": "WarriorTalent59",
-  "_pathid": 5805,
+  "_pathid": 5884,
   "_file": "resources.assets",
   "Icon": {
    "fileID": 2,
-   "pathID": 5953
+   "pathID": 6014
   },
   "MaxPoints": 1,
   "LevelRequirement": 100,
@@ -378,11 +378,11 @@
  },
  {
   "_name": "HunterTalent0",
-  "_pathid": 64943,
+  "_pathid": 66418,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6119
+   "pathID": 6183
   },
   "MaxPoints": 10,
   "LevelRequirement": 0,
@@ -424,11 +424,11 @@
  },
  {
   "_name": "HunterTalent1",
-  "_pathid": 64944,
+  "_pathid": 66419,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5821
+   "pathID": 5881
   },
   "MaxPoints": 8,
   "LevelRequirement": 0,
@@ -470,11 +470,11 @@
  },
  {
   "_name": "HunterTalent10",
-  "_pathid": 64945,
+  "_pathid": 66420,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5594
+   "pathID": 5653
   },
   "MaxPoints": 6,
   "LevelRequirement": 20,
@@ -485,17 +485,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65011
+    "pathID": 66486
    }
   ]
  },
  {
   "_name": "HunterTalent11",
-  "_pathid": 64946,
+  "_pathid": 66421,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6007
+   "pathID": 6068
   },
   "MaxPoints": 8,
   "LevelRequirement": 5,
@@ -506,17 +506,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65021
+    "pathID": 66496
    }
   ]
  },
  {
   "_name": "HunterTalent12",
-  "_pathid": 64947,
+  "_pathid": 66422,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5459
+   "pathID": 5516
   },
   "MaxPoints": 6,
   "LevelRequirement": 20,
@@ -527,17 +527,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65026
+    "pathID": 66501
    }
   ]
  },
  {
   "_name": "HunterTalent13",
-  "_pathid": 64948,
+  "_pathid": 66423,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5412
+   "pathID": 5469
   },
   "MaxPoints": 10,
   "LevelRequirement": 5,
@@ -608,11 +608,11 @@
  },
  {
   "_name": "HunterTalent16",
-  "_pathid": 64949,
+  "_pathid": 66424,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5560
+   "pathID": 5618
   },
   "MaxPoints": 5,
   "LevelRequirement": 15,
@@ -623,17 +623,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65018
+    "pathID": 66493
    }
   ]
  },
  {
   "_name": "HunterTalent17",
-  "_pathid": 64950,
+  "_pathid": 66425,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5467
+   "pathID": 5524
   },
   "MaxPoints": 1,
   "LevelRequirement": 60,
@@ -644,21 +644,21 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65025
+    "pathID": 66500
    },
    {
     "fileID": 0,
-    "pathID": 65022
+    "pathID": 66497
    }
   ]
  },
  {
   "_name": "HunterTalent18",
-  "_pathid": 64951,
+  "_pathid": 66426,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5786
+   "pathID": 5846
   },
   "MaxPoints": 1,
   "LevelRequirement": 30,
@@ -669,17 +669,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64991
+    "pathID": 66466
    }
   ]
  },
  {
   "_name": "HunterTalent2",
-  "_pathid": 64952,
+  "_pathid": 66427,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6061
+   "pathID": 6124
   },
   "MaxPoints": 10,
   "LevelRequirement": 0,
@@ -750,11 +750,11 @@
  },
  {
   "_name": "HunterTalent20",
-  "_pathid": 64953,
+  "_pathid": 66428,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5485
+   "pathID": 5542
   },
   "MaxPoints": 1,
   "LevelRequirement": 60,
@@ -765,17 +765,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65012
+    "pathID": 66487
    }
   ]
  },
  {
   "_name": "HunterTalent21",
-  "_pathid": 64954,
+  "_pathid": 66429,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5509
+   "pathID": 5566
   },
   "MaxPoints": 1,
   "LevelRequirement": 10,
@@ -786,17 +786,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65020
+    "pathID": 66495
    }
   ]
  },
  {
   "_name": "HunterTalent22",
-  "_pathid": 64955,
+  "_pathid": 66430,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5769
+   "pathID": 5829
   },
   "MaxPoints": 1,
   "LevelRequirement": 10,
@@ -807,17 +807,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65017
+    "pathID": 66492
    }
   ]
  },
  {
   "_name": "HunterTalent23",
-  "_pathid": 64956,
+  "_pathid": 66431,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5878
+   "pathID": 5939
   },
   "MaxPoints": 8,
   "LevelRequirement": 15,
@@ -828,17 +828,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65013
+    "pathID": 66488
    }
   ]
  },
  {
   "_name": "HunterTalent24",
-  "_pathid": 64957,
+  "_pathid": 66432,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5526
+   "pathID": 5583
   },
   "MaxPoints": 6,
   "LevelRequirement": 15,
@@ -849,17 +849,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65009
+    "pathID": 66484
    }
   ]
  },
  {
   "_name": "HunterTalent26",
-  "_pathid": 64958,
+  "_pathid": 66433,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5700
+   "pathID": 5759
   },
   "MaxPoints": 6,
   "LevelRequirement": 20,
@@ -900,17 +900,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65005
+    "pathID": 66480
    }
   ]
  },
  {
   "_name": "HunterTalent27",
-  "_pathid": 64959,
+  "_pathid": 66434,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6079
+   "pathID": 6142
   },
   "MaxPoints": 6,
   "LevelRequirement": 15,
@@ -921,17 +921,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65001
+    "pathID": 66476
    }
   ]
  },
  {
   "_name": "HunterTalent28",
-  "_pathid": 64960,
+  "_pathid": 66435,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5939
+   "pathID": 6000
   },
   "MaxPoints": 6,
   "LevelRequirement": 40,
@@ -972,17 +972,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64998
+    "pathID": 66473
    }
   ]
  },
  {
   "_name": "HunterTalent29",
-  "_pathid": 64961,
+  "_pathid": 66436,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5738
+   "pathID": 5797
   },
   "MaxPoints": 8,
   "LevelRequirement": 50,
@@ -993,21 +993,21 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65023
+    "pathID": 66498
    },
    {
     "fileID": 0,
-    "pathID": 65024
+    "pathID": 66499
    }
   ]
  },
  {
   "_name": "HunterTalent3",
-  "_pathid": 64962,
+  "_pathid": 66437,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6000
+   "pathID": 6061
   },
   "MaxPoints": 8,
   "LevelRequirement": 0,
@@ -1049,11 +1049,11 @@
  },
  {
   "_name": "HunterTalent30",
-  "_pathid": 64963,
+  "_pathid": 66438,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5778
+   "pathID": 5838
   },
   "MaxPoints": 6,
   "LevelRequirement": 40,
@@ -1064,17 +1064,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65003
+    "pathID": 66478
    }
   ]
  },
  {
   "_name": "HunterTalent31",
-  "_pathid": 64964,
+  "_pathid": 66439,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5994
+   "pathID": 6055
   },
   "MaxPoints": 3,
   "LevelRequirement": 50,
@@ -1085,17 +1085,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65004
+    "pathID": 66479
    }
   ]
  },
  {
   "_name": "HunterTalent32",
-  "_pathid": 64965,
+  "_pathid": 66440,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5849
+   "pathID": 5909
   },
   "MaxPoints": 6,
   "LevelRequirement": 50,
@@ -1106,21 +1106,21 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65028
+    "pathID": 66503
    },
    {
     "fileID": 0,
-    "pathID": 65027
+    "pathID": 66502
    }
   ]
  },
  {
   "_name": "HunterTalent33",
-  "_pathid": 64966,
+  "_pathid": 66441,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5456
+   "pathID": 5513
   },
   "MaxPoints": 8,
   "LevelRequirement": 20,
@@ -1131,17 +1131,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65019
+    "pathID": 66494
    }
   ]
  },
  {
   "_name": "HunterTalent34",
-  "_pathid": 64967,
+  "_pathid": 66442,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6145
+   "pathID": 6211
   },
   "MaxPoints": 8,
   "LevelRequirement": 50,
@@ -1152,17 +1152,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64997
+    "pathID": 66472
    }
   ]
  },
  {
   "_name": "HunterTalent35",
-  "_pathid": 64968,
+  "_pathid": 66443,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6099
+   "pathID": 6162
   },
   "MaxPoints": 8,
   "LevelRequirement": 15,
@@ -1173,17 +1173,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65014
+    "pathID": 66489
    }
   ]
  },
  {
   "_name": "HunterTalent36",
-  "_pathid": 64969,
+  "_pathid": 66444,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5776
+   "pathID": 5836
   },
   "MaxPoints": 1,
   "LevelRequirement": 30,
@@ -1194,21 +1194,21 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64996
+    "pathID": 66471
    },
    {
     "fileID": 0,
-    "pathID": 65016
+    "pathID": 66491
    }
   ]
  },
  {
   "_name": "HunterTalent37",
-  "_pathid": 64970,
+  "_pathid": 66445,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5785
+   "pathID": 5845
   },
   "MaxPoints": 8,
   "LevelRequirement": 40,
@@ -1219,25 +1219,25 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65006
+    "pathID": 66481
    },
    {
     "fileID": 0,
-    "pathID": 65007
+    "pathID": 66482
    },
    {
     "fileID": 0,
-    "pathID": 64990
+    "pathID": 66465
    }
   ]
  },
  {
   "_name": "HunterTalent38",
-  "_pathid": 64971,
+  "_pathid": 66446,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5605
+   "pathID": 5664
   },
   "MaxPoints": 1,
   "LevelRequirement": 60,
@@ -1248,21 +1248,21 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64995
+    "pathID": 66470
    },
    {
     "fileID": 0,
-    "pathID": 64994
+    "pathID": 66469
    }
   ]
  },
  {
   "_name": "HunterTalent39",
-  "_pathid": 64972,
+  "_pathid": 66447,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6041
+   "pathID": 6103
   },
   "MaxPoints": 1,
   "LevelRequirement": 60,
@@ -1273,33 +1273,33 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64989
+    "pathID": 66464
    },
    {
     "fileID": 0,
-    "pathID": 64985
+    "pathID": 66460
    },
    {
     "fileID": 0,
-    "pathID": 64986
+    "pathID": 66461
    },
    {
     "fileID": 0,
-    "pathID": 64987
+    "pathID": 66462
    },
    {
     "fileID": 0,
-    "pathID": 64988
+    "pathID": 66463
    }
   ]
  },
  {
   "_name": "HunterTalent4",
-  "_pathid": 64973,
+  "_pathid": 66448,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6013
+   "pathID": 6075
   },
   "MaxPoints": 6,
   "LevelRequirement": 0,
@@ -1341,11 +1341,11 @@
  },
  {
   "_name": "HunterTalent40",
-  "_pathid": 64974,
+  "_pathid": 66449,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6112
+   "pathID": 6176
   },
   "MaxPoints": 1,
   "LevelRequirement": 10,
@@ -1356,17 +1356,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64993
+    "pathID": 66468
    }
   ]
  },
  {
   "_name": "HunterTalent41",
-  "_pathid": 64975,
+  "_pathid": 66450,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5634
+   "pathID": 5693
   },
   "MaxPoints": 8,
   "LevelRequirement": 50,
@@ -1377,17 +1377,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64992
+    "pathID": 66467
    }
   ]
  },
  {
   "_name": "HunterTalent42",
-  "_pathid": 64976,
+  "_pathid": 66451,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5666
+   "pathID": 5725
   },
   "MaxPoints": 5,
   "LevelRequirement": 40,
@@ -1398,17 +1398,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64999
+    "pathID": 66474
    }
   ]
  },
  {
   "_name": "HunterTalent43",
-  "_pathid": 64977,
+  "_pathid": 66452,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5387
+   "pathID": 5444
   },
   "MaxPoints": 1,
   "LevelRequirement": 30,
@@ -1419,17 +1419,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 64984
+    "pathID": 66459
    }
   ]
  },
  {
   "_name": "HunterTalent44",
-  "_pathid": 64978,
+  "_pathid": 66453,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5635
+   "pathID": 5694
   },
   "MaxPoints": 1,
   "LevelRequirement": 30,
@@ -1440,17 +1440,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65015
+    "pathID": 66490
    }
   ]
  },
  {
   "_name": "HunterTalent5",
-  "_pathid": 64979,
+  "_pathid": 66454,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5631
+   "pathID": 5690
   },
   "MaxPoints": 6,
   "LevelRequirement": 5,
@@ -1461,21 +1461,21 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65008
+    "pathID": 66483
    },
    {
     "fileID": 0,
-    "pathID": 65002
+    "pathID": 66477
    }
   ]
  },
  {
   "_name": "HunterTalent6",
-  "_pathid": 64980,
+  "_pathid": 66455,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5737
+   "pathID": 5796
   },
   "MaxPoints": 6,
   "LevelRequirement": 5,
@@ -1486,17 +1486,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65000
+    "pathID": 66475
    }
   ]
  },
  {
   "_name": "HunterTalent7",
-  "_pathid": 64981,
+  "_pathid": 66456,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5421
+   "pathID": 5478
   },
   "MaxPoints": 8,
   "LevelRequirement": 5,
@@ -1567,11 +1567,11 @@
  },
  {
   "_name": "HunterTalent8",
-  "_pathid": 64982,
+  "_pathid": 66457,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5408
+   "pathID": 5465
   },
   "MaxPoints": 8,
   "LevelRequirement": 40,
@@ -1613,11 +1613,11 @@
  },
  {
   "_name": "HunterTalent9",
-  "_pathid": 64983,
+  "_pathid": 66458,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5821
+   "pathID": 5881
   },
   "MaxPoints": 8,
   "LevelRequirement": 20,
@@ -1628,17 +1628,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65010
+    "pathID": 66485
    }
   ]
  },
  {
   "_name": "MonkTalent0",
-  "_pathid": 65068,
+  "_pathid": 66543,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5525
+   "pathID": 5582
   },
   "MaxPoints": 10,
   "LevelRequirement": 0,
@@ -1680,11 +1680,11 @@
  },
  {
   "_name": "MonkTalent1",
-  "_pathid": 65069,
+  "_pathid": 66544,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5821
+   "pathID": 5881
   },
   "MaxPoints": 8,
   "LevelRequirement": 0,
@@ -1726,11 +1726,11 @@
  },
  {
   "_name": "MonkTalent10",
-  "_pathid": 65070,
+  "_pathid": 66545,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5794
+   "pathID": 5854
   },
   "MaxPoints": 8,
   "LevelRequirement": 15,
@@ -1741,17 +1741,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65126
+    "pathID": 66601
    }
   ]
  },
  {
   "_name": "MonkTalent11",
-  "_pathid": 65071,
+  "_pathid": 66546,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5379
+   "pathID": 5435
   },
   "MaxPoints": 10,
   "LevelRequirement": 5,
@@ -1793,11 +1793,11 @@
  },
  {
   "_name": "MonkTalent12",
-  "_pathid": 65072,
+  "_pathid": 66547,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5935
+   "pathID": 5996
   },
   "MaxPoints": 1,
   "LevelRequirement": 10,
@@ -1808,17 +1808,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65139
+    "pathID": 66614
    }
   ]
  },
  {
   "_name": "MonkTalent13",
-  "_pathid": 65073,
+  "_pathid": 66548,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5940
+   "pathID": 6001
   },
   "MaxPoints": 8,
   "LevelRequirement": 40,
@@ -1829,17 +1829,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65110
+    "pathID": 66585
    }
   ]
  },
  {
   "_name": "MonkTalent16",
-  "_pathid": 65074,
+  "_pathid": 66549,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5964
+   "pathID": 6025
   },
   "MaxPoints": 1,
   "LevelRequirement": 10,
@@ -1850,17 +1850,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65127
+    "pathID": 66602
    }
   ]
  },
  {
   "_name": "MonkTalent17",
-  "_pathid": 65075,
+  "_pathid": 66550,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5584
+   "pathID": 5643
   },
   "MaxPoints": 5,
   "LevelRequirement": 15,
@@ -1871,17 +1871,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65131
+    "pathID": 66606
    }
   ]
  },
  {
   "_name": "MonkTalent18",
-  "_pathid": 65076,
+  "_pathid": 66551,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5926
+   "pathID": 5987
   },
   "MaxPoints": 5,
   "LevelRequirement": 50,
@@ -1892,17 +1892,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65140
+    "pathID": 66615
    }
   ]
  },
  {
   "_name": "MonkTalent2",
-  "_pathid": 65077,
+  "_pathid": 66552,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5507
+   "pathID": 5564
   },
   "MaxPoints": 5,
   "LevelRequirement": 5,
@@ -1944,11 +1944,11 @@
  },
  {
   "_name": "MonkTalent20",
-  "_pathid": 65078,
+  "_pathid": 66553,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6022
+   "pathID": 6084
   },
   "MaxPoints": 8,
   "LevelRequirement": 20,
@@ -1959,17 +1959,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65111
+    "pathID": 66586
    }
   ]
  },
  {
   "_name": "MonkTalent21",
-  "_pathid": 65079,
+  "_pathid": 66554,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5385
+   "pathID": 5442
   },
   "MaxPoints": 5,
   "LevelRequirement": 15,
@@ -1980,17 +1980,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65120
+    "pathID": 66595
    }
   ]
  },
  {
   "_name": "MonkTalent22",
-  "_pathid": 65080,
+  "_pathid": 66555,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5740
+   "pathID": 5799
   },
   "MaxPoints": 10,
   "LevelRequirement": 50,
@@ -2001,17 +2001,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65125
+    "pathID": 66600
    }
   ]
  },
  {
   "_name": "MonkTalent23",
-  "_pathid": 65081,
+  "_pathid": 66556,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5391
+   "pathID": 5448
   },
   "MaxPoints": 5,
   "LevelRequirement": 20,
@@ -2022,17 +2022,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65135
+    "pathID": 66610
    }
   ]
  },
  {
   "_name": "MonkTalent25",
-  "_pathid": 65082,
+  "_pathid": 66557,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6009
+   "pathID": 6070
   },
   "MaxPoints": 8,
   "LevelRequirement": 20,
@@ -2043,17 +2043,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65124
+    "pathID": 66599
    }
   ]
  },
  {
   "_name": "MonkTalent26",
-  "_pathid": 65083,
+  "_pathid": 66558,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6109
+   "pathID": 6172
   },
   "MaxPoints": 10,
   "LevelRequirement": 15,
@@ -2064,17 +2064,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65112
+    "pathID": 66587
    }
   ]
  },
  {
   "_name": "MonkTalent28",
-  "_pathid": 65084,
+  "_pathid": 66559,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6003
+   "pathID": 6064
   },
   "MaxPoints": 1,
   "LevelRequirement": 30,
@@ -2085,17 +2085,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65134
+    "pathID": 66609
    }
   ]
  },
  {
   "_name": "MonkTalent29",
-  "_pathid": 65085,
+  "_pathid": 66560,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5708
+   "pathID": 5767
   },
   "MaxPoints": 8,
   "LevelRequirement": 20,
@@ -2106,17 +2106,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65138
+    "pathID": 66613
    }
   ]
  },
  {
   "_name": "MonkTalent3",
-  "_pathid": 65086,
+  "_pathid": 66561,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5783
+   "pathID": 5843
   },
   "MaxPoints": 8,
   "LevelRequirement": 0,
@@ -2158,11 +2158,11 @@
  },
  {
   "_name": "MonkTalent30",
-  "_pathid": 65087,
+  "_pathid": 66562,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5675
+   "pathID": 5734
   },
   "MaxPoints": 6,
   "LevelRequirement": 40,
@@ -2173,17 +2173,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65114
+    "pathID": 66589
    }
   ]
  },
  {
   "_name": "MonkTalent31",
-  "_pathid": 65088,
+  "_pathid": 66563,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5433
+   "pathID": 5490
   },
   "MaxPoints": 6,
   "LevelRequirement": 40,
@@ -2194,17 +2194,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65136
+    "pathID": 66611
    }
   ]
  },
  {
   "_name": "MonkTalent32",
-  "_pathid": 65089,
+  "_pathid": 66564,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6125
+   "pathID": 6189
   },
   "MaxPoints": 8,
   "LevelRequirement": 15,
@@ -2215,17 +2215,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65129
+    "pathID": 66604
    }
   ]
  },
  {
   "_name": "MonkTalent33",
-  "_pathid": 65090,
+  "_pathid": 66565,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5751
+   "pathID": 5810
   },
   "MaxPoints": 10,
   "LevelRequirement": 20,
@@ -2236,17 +2236,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65132
+    "pathID": 66607
    }
   ]
  },
  {
   "_name": "MonkTalent34",
-  "_pathid": 65091,
+  "_pathid": 66566,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5585
+   "pathID": 5644
   },
   "MaxPoints": 8,
   "LevelRequirement": 50,
@@ -2257,21 +2257,21 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65123
+    "pathID": 66598
    },
    {
     "fileID": 0,
-    "pathID": 65122
+    "pathID": 66597
    }
   ]
  },
  {
   "_name": "MonkTalent36",
-  "_pathid": 65092,
+  "_pathid": 66567,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5804
+   "pathID": 5864
   },
   "MaxPoints": 1,
   "LevelRequirement": 60,
@@ -2282,17 +2282,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65119
+    "pathID": 66594
    }
   ]
  },
  {
   "_name": "MonkTalent37",
-  "_pathid": 65093,
+  "_pathid": 66568,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6069
+   "pathID": 6132
   },
   "MaxPoints": 6,
   "LevelRequirement": 50,
@@ -2303,17 +2303,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65116
+    "pathID": 66591
    }
   ]
  },
  {
   "_name": "MonkTalent38",
-  "_pathid": 65094,
+  "_pathid": 66569,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5444
+   "pathID": 5501
   },
   "MaxPoints": 5,
   "LevelRequirement": 50,
@@ -2324,17 +2324,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65118
+    "pathID": 66593
    }
   ]
  },
  {
   "_name": "MonkTalent39",
-  "_pathid": 65095,
+  "_pathid": 66570,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5681
+   "pathID": 5740
   },
   "MaxPoints": 1,
   "LevelRequirement": 30,
@@ -2345,17 +2345,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65113
+    "pathID": 66588
    }
   ]
  },
  {
   "_name": "MonkTalent4",
-  "_pathid": 65096,
+  "_pathid": 66571,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5654
+   "pathID": 5713
   },
   "MaxPoints": 5,
   "LevelRequirement": 0,
@@ -2397,11 +2397,11 @@
  },
  {
   "_name": "MonkTalent41",
-  "_pathid": 65097,
+  "_pathid": 66572,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5663
+   "pathID": 5722
   },
   "MaxPoints": 8,
   "LevelRequirement": 40,
@@ -2412,17 +2412,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65133
+    "pathID": 66608
    }
   ]
  },
  {
   "_name": "MonkTalent42",
-  "_pathid": 65098,
+  "_pathid": 66573,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5676
+   "pathID": 5735
   },
   "MaxPoints": 1,
   "LevelRequirement": 60,
@@ -2433,17 +2433,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65137
+    "pathID": 66612
    }
   ]
  },
  {
   "_name": "MonkTalent43",
-  "_pathid": 65099,
+  "_pathid": 66574,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6097
+   "pathID": 6160
   },
   "MaxPoints": 1,
   "LevelRequirement": 10,
@@ -2454,17 +2454,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65121
+    "pathID": 66596
    }
   ]
  },
  {
   "_name": "MonkTalent44",
-  "_pathid": 65100,
+  "_pathid": 66575,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5486
+   "pathID": 5543
   },
   "MaxPoints": 1,
   "LevelRequirement": 60,
@@ -2475,17 +2475,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65115
+    "pathID": 66590
    }
   ]
  },
  {
   "_name": "MonkTalent45",
-  "_pathid": 65101,
+  "_pathid": 66576,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6085
+   "pathID": 6148
   },
   "MaxPoints": 1,
   "LevelRequirement": 30,
@@ -2496,17 +2496,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65128
+    "pathID": 66603
    }
   ]
  },
  {
   "_name": "MonkTalent46",
-  "_pathid": 65102,
+  "_pathid": 66577,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5596
+   "pathID": 5655
   },
   "MaxPoints": 1,
   "LevelRequirement": 60,
@@ -2517,17 +2517,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65130
+    "pathID": 66605
    }
   ]
  },
  {
   "_name": "MonkTalent47",
-  "_pathid": 65103,
+  "_pathid": 66578,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5492
+   "pathID": 5549
   },
   "MaxPoints": 1,
   "LevelRequirement": 10,
@@ -2538,17 +2538,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65117
+    "pathID": 66592
    }
   ]
  },
  {
   "_name": "MonkTalent5",
-  "_pathid": 65104,
+  "_pathid": 66579,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5715
+   "pathID": 5774
   },
   "MaxPoints": 6,
   "LevelRequirement": 5,
@@ -2590,11 +2590,11 @@
  },
  {
   "_name": "MonkTalent6",
-  "_pathid": 65105,
+  "_pathid": 66580,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5399
+   "pathID": 5456
   },
   "MaxPoints": 10,
   "LevelRequirement": 0,
@@ -2636,11 +2636,11 @@
  },
  {
   "_name": "MonkTalent7",
-  "_pathid": 65106,
+  "_pathid": 66581,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5576
+   "pathID": 5635
   },
   "MaxPoints": 8,
   "LevelRequirement": 5,
@@ -2711,11 +2711,11 @@
  },
  {
   "_name": "MonkTalent8",
-  "_pathid": 65107,
+  "_pathid": 66582,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5449
+   "pathID": 5506
   },
   "MaxPoints": 5,
   "LevelRequirement": 5,
@@ -2757,11 +2757,11 @@
  },
  {
   "_name": "MonkTalent9",
-  "_pathid": 65108,
+  "_pathid": 66583,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5831
+   "pathID": 5891
   },
   "MaxPoints": 10,
   "LevelRequirement": 40,
@@ -2772,17 +2772,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65109
+    "pathID": 66584
    }
   ]
  },
  {
   "_name": "SorcererTalent0",
-  "_pathid": 65141,
+  "_pathid": 66616,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5551
+   "pathID": 5608
   },
   "MaxPoints": 10,
   "LevelRequirement": 0,
@@ -2824,11 +2824,11 @@
  },
  {
   "_name": "SorcererTalent1",
-  "_pathid": 65142,
+  "_pathid": 66617,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5654
+   "pathID": 5713
   },
   "MaxPoints": 8,
   "LevelRequirement": 0,
@@ -2870,11 +2870,11 @@
  },
  {
   "_name": "SorcererTalent10",
-  "_pathid": 65143,
+  "_pathid": 66618,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6114
+   "pathID": 6178
   },
   "MaxPoints": 8,
   "LevelRequirement": 20,
@@ -2885,17 +2885,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65057
+    "pathID": 66532
    }
   ]
  },
  {
   "_name": "SorcererTalent11",
-  "_pathid": 65144,
+  "_pathid": 66619,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5743
+   "pathID": 5802
   },
   "MaxPoints": 6,
   "LevelRequirement": 5,
@@ -2937,11 +2937,11 @@
  },
  {
   "_name": "SorcererTalent12",
-  "_pathid": 65145,
+  "_pathid": 66620,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5714
+   "pathID": 5773
   },
   "MaxPoints": 1,
   "LevelRequirement": 30,
@@ -2952,17 +2952,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65031
+    "pathID": 66506
    }
   ]
  },
  {
   "_name": "SorcererTalent15",
-  "_pathid": 65146,
+  "_pathid": 66621,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5522
+   "pathID": 5579
   },
   "MaxPoints": 1,
   "LevelRequirement": 60,
@@ -2973,17 +2973,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65030
+    "pathID": 66505
    }
   ]
  },
  {
   "_name": "SorcererTalent16",
-  "_pathid": 65147,
+  "_pathid": 66622,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5497
+   "pathID": 5554
   },
   "MaxPoints": 8,
   "LevelRequirement": 15,
@@ -2994,17 +2994,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65067
+    "pathID": 66542
    }
   ]
  },
  {
   "_name": "SorcererTalent17",
-  "_pathid": 65148,
+  "_pathid": 66623,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6135
+   "pathID": 6200
   },
   "MaxPoints": 1,
   "LevelRequirement": 10,
@@ -3015,17 +3015,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65063
+    "pathID": 66538
    }
   ]
  },
  {
   "_name": "SorcererTalent18",
-  "_pathid": 65149,
+  "_pathid": 66624,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5955
+   "pathID": 6016
   },
   "MaxPoints": 6,
   "LevelRequirement": 5,
@@ -3036,17 +3036,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65029
+    "pathID": 66504
    }
   ]
  },
  {
   "_name": "SorcererTalent19",
-  "_pathid": 65150,
+  "_pathid": 66625,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5784
+   "pathID": 5844
   },
   "MaxPoints": 8,
   "LevelRequirement": 15,
@@ -3087,17 +3087,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65049
+    "pathID": 66524
    }
   ]
  },
  {
   "_name": "SorcererTalent2",
-  "_pathid": 65151,
+  "_pathid": 66626,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5609
+   "pathID": 5668
   },
   "MaxPoints": 8,
   "LevelRequirement": 0,
@@ -3168,11 +3168,11 @@
  },
  {
   "_name": "SorcererTalent20",
-  "_pathid": 65152,
+  "_pathid": 66627,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5383
+   "pathID": 5440
   },
   "MaxPoints": 10,
   "LevelRequirement": 5,
@@ -3243,11 +3243,11 @@
  },
  {
   "_name": "SorcererTalent21",
-  "_pathid": 65153,
+  "_pathid": 66628,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5477
+   "pathID": 5534
   },
   "MaxPoints": 8,
   "LevelRequirement": 5,
@@ -3318,11 +3318,11 @@
  },
  {
   "_name": "SorcererTalent22",
-  "_pathid": 65154,
+  "_pathid": 66629,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5916
+   "pathID": 5977
   },
   "MaxPoints": 8,
   "LevelRequirement": 20,
@@ -3333,17 +3333,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65058
+    "pathID": 66533
    }
   ]
  },
  {
   "_name": "SorcererTalent23",
-  "_pathid": 65155,
+  "_pathid": 66630,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5413
+   "pathID": 5470
   },
   "MaxPoints": 6,
   "LevelRequirement": 40,
@@ -3354,17 +3354,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65035
+    "pathID": 66510
    }
   ]
  },
  {
   "_name": "SorcererTalent24",
-  "_pathid": 65156,
+  "_pathid": 66631,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5943
+   "pathID": 6004
   },
   "MaxPoints": 8,
   "LevelRequirement": 20,
@@ -3375,17 +3375,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65053
+    "pathID": 66528
    }
   ]
  },
  {
   "_name": "SorcererTalent25",
-  "_pathid": 65157,
+  "_pathid": 66632,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5956
+   "pathID": 6017
   },
   "MaxPoints": 6,
   "LevelRequirement": 15,
@@ -3396,17 +3396,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65043
+    "pathID": 66518
    }
   ]
  },
  {
   "_name": "SorcererTalent26",
-  "_pathid": 65158,
+  "_pathid": 66633,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5959
+   "pathID": 6020
   },
   "MaxPoints": 1,
   "LevelRequirement": 60,
@@ -3417,25 +3417,25 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65033
+    "pathID": 66508
    },
    {
     "fileID": 0,
-    "pathID": 65046
+    "pathID": 66521
    },
    {
     "fileID": 0,
-    "pathID": 65062
+    "pathID": 66537
    }
   ]
  },
  {
   "_name": "SorcererTalent27",
-  "_pathid": 65159,
+  "_pathid": 66634,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5962
+   "pathID": 6023
   },
   "MaxPoints": 1,
   "LevelRequirement": 30,
@@ -3446,17 +3446,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65059
+    "pathID": 66534
    }
   ]
  },
  {
   "_name": "SorcererTalent28",
-  "_pathid": 65160,
+  "_pathid": 66635,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5630
+   "pathID": 5689
   },
   "MaxPoints": 6,
   "LevelRequirement": 15,
@@ -3467,17 +3467,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65047
+    "pathID": 66522
    }
   ]
  },
  {
   "_name": "SorcererTalent29",
-  "_pathid": 65161,
+  "_pathid": 66636,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6077
+   "pathID": 6140
   },
   "MaxPoints": 8,
   "LevelRequirement": 50,
@@ -3488,21 +3488,21 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65044
+    "pathID": 66519
    },
    {
     "fileID": 0,
-    "pathID": 65045
+    "pathID": 66520
    }
   ]
  },
  {
   "_name": "SorcererTalent3",
-  "_pathid": 65162,
+  "_pathid": 66637,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6132
+   "pathID": 6196
   },
   "MaxPoints": 6,
   "LevelRequirement": 0,
@@ -3513,17 +3513,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65056
+    "pathID": 66531
    }
   ]
  },
  {
   "_name": "SorcererTalent30",
-  "_pathid": 65163,
+  "_pathid": 66638,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5450
+   "pathID": 5507
   },
   "MaxPoints": 5,
   "LevelRequirement": 50,
@@ -3534,17 +3534,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65048
+    "pathID": 66523
    }
   ]
  },
  {
   "_name": "SorcererTalent31",
-  "_pathid": 65164,
+  "_pathid": 66639,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5453
+   "pathID": 5510
   },
   "MaxPoints": 8,
   "LevelRequirement": 40,
@@ -3555,17 +3555,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65054
+    "pathID": 66529
    }
   ]
  },
  {
   "_name": "SorcererTalent32",
-  "_pathid": 65165,
+  "_pathid": 66640,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5930
+   "pathID": 5991
   },
   "MaxPoints": 6,
   "LevelRequirement": 15,
@@ -3576,17 +3576,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65038
+    "pathID": 66513
    }
   ]
  },
  {
   "_name": "SorcererTalent33",
-  "_pathid": 65166,
+  "_pathid": 66641,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5469
+   "pathID": 5526
   },
   "MaxPoints": 5,
   "LevelRequirement": 40,
@@ -3597,17 +3597,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65052
+    "pathID": 66527
    }
   ]
  },
  {
   "_name": "SorcererTalent34",
-  "_pathid": 65167,
+  "_pathid": 66642,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5489
+   "pathID": 5546
   },
   "MaxPoints": 8,
   "LevelRequirement": 40,
@@ -3618,21 +3618,21 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65040
+    "pathID": 66515
    },
    {
     "fileID": 0,
-    "pathID": 65039
+    "pathID": 66514
    }
   ]
  },
  {
   "_name": "SorcererTalent35",
-  "_pathid": 65168,
+  "_pathid": 66643,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5476
+   "pathID": 5533
   },
   "MaxPoints": 8,
   "LevelRequirement": 50,
@@ -3643,17 +3643,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65042
+    "pathID": 66517
    }
   ]
  },
  {
   "_name": "SorcererTalent36",
-  "_pathid": 65169,
+  "_pathid": 66644,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5407
+   "pathID": 5464
   },
   "MaxPoints": 8,
   "LevelRequirement": 50,
@@ -3664,17 +3664,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65060
+    "pathID": 66535
    }
   ]
  },
  {
   "_name": "SorcererTalent37",
-  "_pathid": 65170,
+  "_pathid": 66645,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5762
+   "pathID": 5822
   },
   "MaxPoints": 6,
   "LevelRequirement": 40,
@@ -3685,17 +3685,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65037
+    "pathID": 66512
    }
   ]
  },
  {
   "_name": "SorcererTalent38",
-  "_pathid": 65171,
+  "_pathid": 66646,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5380
+   "pathID": 5437
   },
   "MaxPoints": 1,
   "LevelRequirement": 60,
@@ -3736,17 +3736,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65036
+    "pathID": 66511
    }
   ]
  },
  {
   "_name": "SorcererTalent39",
-  "_pathid": 65172,
+  "_pathid": 66647,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6026
+   "pathID": 6088
   },
   "MaxPoints": 8,
   "LevelRequirement": 20,
@@ -3757,17 +3757,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65064
+    "pathID": 66539
    }
   ]
  },
  {
   "_name": "SorcererTalent4",
-  "_pathid": 65173,
+  "_pathid": 66648,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5997
+   "pathID": 6058
   },
   "MaxPoints": 6,
   "LevelRequirement": 0,
@@ -3778,17 +3778,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65055
+    "pathID": 66530
    }
   ]
  },
  {
   "_name": "SorcererTalent40",
-  "_pathid": 65174,
+  "_pathid": 66649,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5603
+   "pathID": 5662
   },
   "MaxPoints": 1,
   "LevelRequirement": 10,
@@ -3799,17 +3799,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65066
+    "pathID": 66541
    }
   ]
  },
  {
   "_name": "SorcererTalent41",
-  "_pathid": 65175,
+  "_pathid": 66650,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5379
+   "pathID": 5435
   },
   "MaxPoints": 5,
   "LevelRequirement": 50,
@@ -3820,17 +3820,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65034
+    "pathID": 66509
    }
   ]
  },
  {
   "_name": "SorcererTalent42",
-  "_pathid": 65176,
+  "_pathid": 66651,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5810
+   "pathID": 5870
   },
   "MaxPoints": 8,
   "LevelRequirement": 20,
@@ -3871,17 +3871,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65061
+    "pathID": 66536
    }
   ]
  },
  {
   "_name": "SorcererTalent5",
-  "_pathid": 65177,
+  "_pathid": 66652,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5458
+   "pathID": 5515
   },
   "MaxPoints": 1,
   "LevelRequirement": 30,
@@ -3892,17 +3892,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65032
+    "pathID": 66507
    }
   ]
  },
  {
   "_name": "SorcererTalent6",
-  "_pathid": 65178,
+  "_pathid": 66653,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5643
+   "pathID": 5702
   },
   "MaxPoints": 1,
   "LevelRequirement": 10,
@@ -3943,17 +3943,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65065
+    "pathID": 66540
    }
   ]
  },
  {
   "_name": "SorcererTalent7",
-  "_pathid": 65179,
+  "_pathid": 66654,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6024
+   "pathID": 6086
   },
   "MaxPoints": 1,
   "LevelRequirement": 60,
@@ -3964,21 +3964,21 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65051
+    "pathID": 66526
    },
    {
     "fileID": 0,
-    "pathID": 65050
+    "pathID": 66525
    }
   ]
  },
  {
   "_name": "SorcererTalent8",
-  "_pathid": 65180,
+  "_pathid": 66655,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6055
+   "pathID": 6118
   },
   "MaxPoints": 1,
   "LevelRequirement": 10,
@@ -3989,17 +3989,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65041
+    "pathID": 66516
    }
   ]
  },
  {
   "_name": "SorcererTalent9",
-  "_pathid": 65181,
+  "_pathid": 66656,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5460
+   "pathID": 5517
   },
   "MaxPoints": 10,
   "LevelRequirement": 5,
@@ -4041,11 +4041,11 @@
  },
  {
   "_name": "WarriorTalent0",
-  "_pathid": 65182,
+  "_pathid": 66657,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5911
+   "pathID": 5972
   },
   "MaxPoints": 10,
   "LevelRequirement": 0,
@@ -4087,11 +4087,11 @@
  },
  {
   "_name": "WarriorTalent1",
-  "_pathid": 65183,
+  "_pathid": 66658,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5783
+   "pathID": 5843
   },
   "MaxPoints": 6,
   "LevelRequirement": 0,
@@ -4162,11 +4162,11 @@
  },
  {
   "_name": "WarriorTalent10",
-  "_pathid": 65184,
+  "_pathid": 66659,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5694
+   "pathID": 5753
   },
   "MaxPoints": 6,
   "LevelRequirement": 5,
@@ -4177,17 +4177,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65228
+    "pathID": 66703
    }
   ]
  },
  {
   "_name": "WarriorTalent11",
-  "_pathid": 65185,
+  "_pathid": 66660,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5917
+   "pathID": 5978
   },
   "MaxPoints": 1,
   "LevelRequirement": 30,
@@ -4198,17 +4198,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65262
+    "pathID": 66737
    }
   ]
  },
  {
   "_name": "WarriorTalent12",
-  "_pathid": 65186,
+  "_pathid": 66661,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5547
+   "pathID": 5604
   },
   "MaxPoints": 1,
   "LevelRequirement": 10,
@@ -4219,17 +4219,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65234
+    "pathID": 66709
    }
   ]
  },
  {
   "_name": "WarriorTalent13",
-  "_pathid": 65187,
+  "_pathid": 66662,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5788
+   "pathID": 5848
   },
   "MaxPoints": 10,
   "LevelRequirement": 5,
@@ -4271,11 +4271,11 @@
  },
  {
   "_name": "WarriorTalent14",
-  "_pathid": 65188,
+  "_pathid": 66663,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5794
+   "pathID": 5854
   },
   "MaxPoints": 5,
   "LevelRequirement": 15,
@@ -4286,17 +4286,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65255
+    "pathID": 66730
    }
   ]
  },
  {
   "_name": "WarriorTalent15",
-  "_pathid": 65189,
+  "_pathid": 66664,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5870
+   "pathID": 5931
   },
   "MaxPoints": 10,
   "LevelRequirement": 50,
@@ -4307,21 +4307,21 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65246
+    "pathID": 66721
    },
    {
     "fileID": 0,
-    "pathID": 65247
+    "pathID": 66722
    }
   ]
  },
  {
   "_name": "WarriorTalent16",
-  "_pathid": 65190,
+  "_pathid": 66665,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5719
+   "pathID": 5778
   },
   "MaxPoints": 6,
   "LevelRequirement": 20,
@@ -4332,17 +4332,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65256
+    "pathID": 66731
    }
   ]
  },
  {
   "_name": "WarriorTalent17",
-  "_pathid": 65191,
+  "_pathid": 66666,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6068
+   "pathID": 6131
   },
   "MaxPoints": 8,
   "LevelRequirement": 15,
@@ -4353,17 +4353,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65254
+    "pathID": 66729
    }
   ]
  },
  {
   "_name": "WarriorTalent2",
-  "_pathid": 65192,
+  "_pathid": 66667,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5782
+   "pathID": 5842
   },
   "MaxPoints": 5,
   "LevelRequirement": 0,
@@ -4434,11 +4434,11 @@
  },
  {
   "_name": "WarriorTalent20",
-  "_pathid": 65193,
+  "_pathid": 66668,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5999
+   "pathID": 6060
   },
   "MaxPoints": 10,
   "LevelRequirement": 15,
@@ -4480,11 +4480,11 @@
  },
  {
   "_name": "WarriorTalent22",
-  "_pathid": 65194,
+  "_pathid": 66669,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5863
+   "pathID": 5923
   },
   "MaxPoints": 5,
   "LevelRequirement": 50,
@@ -4495,17 +4495,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65251
+    "pathID": 66726
    }
   ]
  },
  {
   "_name": "WarriorTalent23",
-  "_pathid": 65195,
+  "_pathid": 66670,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5807
+   "pathID": 5867
   },
   "MaxPoints": 5,
   "LevelRequirement": 20,
@@ -4516,17 +4516,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65229
+    "pathID": 66704
    }
   ]
  },
  {
   "_name": "WarriorTalent24",
-  "_pathid": 65196,
+  "_pathid": 66671,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5740
+   "pathID": 5799
   },
   "MaxPoints": 8,
   "LevelRequirement": 40,
@@ -4537,17 +4537,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65244
+    "pathID": 66719
    }
   ]
  },
  {
   "_name": "WarriorTalent25",
-  "_pathid": 65197,
+  "_pathid": 66672,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6124
+   "pathID": 6188
   },
   "MaxPoints": 10,
   "LevelRequirement": 20,
@@ -4558,17 +4558,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65237
+    "pathID": 66712
    }
   ]
  },
  {
   "_name": "WarriorTalent26",
-  "_pathid": 65198,
+  "_pathid": 66673,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5995
+   "pathID": 6056
   },
   "MaxPoints": 8,
   "LevelRequirement": 15,
@@ -4579,17 +4579,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65248
+    "pathID": 66723
    }
   ]
  },
  {
   "_name": "WarriorTalent28",
-  "_pathid": 65199,
+  "_pathid": 66674,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5745
+   "pathID": 5804
   },
   "MaxPoints": 1,
   "LevelRequirement": 10,
@@ -4600,17 +4600,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65235
+    "pathID": 66710
    }
   ]
  },
  {
   "_name": "WarriorTalent29",
-  "_pathid": 65200,
+  "_pathid": 66675,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5817
+   "pathID": 5877
   },
   "MaxPoints": 2,
   "LevelRequirement": 30,
@@ -4622,11 +4622,11 @@
  },
  {
   "_name": "WarriorTalent3",
-  "_pathid": 65201,
+  "_pathid": 66676,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5717
+   "pathID": 5776
   },
   "MaxPoints": 5,
   "LevelRequirement": 5,
@@ -4637,17 +4637,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65260
+    "pathID": 66735
    }
   ]
  },
  {
   "_name": "WarriorTalent30",
-  "_pathid": 65202,
+  "_pathid": 66677,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5502
+   "pathID": 5559
   },
   "MaxPoints": 10,
   "LevelRequirement": 40,
@@ -4658,17 +4658,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65259
+    "pathID": 66734
    }
   ]
  },
  {
   "_name": "WarriorTalent31",
-  "_pathid": 65203,
+  "_pathid": 66678,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5686
+   "pathID": 5745
   },
   "MaxPoints": 5,
   "LevelRequirement": 30,
@@ -4679,17 +4679,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65242
+    "pathID": 66717
    }
   ]
  },
  {
   "_name": "WarriorTalent32",
-  "_pathid": 65204,
+  "_pathid": 66679,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5953
+   "pathID": 6014
   },
   "MaxPoints": 1,
   "LevelRequirement": 100,
@@ -4701,11 +4701,11 @@
  },
  {
   "_name": "WarriorTalent33",
-  "_pathid": 65205,
+  "_pathid": 66680,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5770
+   "pathID": 5830
   },
   "MaxPoints": 5,
   "LevelRequirement": 15,
@@ -4716,17 +4716,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65236
+    "pathID": 66711
    }
   ]
  },
  {
   "_name": "WarriorTalent34",
-  "_pathid": 65206,
+  "_pathid": 66681,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5913
+   "pathID": 5974
   },
   "MaxPoints": 10,
   "LevelRequirement": 20,
@@ -4737,21 +4737,21 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65245
+    "pathID": 66720
    },
    {
     "fileID": 0,
-    "pathID": 65240
+    "pathID": 66715
    }
   ]
  },
  {
   "_name": "WarriorTalent35",
-  "_pathid": 65207,
+  "_pathid": 66682,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5953
+   "pathID": 6014
   },
   "MaxPoints": 1,
   "LevelRequirement": 100,
@@ -4763,11 +4763,11 @@
  },
  {
   "_name": "WarriorTalent37",
-  "_pathid": 65208,
+  "_pathid": 66683,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6051
+   "pathID": 6114
   },
   "MaxPoints": 1,
   "LevelRequirement": 30,
@@ -4778,17 +4778,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65232
+    "pathID": 66707
    }
   ]
  },
  {
   "_name": "WarriorTalent38",
-  "_pathid": 65209,
+  "_pathid": 66684,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5645
+   "pathID": 5704
   },
   "MaxPoints": 1,
   "LevelRequirement": 60,
@@ -4799,17 +4799,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65258
+    "pathID": 66733
    }
   ]
  },
  {
   "_name": "WarriorTalent39",
-  "_pathid": 65210,
+  "_pathid": 66685,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5398
+   "pathID": 5455
   },
   "MaxPoints": 5,
   "LevelRequirement": 40,
@@ -4820,17 +4820,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65241
+    "pathID": 66716
    }
   ]
  },
  {
   "_name": "WarriorTalent4",
-  "_pathid": 65211,
+  "_pathid": 66686,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6129
+   "pathID": 6193
   },
   "MaxPoints": 5,
   "LevelRequirement": 0,
@@ -4872,11 +4872,11 @@
  },
  {
   "_name": "WarriorTalent40",
-  "_pathid": 65212,
+  "_pathid": 66687,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5953
+   "pathID": 6014
   },
   "MaxPoints": 1,
   "LevelRequirement": 100,
@@ -4888,11 +4888,11 @@
  },
  {
   "_name": "WarriorTalent41",
-  "_pathid": 65213,
+  "_pathid": 66688,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5953
+   "pathID": 6014
   },
   "MaxPoints": 1,
   "LevelRequirement": 100,
@@ -4904,11 +4904,11 @@
  },
  {
   "_name": "WarriorTalent42",
-  "_pathid": 65214,
+  "_pathid": 66689,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5937
+   "pathID": 5998
   },
   "MaxPoints": 6,
   "LevelRequirement": 50,
@@ -4919,17 +4919,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65230
+    "pathID": 66705
    }
   ]
  },
  {
   "_name": "WarriorTalent43",
-  "_pathid": 65215,
+  "_pathid": 66690,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5990
+   "pathID": 6051
   },
   "MaxPoints": 5,
   "LevelRequirement": 5,
@@ -4940,17 +4940,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65249
+    "pathID": 66724
    }
   ]
  },
  {
   "_name": "WarriorTalent44",
-  "_pathid": 65216,
+  "_pathid": 66691,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5970
+   "pathID": 6031
   },
   "MaxPoints": 1,
   "LevelRequirement": 30,
@@ -4961,17 +4961,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65253
+    "pathID": 66728
    }
   ]
  },
  {
   "_name": "WarriorTalent45",
-  "_pathid": 65217,
+  "_pathid": 66692,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5985
+   "pathID": 6046
   },
   "MaxPoints": 3,
   "LevelRequirement": 50,
@@ -4982,17 +4982,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65257
+    "pathID": 66732
    }
   ]
  },
  {
   "_name": "WarriorTalent46",
-  "_pathid": 65218,
+  "_pathid": 66693,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6125
+   "pathID": 6189
   },
   "MaxPoints": 1,
   "LevelRequirement": 10,
@@ -5003,21 +5003,21 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65238
+    "pathID": 66713
    },
    {
     "fileID": 0,
-    "pathID": 65239
+    "pathID": 66714
    }
   ]
  },
  {
   "_name": "WarriorTalent47",
-  "_pathid": 65219,
+  "_pathid": 66694,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6139
+   "pathID": 6205
   },
   "MaxPoints": 1,
   "LevelRequirement": 60,
@@ -5028,17 +5028,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65250
+    "pathID": 66725
    }
   ]
  },
  {
   "_name": "WarriorTalent48",
-  "_pathid": 65220,
+  "_pathid": 66695,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5823
+   "pathID": 5883
   },
   "MaxPoints": 1,
   "LevelRequirement": 60,
@@ -5049,21 +5049,21 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65231
+    "pathID": 66706
    },
    {
     "fileID": 0,
-    "pathID": 65243
+    "pathID": 66718
    }
   ]
  },
  {
   "_name": "WarriorTalent49",
-  "_pathid": 65221,
+  "_pathid": 66696,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5664
+   "pathID": 5723
   },
   "MaxPoints": 1,
   "LevelRequirement": 60,
@@ -5074,17 +5074,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65233
+    "pathID": 66708
    }
   ]
  },
  {
   "_name": "WarriorTalent5",
-  "_pathid": 65222,
+  "_pathid": 66697,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 6073
+   "pathID": 6136
   },
   "MaxPoints": 8,
   "LevelRequirement": 5,
@@ -5126,11 +5126,11 @@
  },
  {
   "_name": "WarriorTalent6",
-  "_pathid": 65223,
+  "_pathid": 66698,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5974
+   "pathID": 6035
   },
   "MaxPoints": 8,
   "LevelRequirement": 0,
@@ -5172,11 +5172,11 @@
  },
  {
   "_name": "WarriorTalent60",
-  "_pathid": 65224,
+  "_pathid": 66699,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5405
+   "pathID": 5462
   },
   "MaxPoints": 10,
   "LevelRequirement": 50,
@@ -5187,17 +5187,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65252
+    "pathID": 66727
    }
   ]
  },
  {
   "_name": "WarriorTalent61",
-  "_pathid": 65225,
+  "_pathid": 66700,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5592
+   "pathID": 5651
   },
   "MaxPoints": 10,
   "LevelRequirement": 40,
@@ -5208,21 +5208,21 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65263
+    "pathID": 66738
    },
    {
     "fileID": 0,
-    "pathID": 65264
+    "pathID": 66739
    }
   ]
  },
  {
   "_name": "WarriorTalent8",
-  "_pathid": 65226,
+  "_pathid": 66701,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5789
+   "pathID": 5849
   },
   "MaxPoints": 6,
   "LevelRequirement": 40,
@@ -5233,17 +5233,17 @@
   "Effects": [
    {
     "fileID": 0,
-    "pathID": 65261
+    "pathID": 66736
    }
   ]
  },
  {
   "_name": "WarriorTalent9",
-  "_pathid": 65227,
+  "_pathid": 66702,
   "_file": "sharedassets0.assets",
   "Icon": {
    "fileID": 0,
-   "pathID": 5621
+   "pathID": 5680
   },
   "MaxPoints": 8,
   "LevelRequirement": 20,

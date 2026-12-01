@@ -160,7 +160,7 @@
  "MonkTalent41": "蓄电法球",
  "MonkTalent41.Desc": "神圣法球命中时有 {chance} 几率施加 {stacks} 层[静电]。",
  "MonkTalent42": "雷霆降临",
- "MonkTalent42.Desc": "[闪电]技能命中拥有 5 层[静电]的敌人时，消耗这些层数并召唤一道落雷，造成 {damage} 武器伤害的闪电伤害",
+ "MonkTalent42.Desc": "[闪电]技能暴击时有 {applyChance} 几率施加 1 层[静电]，或有 {chance} 几率消耗 1 层[静电]并召唤一道落雷，造成该次暴击伤害 {damage} 的闪电伤害。",
  "MonkTalent43": "镜影步",
  "MonkTalent43.Desc": "闪避成功后获得 +{value} 物理伤害，持续 {duration}",
  "MonkTalent44": "铁血体魄",
